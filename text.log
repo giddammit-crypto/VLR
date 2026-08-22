@@ -1,0 +1,194 @@
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: communism_desc, file: localisation/russian/medieval_politics_l_russian.yml, value: Монастырские общины, крестьянские миры и религиозный эгалитаризм.
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: communism_desc, file: localisation/russian/parties_l_russian.yml, value: Тоталитарный режим
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: VICTORY_POINTS_11248, file: localisation/russian/victory_points_l_russian.yml, value: Рязань
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: VICTORY_POINTS_11248, file: localisation/russian/vladimir_l_russian.yml, value: Рязань
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: VICTORY_POINTS_11349, file: localisation/russian/medieval_victory_points_l_russian.yml, value: Старая Рязань
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: VICTORY_POINTS_11349, file: localisation/russian/victory_points_l_russian.yml, value: Ржев
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: VICTORY_POINTS_11375, file: localisation/russian/victory_points_l_russian.yml, value: Горький
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: VICTORY_POINTS_11375, file: localisation/russian/vladimir_l_russian.yml, value: Нижний Новгород
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: democratic_opposition, file: localisation/russian/nsb_ideas_l_russian.yml, value: Демократическая оппозиция
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: democratic_opposition, file: localisation/russian/vld_ideologies_l_russian.yml, value: Вечевая оппозиция
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: democratic_noun, file: localisation/russian/medieval_politics_l_russian.yml, value: Вече
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: democratic_noun, file: localisation/russian/parties_l_russian.yml, value: Демократия
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: VICTORY_POINTS_3520, file: localisation/russian/medieval_victory_points_l_russian.yml, value: Итиль
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: VICTORY_POINTS_3520, file: localisation/russian/victory_points_l_russian.yml, value: Сумы
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: VICTORY_POINTS_3580, file: localisation/russian/medieval_victory_points_l_russian.yml, value: Дедославль
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: VICTORY_POINTS_3580, file: localisation/russian/victory_points_l_russian.yml, value: Курск
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: fascism_noun, file: localisation/russian/medieval_politics_l_russian.yml, value: Орден
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: fascism_noun, file: localisation/russian/parties_l_russian.yml, value: Фашизм
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: electronics, file: localisation/russian/research_l_russian.yml, value: Электроника
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: electronics, file: localisation/russian/vld_tech_theme_l_russian.yml, value: Письменность
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: infantry_folder, file: localisation/russian/medieval_military_l_russian.yml, value: Пешее Войско и Оружие
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: infantry_folder, file: localisation/russian/research_l_russian.yml, value: Пехота
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: steel_desc, file: localisation/russian/core_l_russian.yml, value: Сталь — основной металл, необходимый для создания большинства видов военной техники, будь то танки или корабли.
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: steel_desc, file: localisation/russian/medieval_politics_l_russian.yml, value: Податливое железо, выплавляемое в сыродутных горнах из местных болотных руд Залесья.
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: marxism, file: localisation/russian/parties_l_russian.yml, value: Марксизм
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: marxism, file: localisation/russian/vld_ideologies_l_russian.yml, value: Общинное равенство
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: support_folder, file: localisation/russian/research_l_russian.yml, value: Роты обеспечения
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: support_folder, file: localisation/russian/vld_tech_theme_l_russian.yml, value: Поддержка
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: infantry, file: localisation/russian/medieval_military_l_russian.yml, value: Пешая Рать
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: infantry, file: localisation/russian/unit_l_russian.yml, value: Пехота
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: DIPLOMACY_CREATE_FACTION_TITLE, file: localisation/russian/diplomacy_l_russian.yml, value: Создать альянс
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: DIPLOMACY_CREATE_FACTION_TITLE, file: localisation/russian/medieval_politics_l_russian.yml, value: Скрепить Ратный Союз
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: infantry_weapons, file: localisation/russian/research_l_russian.yml, value: Оружие пехоты
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: infantry_weapons, file: localisation/russian/vld_tech_theme_l_russian.yml, value: Ратное дело
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: chromium_desc, file: localisation/russian/core_l_russian.yml, value: Хром — металл, использующийся при создании современных двигателей.
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: chromium_desc, file: localisation/russian/medieval_politics_l_russian.yml, value: Мягкий мячковский и клязьминский известняк для возведения соборов, кремлевских стен и башен.
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: centrism, file: localisation/russian/parties_l_russian.yml, value: Центризм
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: centrism, file: localisation/russian/vld_ideologies_l_russian.yml, value: Родовая знать
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: electronics_folder, file: localisation/russian/research_l_russian.yml, value: Машиностроение
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: electronics_folder, file: localisation/russian/vld_tech_theme_l_russian.yml, value: Письменность
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: fascism_desc, file: localisation/russian/medieval_politics_l_russian.yml, value: Воинские духовно-рыцарские ордена, экспансионистские кочевые каганаты и опричнина.
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: fascism_desc, file: localisation/russian/parties_l_russian.yml, value: Тоталитарный режим
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: VICTORY_POINTS_9098, file: localisation/russian/medieval_victory_points_l_russian.yml, value: Плесков
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: VICTORY_POINTS_9098, file: localisation/russian/victory_points_l_russian.yml, value: Луга
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: armour_folder, file: localisation/russian/medieval_military_l_russian.yml, value: Конные Дружины и Вагенбурги
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: armour_folder, file: localisation/russian/research_l_russian.yml, value: Бронетехника
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: fascism_ideology, file: localisation/russian/parties_l_russian.yml, value: Фашизм
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: fascism_ideology, file: localisation/russian/vld_ideologies_l_russian.yml, value: Дружинный порядок
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: JAP_neutrality, file: localisation/russian/countries_l_russian.yml, value: Японская Империя
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: JAP_neutrality, file: localisation/russian/medieval_world_l_russian.yml, value: Империя Хэйан
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: industry_folder, file: localisation/russian/medieval_military_l_russian.yml, value: Ремёсла, Горны и Слободы
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: industry_folder, file: localisation/russian/research_l_russian.yml, value: Промышленность
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: cavalry, file: localisation/russian/medieval_military_l_russian.yml, value: Конная Дружина
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: cavalry, file: localisation/russian/unit_l_russian.yml, value: Кавалерия
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: oligarchism, file: localisation/russian/parties_l_russian.yml, value: Олигархия
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: oligarchism, file: localisation/russian/vld_ideologies_l_russian.yml, value: Боярская дума
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: socialism, file: localisation/russian/parties_l_russian.yml, value: Социализм
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: socialism, file: localisation/russian/vld_ideologies_l_russian.yml, value: Чёрные люди
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: naval_folder, file: localisation/russian/medieval_military_l_russian.yml, value: Речной и Морской Флот
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: naval_folder, file: localisation/russian/research_l_russian.yml, value: ВМФ
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: buddhist_socialism, file: localisation/russian/parties_l_russian.yml, value: Буддистский социализм
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: buddhist_socialism, file: localisation/russian/vld_ideologies_l_russian.yml, value: Монастырская община
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: AST_neutrality_DEF, file: localisation/russian/countries_l_russian.yml, value: Империя Эму
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: AST_neutrality_DEF, file: localisation/russian/medieval_world_l_russian.yml, value: Королевство Астурия и Леон
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: despotism, file: localisation/russian/parties_l_russian.yml, value: Деспотизм
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: despotism, file: localisation/russian/vld_ideologies_l_russian.yml, value: Княжеское самодержавие
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: oil_desc, file: localisation/russian/core_l_russian.yml, value: Нефть нужна для работы наземной техники, самолетов и кораблей.
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: oil_desc, file: localisation/russian/medieval_politics_l_russian.yml, value: Древесная смола и деготь, необходимые для смоления речных лодей, пропитки факелов и метательных осадных смесей.
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: VICTORY_POINTS_362, file: localisation/russian/medieval_victory_points_l_russian.yml, value: Мадинат ас-Салам
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: VICTORY_POINTS_362, file: localisation/russian/victory_points_l_russian.yml, value: Данциг
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: AST_neutrality, file: localisation/russian/countries_l_russian.yml, value: Империя Эму
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: AST_neutrality, file: localisation/russian/medieval_world_l_russian.yml, value: Королевство Астурия и Леон
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: VICTORY_POINTS_9427, file: localisation/russian/medieval_victory_points_l_russian.yml, value: Краков
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: VICTORY_POINTS_9427, file: localisation/russian/victory_points_l_russian.yml, value: Краков
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: stalinism, file: localisation/russian/parties_l_russian.yml, value: Сталинизм
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: stalinism, file: localisation/russian/vld_ideologies_l_russian.yml, value: Тиуново правление
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: artillery, file: localisation/russian/unit_l_russian.yml, value: Вспомогательная артиллерия
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: artillery, file: localisation/russian/vld_tech_theme_l_russian.yml, value: Осадное дело
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: VICTORY_POINTS_121, file: localisation/russian/victory_points_l_russian.yml, value: Ярославль
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: VICTORY_POINTS_121, file: localisation/russian/vladimir_l_russian.yml, value: Ярославль
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: support_weapons, file: localisation/russian/research_l_russian.yml, value: Оружие огневой поддержки I
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: support_weapons, file: localisation/russian/vld_tech_theme_l_russian.yml, value: Поддержка
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: anarchist_communism, file: localisation/russian/parties_l_russian.yml, value: Анархический коммунизм
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: anarchist_communism, file: localisation/russian/vld_ideologies_l_russian.yml, value: Смердская вольница
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: DIPLOMACY_LEND_LEASE_TITLE, file: localisation/russian/diplomacy_l_russian.yml, value: Начать ленд-лиз
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: DIPLOMACY_LEND_LEASE_TITLE, file: localisation/russian/medieval_politics_l_russian.yml, value: Направить Обоз с Припасами
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: VICTORY_POINTS_678, file: localisation/russian/medieval_victory_points_l_russian.yml, value: Йорвик
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: VICTORY_POINTS_678, file: localisation/russian/victory_points_l_russian.yml, value: Мюлуз
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: communism, file: localisation/russian/medieval_politics_l_russian.yml, value: Общинная Теократия
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: communism, file: localisation/russian/parties_l_russian.yml, value: Коммунизм
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: moderatism, file: localisation/russian/parties_l_russian.yml, value: Модератизм
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: moderatism, file: localisation/russian/vld_ideologies_l_russian.yml, value: Совет старейшин
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: VICTORY_POINTS_9904, file: localisation/russian/medieval_victory_points_l_russian.yml, value: Рим
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: VICTORY_POINTS_9904, file: localisation/russian/victory_points_l_russian.yml, value: Рим
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: VICTORY_POINTS_9940, file: localisation/russian/medieval_victory_points_l_russian.yml, value: Ираклион
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: VICTORY_POINTS_9940, file: localisation/russian/victory_points_l_russian.yml, value: Гераклион
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: japan_militarism_ideology, file: localisation/russian/parties_l_russian.yml, value: Милитаризм
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: japan_militarism_ideology, file: localisation/russian/vld_ideologies_l_russian.yml, value: Княжеский милитаризм
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: aluminium_desc, file: localisation/russian/core_l_russian.yml, value: Алюминий незаменим в производстве особых видов техники и самолетов.
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: aluminium_desc, file: localisation/russian/medieval_politics_l_russian.yml, value: Медь, олово и свинец для отливки церковных колоколов, ковки медных котлов и чеканки монет.
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: AST_neutrality_ADJ, file: localisation/russian/countries_l_russian.yml, value: Австралийск
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: AST_neutrality_ADJ, file: localisation/russian/medieval_world_l_russian.yml, value: Астурийский
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: VICTORY_POINTS_9833, file: localisation/russian/medieval_victory_points_l_russian.yml, value: Царьградъ
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: VICTORY_POINTS_9833, file: localisation/russian/victory_points_l_russian.yml, value: Стамбул
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: neutrality_desc, file: localisation/russian/medieval_politics_l_russian.yml, value: Автократическое правление правящей княжеской династии, опирающееся на верную дружину и боярскую думу.
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: neutrality_desc, file: localisation/russian/parties_l_russian.yml, value: Авторитарный режим
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: populism, file: localisation/russian/parties_l_russian.yml, value: Популизм
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: populism, file: localisation/russian/vld_ideologies_l_russian.yml, value: Чернь
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: VICTORY_POINTS_488, file: localisation/russian/medieval_victory_points_l_russian.yml, value: Чернигов
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: VICTORY_POINTS_488, file: localisation/russian/victory_points_l_russian.yml, value: Черкассы
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: VICTORY_POINTS_540, file: localisation/russian/medieval_victory_points_l_russian.yml, value: Лунденбург
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: VICTORY_POINTS_540, file: localisation/russian/victory_points_l_russian.yml, value: Плимут
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: VICTORY_POINTS_525, file: localisation/russian/medieval_victory_points_l_russian.yml, value: Киев
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: VICTORY_POINTS_525, file: localisation/russian/victory_points_l_russian.yml, value: Киев
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: naval_equipment, file: localisation/russian/equip_naval_l_russian.yml, value: Корабли
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: naval_equipment, file: localisation/russian/vld_tech_theme_l_russian.yml, value: Судостроение
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: neutrality_noun, file: localisation/russian/medieval_politics_l_russian.yml, value: Единовластие
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: neutrality_noun, file: localisation/russian/parties_l_russian.yml, value: Нейтралитет
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: anarchism, file: localisation/russian/parties_l_russian.yml, value: Анархизм
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: anarchism, file: localisation/russian/vld_ideologies_l_russian.yml, value: Вольница
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: conservatism, file: localisation/russian/parties_l_russian.yml, value: Консерватизм
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: conservatism, file: localisation/russian/vld_ideologies_l_russian.yml, value: Боярская вольность
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: anti_revisionism, file: localisation/russian/parties_l_russian.yml, value: Антиревизионизм
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: anti_revisionism, file: localisation/russian/vld_ideologies_l_russian.yml, value: Старая вера
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: communism_noun, file: localisation/russian/medieval_politics_l_russian.yml, value: Община
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: communism_noun, file: localisation/russian/parties_l_russian.yml, value: Коммунизм
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: DIPLOMACY_CREATE_FACTION_DESC, file: localisation/russian/diplomacy_actions_l_russian.yml, value: Создать военную коалицию княжеств и королевств для общего похода.
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: DIPLOMACY_CREATE_FACTION_DESC, file: localisation/russian/diplomacy_l_russian.yml, value: Создать военный альянс с государством $COUNTRY|Y$. Оба государства смогут участвовать в войнах друг друга. Добровольцы, которые прибывают или отправляются в них, будут возвращены обратно.
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: VICTORY_POINTS_6474, file: localisation/russian/medieval_victory_points_l_russian.yml, value: Саркел
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: VICTORY_POINTS_6474, file: localisation/russian/victory_points_l_russian.yml, value: Сталино
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: VICTORY_POINTS_10024, file: localisation/russian/medieval_victory_points_l_russian.yml, value: Куртуба
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: VICTORY_POINTS_10024, file: localisation/russian/victory_points_l_russian.yml, value: Мурсия
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: fascism, file: localisation/russian/medieval_politics_l_russian.yml, value: Орденский Милитаризм
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: fascism, file: localisation/russian/parties_l_russian.yml, value: Фашизм
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: democratic_desc, file: localisation/russian/medieval_politics_l_russian.yml, value: Торгово-республиканское самоуправление, где решения принимаются вечевым сходом, посадниками и купеческими гильдиями.
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: democratic_desc, file: localisation/russian/parties_l_russian.yml, value: Демократическое государство
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: VICTORY_POINTS_849, file: localisation/russian/medieval_victory_points_l_russian.yml, value: Царьградъ
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: VICTORY_POINTS_849, file: localisation/russian/victory_points_l_russian.yml, value: Гелиболу
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: VICTORY_POINTS_11842, file: localisation/russian/medieval_victory_points_l_russian.yml, value: Царьградъ
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: VICTORY_POINTS_11842, file: localisation/russian/victory_points_l_russian.yml, value: Эдирне
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: VICTORY_POINTS_6521, file: localisation/russian/medieval_victory_points_l_russian.yml, value: Плесков
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: VICTORY_POINTS_6521, file: localisation/russian/victory_points_l_russian.yml, value: Берлин
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: democratic, file: localisation/russian/medieval_politics_l_russian.yml, value: Вечевой Строй
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: democratic, file: localisation/russian/parties_l_russian.yml, value: Демократия
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: emperor_fascism, file: localisation/russian/parties_l_russian.yml, value: Японский фашизм
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: emperor_fascism, file: localisation/russian/vld_ideologies_l_russian.yml, value: Ханская орда
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: armor, file: localisation/russian/research_l_russian.yml, value: Технология бронетехники
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: armor, file: localisation/russian/vld_tech_theme_l_russian.yml, value: Броня и конница
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: rubber_desc, file: localisation/russian/core_l_russian.yml, value: Резина необходима для производства большинства видов техники.
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: rubber_desc, file: localisation/russian/medieval_politics_l_russian.yml, value: Выделанные кожи, сыромять и ценная пушнина для изготовления конской сбруи, доспешных ремней и международной торговли.
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: air_techs_folder, file: localisation/russian/medieval_military_l_russian.yml, value: Пороки, Разведка и Греческий Огонь
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: air_techs_folder, file: localisation/russian/research_l_russian.yml, value: Авиация
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: gen_nazism, file: localisation/russian/parties_l_russian.yml, value: Нацизм
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: gen_nazism, file: localisation/russian/vld_ideologies_l_russian.yml, value: Степное воинство
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: DIPLOMACY_SEND_VOLUNTEERS_TITLE, file: localisation/russian/core_l_russian.yml, value: Послать добровольцев
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: DIPLOMACY_SEND_VOLUNTEERS_TITLE, file: localisation/russian/medieval_politics_l_russian.yml, value: Послать Наемную Рать
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: VICTORY_POINTS_6115, file: localisation/russian/medieval_victory_points_l_russian.yml, value: Тёнсберг
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: VICTORY_POINTS_6115, file: localisation/russian/victory_points_l_russian.yml, value: Осло
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: air_equipment, file: localisation/russian/research_l_russian.yml, value: Авиация
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: air_equipment, file: localisation/russian/vld_tech_theme_l_russian.yml, value: Разведка и голуби
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: nazism, file: localisation/russian/parties_l_russian.yml, value: Нацизм
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: nazism, file: localisation/russian/vld_ideologies_l_russian.yml, value: Ордынский порядок
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: tungsten_desc, file: localisation/russian/core_l_russian.yml, value: Вольфрам — редкий, прочный металл. Чаще всего его используют в производстве противотанковых снарядов, а также для станков и специальных типов запчастей.
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: tungsten_desc, file: localisation/russian/medieval_politics_l_russian.yml, value: Углеродистая тигельная и дамасская сталь высокой прочности для лучших мечей и наконечников.
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: falangism, file: localisation/russian/parties_l_russian.yml, value: Фалангизм
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: falangism, file: localisation/russian/vld_ideologies_l_russian.yml, value: Ратники
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: JAP_neutrality_DEF, file: localisation/russian/countries_l_russian.yml, value: Японская Империя
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: JAP_neutrality_DEF, file: localisation/russian/medieval_world_l_russian.yml, value: Империя Хэйан
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: VICTORY_POINTS_6287, file: localisation/russian/medieval_victory_points_l_russian.yml, value: Хедебю
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: VICTORY_POINTS_6287, file: localisation/russian/victory_points_l_russian.yml, value: Копенгаген
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: VICTORY_POINTS_6269, file: localisation/russian/victory_points_l_russian.yml, value: Иваново
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: VICTORY_POINTS_6269, file: localisation/russian/vladimir_l_russian.yml, value: Владимир
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: industry, file: localisation/russian/research_l_russian.yml, value: Промышленность
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: industry, file: localisation/russian/vld_tech_theme_l_russian.yml, value: Ремёсла и промыслы
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: leninism, file: localisation/russian/parties_l_russian.yml, value: Ленинизм
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: leninism, file: localisation/russian/vld_ideologies_l_russian.yml, value: Смердская правда
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: VICTORY_POINTS_6380, file: localisation/russian/victory_points_l_russian.yml, value: Москва
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: VICTORY_POINTS_6380, file: localisation/russian/vladimir_l_russian.yml, value: Москва
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: VICTORY_POINTS_6300, file: localisation/russian/medieval_victory_points_l_russian.yml, value: Хедебю
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: VICTORY_POINTS_6300, file: localisation/russian/victory_points_l_russian.yml, value: Росайт
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: VICTORY_POINTS_6338, file: localisation/russian/medieval_victory_points_l_russian.yml, value: Великий Булгар
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: VICTORY_POINTS_6338, file: localisation/russian/victory_points_l_russian.yml, value: Казань
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: rexism, file: localisation/russian/parties_l_russian.yml, value: Рексизм
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: rexism, file: localisation/russian/vld_ideologies_l_russian.yml, value: Воеводство
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: liberalism, file: localisation/russian/parties_l_russian.yml, value: Либерализм
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: liberalism, file: localisation/russian/vld_ideologies_l_russian.yml, value: Посадская вольница
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: neutrality, file: localisation/russian/medieval_politics_l_russian.yml, value: Княжеское Единовластие
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: neutrality, file: localisation/russian/parties_l_russian.yml, value: Нейтралитет
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: spiritual_leader, file: localisation/russian/traits_l_russian.yml, value: Духовный лидер
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: spiritual_leader, file: localisation/russian/vladimir_l_russian.yml, value: Духовный наставник
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: JAP_neutrality_ADJ, file: localisation/russian/countries_l_russian.yml, value: Японск
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: JAP_neutrality_ADJ, file: localisation/russian/medieval_world_l_russian.yml, value: Японский
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: VICTORY_POINTS_3151, file: localisation/russian/medieval_victory_points_l_russian.yml, value: Старая Ладога
+[21:00:09][no_game_date][localize.cpp:658]: l_russian: Duplicate localization found, key: VICTORY_POINTS_3151, file: localisation/russian/victory_points_l_russian.yml, value: Ленинград
