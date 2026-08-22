@@ -2,6 +2,9 @@ capital = 322
 
 set_technology = {
 	vld_tech_weapons_880 = 1
+	vld_tech_spears_880 = 1
+	vld_tech_light_cav_880 = 1
+	vld_tech_scout_pigeons_880 = 1
 	vld_tech_leather_armor = 1
 	vld_tech_monoxyle = 1
 	vld_tech_bloomery_iron = 1
@@ -25,7 +28,7 @@ set_popularities = {
 create_country_leader = {
 	name = "Ценпо Тибета"
 	desc = "Исторический правитель 880 года."
-	picture = "GFX_portrait_VLD_theorist_radomir"
+	picture = "GFX_portrait_TIB_tsenpo"
 	expire = "920.1.1"
 	ideology = despotism
 }

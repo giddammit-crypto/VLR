@@ -1,6 +1,6 @@
 ﻿l_russian:
  # --- ГОРОДА РУСИ И ЗАЛЕСЬЯ ---
- VICTORY_POINTS_3151:0 "Владимир-на-Клязьме"
+ VICTORY_POINTS_3151:0 "Старая Ладога"
  VICTORY_POINTS_6269:0 "Владимир-на-Клязьме"
  VICTORY_POINTS_6451:0 "Москов"
  VICTORY_POINTS_3684:0 "Москов"
@@ -38,8 +38,10 @@
  VICTORY_POINTS_11375:0 "Чердынь"
 
  # --- ГОРОДА ЕВРОПЫ И МИРА ---
- VICTORY_POINTS_985:0 "Царьград"
- VICTORY_POINTS_11842:0 "Царьград"
+ VICTORY_POINTS_985:0 "Царьградъ"
+ VICTORY_POINTS_11842:0 "Царьградъ"
+ VICTORY_POINTS_9833:0 "Царьградъ"
+ VICTORY_POINTS_849:0 "Царьградъ"
  VICTORY_POINTS_11500:0 "Лунденбург"
  VICTORY_POINTS_540:0 "Лунденбург"
  VICTORY_POINTS_678:0 "Йорвик"

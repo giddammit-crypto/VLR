@@ -16,15 +16,19 @@ set_popularities = {
 
 create_country_leader = {
 	name = "Король Альфонсо III Великий"
-	desc = "Король Астурии, Галисии и Леона, вождь Реконкисты."
-	picture = "GFX_portrait_asturias_alfonso.dds"
-	expire = "910.1.1"
+	desc = "Король Астурии, 866–910."
+	picture = "GFX_portrait_ASU_alfonso"
+	expire = "920.1.1"
 	ideology = despotism
 }
 
 set_technology = {
-	vld_tech_spear_infantry_1 = 1
-	vld_tech_wooden_shield_1 = 1
-	vld_tech_iron_swords = 1
-	vld_tech_chainmail_1 = 1
+	vld_tech_weapons_880 = 1
+	vld_tech_spears_880 = 1
+	vld_tech_light_cav_880 = 1
+	vld_tech_scout_pigeons_880 = 1
+	vld_tech_leather_armor = 1
+	vld_tech_monoxyle = 1
+	vld_tech_bloomery_iron = 1
+	vld_tech_siege_ram = 1
 }

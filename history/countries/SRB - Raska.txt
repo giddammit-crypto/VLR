@@ -16,14 +16,19 @@ set_popularities = {
 
 create_country_leader = {
 	name = "Великий Жупан Мутимир"
-	desc = "Правитель Сербского княжества из первой династии Властимировичей."
-	picture = "GFX_portrait_serbia_mutimir.dds"
-	expire = "891.1.1"
+	desc = "Великий жупан Рашки, ок. 850–891."
+	picture = "GFX_portrait_SRB_mutimir"
+	expire = "920.1.1"
 	ideology = despotism
 }
 
 set_technology = {
-	vld_tech_spear_infantry_1 = 1
-	vld_tech_wooden_shield_1 = 1
-	vld_tech_hunting_bows = 1
+	vld_tech_weapons_880 = 1
+	vld_tech_spears_880 = 1
+	vld_tech_light_cav_880 = 1
+	vld_tech_scout_pigeons_880 = 1
+	vld_tech_leather_armor = 1
+	vld_tech_monoxyle = 1
+	vld_tech_bloomery_iron = 1
+	vld_tech_siege_ram = 1
 }

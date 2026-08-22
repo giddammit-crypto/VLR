@@ -6,6 +6,9 @@ oob = "VLD_1936"
 # Technology
 set_technology = {
 	vld_tech_weapons_880 = 1
+	vld_tech_spears_880 = 1
+	vld_tech_light_cav_880 = 1
+	vld_tech_scout_pigeons_880 = 1
 	vld_tech_leather_armor = 1
 	vld_tech_monoxyle = 1
 	vld_tech_bloomery_iron = 1
@@ -15,7 +18,7 @@ set_technology = {
 # Politics
 set_politics = {
 	ruling_party = neutrality
-	last_election = "1935.1.1"
+	last_election = "880.1.1"
 	election_frequency = 48
 	elections_allowed = no
 }
@@ -35,6 +38,7 @@ add_ideas = {
 }
 
 # Recruited Characters
+recruit_character = VLD_oleg_veshchiy
 recruit_character = VLD_andrey_bogolyubsky
 recruit_character = VLD_rostislav_vladimirsky
 recruit_character = VLD_posadnik_suzdal

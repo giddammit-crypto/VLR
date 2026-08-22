@@ -1,0 +1,162 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_portrait_VLD_oleg"
+		texturefile = "gfx/leaders/VLD/portrait_VLD_oleg.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_NOV_vadim"
+		texturefile = "gfx/leaders/NOV/portrait_NOV_vadim.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_KIE_askold"
+		texturefile = "gfx/leaders/KIE/portrait_KIE_askold.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_SMO_stavr"
+		texturefile = "gfx/leaders/SMO/portrait_SMO_stavr.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_PLK_rogvolod"
+		texturefile = "gfx/leaders/PLK/portrait_PLK_rogvolod.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_SEV_svyatoslav"
+		texturefile = "gfx/leaders/SEV/portrait_SEV_svyatoslav.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_WES_alfred"
+		texturefile = "gfx/leaders/WES/portrait_WES_alfred.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_DNL_guthrum"
+		texturefile = "gfx/leaders/DNL/portrait_DNL_guthrum.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_BYZ_basil"
+		texturefile = "gfx/leaders/BYZ/portrait_BYZ_basil.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_ABB_mutamid"
+		texturefile = "gfx/leaders/ABB/portrait_ABB_mutamid.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_PAP_john8"
+		texturefile = "gfx/leaders/PAP/portrait_PAP_john8.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_ASU_alfonso"
+		texturefile = "gfx/leaders/ASU/portrait_ASU_alfonso.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_PLC_siemowit"
+		texturefile = "gfx/leaders/PLC/portrait_PLC_siemowit.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_HRE_louis"
+		texturefile = "gfx/leaders/HRE/portrait_HRE_louis.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_FRA_louis3"
+		texturefile = "gfx/leaders/FRA/portrait_FRA_louis3.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_BUL_boris"
+		texturefile = "gfx/leaders/BUL/portrait_BUL_boris.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_SRB_mutimir"
+		texturefile = "gfx/leaders/SRB/portrait_SRB_mutimir.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_KHZ_manasseh"
+		texturefile = "gfx/leaders/KHZ/portrait_KHZ_manasseh.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_PCH_kurkut"
+		texturefile = "gfx/leaders/PCH/portrait_PCH_kurkut.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_COR_muhammad"
+		texturefile = "gfx/leaders/COR/portrait_COR_muhammad.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_VBG_almysh"
+		texturefile = "gfx/leaders/VBG/portrait_VBG_almysh.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_VEN_orso"
+		texturefile = "gfx/leaders/VEN/portrait_VEN_orso.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_TAH_nasr"
+		texturefile = "gfx/leaders/TAH/portrait_TAH_nasr.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_TNG_xizong"
+		texturefile = "gfx/leaders/TNG/portrait_TNG_xizong.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_GUR_bhoja"
+		texturefile = "gfx/leaders/GUR/portrait_GUR_bhoja.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_DEN_sigfred"
+		texturefile = "gfx/leaders/DEN/portrait_DEN_sigfred.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_AQI_ranulf"
+		texturefile = "gfx/leaders/AQI/portrait_AQI_ranulf.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_BUR_boso"
+		texturefile = "gfx/leaders/BUR/portrait_BUR_boso.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_LOM_charles"
+		texturefile = "gfx/leaders/LOM/portrait_LOM_charles.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_ARM_ashot"
+		texturefile = "gfx/leaders/ARM/portrait_ARM_ashot.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_GEO_bagrat"
+		texturefile = "gfx/leaders/GEO/portrait_GEO_bagrat.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_IRE_flann"
+		texturefile = "gfx/leaders/IRE/portrait_IRE_flann.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_SCO_eochaid"
+		texturefile = "gfx/leaders/SCO/portrait_SCO_eochaid.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_EST_elder"
+		texturefile = "gfx/leaders/EST/portrait_EST_elder.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_PRM_kudym"
+		texturefile = "gfx/leaders/PRM/portrait_PRM_kudym.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_OGH_yabgu"
+		texturefile = "gfx/leaders/OGH/portrait_OGH_yabgu.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_LIA_abaoji"
+		texturefile = "gfx/leaders/LIA/portrait_LIA_abaoji.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_KIR_khagan"
+		texturefile = "gfx/leaders/KIR/portrait_KIR_khagan.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_DRV_mal"
+		texturefile = "gfx/leaders/DRV/portrait_DRV_mal.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_TIB_tsenpo"
+		texturefile = "gfx/leaders/TIB/portrait_TIB_tsenpo.dds"
+	}
+}

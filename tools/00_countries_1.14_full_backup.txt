@@ -385,6 +385,9 @@ CPS = "countries/Champasak.txt"
 
 # --- MEDIEVAL MOD CUSTOM TAGS (880 AD) ---
 VLD = "countries/Vladimir.txt"
+ABB = "countries/Abbasid.txt"
+KIE = "countries/Kiev.txt"
+NOV = "countries/Novgorod.txt"
 PLC = "countries/Commonwealth.txt"
 SRB = "countries/Raska.txt"
 ASU = "countries/Asturias.txt"
@@ -418,3 +421,18 @@ LIV = "countries/LivonianOrder.txt"
 CAS = "countries/Castile.txt"
 HRE = "countries/HRE.txt"
 BYZ = "countries/Byzantium.txt"
+
+# Remap vanilla tags that own medieval land onto the mod country files.
+# Last definition wins; without this the engine binds WES/TAH/COR/... to
+# vanilla Western Sahara / Tahiti / Corsica descriptors.
+WES = "countries/Wessex.txt"
+TAH = "countries/Samanids.txt"
+COR = "countries/Cordoba.txt"
+VEN = "countries/Venice.txt"
+PAL = "countries/Pala.txt"
+PRU = "countries/PrussiaTribes.txt"
+EST = "countries/EstoniaTribes.txt"
+PAP = "countries/PapalStates.txt"
+SIL = "countries/Silla.txt"
+RAS = "countries/Rashtrakuta.txt"
+GLC = "countries/GaliciaVolhynia.txt"

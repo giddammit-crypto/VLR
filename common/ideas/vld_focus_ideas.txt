@@ -1,0 +1,217 @@
+ideas = {
+	country = {
+		vld_centralized_zalesye = {
+			picture = generic_pp_unity_bonus
+			allowed = { always = yes }
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.05
+				political_power_factor = 0.05
+			}
+		}
+		vld_boyar_subdued = {
+			picture = generic_political_pressure
+			allowed = { always = yes }
+			removal_cost = -1
+			modifier = {
+				political_power_gain = 0.15
+				stability_factor = -0.02
+			}
+		}
+		vld_veche_silenced = {
+			picture = generic_intel_bonus
+			allowed = { always = yes }
+			removal_cost = -1
+			modifier = {
+				drift_defence_factor = 0.25
+				neutrality_drift = 0.03
+			}
+		}
+		vld_hereditary_crown = {
+			picture = generic_victors_of_ww1
+			allowed = { always = yes }
+			removal_cost = -1
+			modifier = {
+				political_power_factor = 0.10
+				war_support_factor = 0.05
+			}
+		}
+		vld_vladimir_metropolitan = {
+			picture = generic_pp_unity_bonus
+			allowed = { always = yes }
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.08
+				drift_defence_factor = 0.15
+			}
+		}
+		vld_vladimir_pravda = {
+			picture = generic_constitutional_guarantees
+			allowed = { always = yes }
+			removal_cost = -1
+			modifier = {
+				trade_opinion_factor = 0.10
+				production_speed_industrial_complex_factor = 0.05
+			}
+		}
+		vld_tribute_reform = {
+			picture = generic_goods_red_bonus
+			allowed = { always = yes }
+			removal_cost = -1
+			modifier = {
+				consumer_goods_factor = -0.05
+				local_resources_factor = 0.10
+			}
+		}
+		vld_golden_gates = {
+			picture = generic_wall_line
+			allowed = { always = yes }
+			removal_cost = -1
+			modifier = {
+				army_core_defence_factor = 0.10
+				production_speed_bunker_factor = 0.15
+			}
+		}
+		vld_bear_cult = {
+			picture = generic_infantry_bonus
+			allowed = { always = yes }
+			removal_cost = -1
+			modifier = {
+				army_attack_factor = 0.05
+				army_morale_factor = 0.08
+			}
+		}
+		vld_scale_armor_idea = {
+			picture = generic_armor
+			allowed = { always = yes }
+			removal_cost = -1
+			modifier = {
+				army_armor_defence_factor = 0.15
+				cavalry_defence_factor = 0.10
+			}
+		}
+		vld_zalessye_archers_idea = {
+			picture = generic_artillery_regiments
+			allowed = { always = yes }
+			removal_cost = -1
+			modifier = {
+				army_infantry_attack_factor = 0.10
+			}
+		}
+		vld_stud_farms = {
+			picture = generic_acquire_tanks
+			allowed = { always = yes }
+			removal_cost = -1
+			modifier = {
+				production_speed_arms_factory_factor = 0.05
+				cavalry_attack_factor = 0.10
+			}
+		}
+		vld_siege_masters = {
+			picture = generic_artillery_regiments
+			allowed = { always = yes }
+			removal_cost = -1
+			modifier = {
+				army_artillery_attack_factor = 0.15
+				army_attack_factor = 0.05
+			}
+		}
+		vld_river_flotilla = {
+			picture = generic_navy_bonus
+			allowed = { always = yes }
+			removal_cost = -1
+			modifier = {
+				naval_speed_factor = 0.10
+				convoy_escort_efficiency = 0.10
+			}
+		}
+		vld_standing_host = {
+			picture = generic_manpower_bonus
+			allowed = { always = yes }
+			removal_cost = -1
+			modifier = {
+				conscription_factor = 0.05
+				training_time_factor = -0.10
+			}
+		}
+		vld_white_stone_boom = {
+			picture = generic_build_infrastructure
+			allowed = { always = yes }
+			removal_cost = -1
+			modifier = {
+				production_speed_buildings_factor = 0.15
+			}
+		}
+		vld_pokrov_glory = {
+			picture = generic_morale_bonus
+			allowed = { always = yes }
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.05
+				political_power_factor = 0.05
+			}
+		}
+		vld_klyazma_trade = {
+			picture = generic_trade
+			allowed = { always = yes }
+			removal_cost = -1
+			modifier = {
+				trade_opinion_factor = 0.20
+				consumer_goods_factor = -0.03
+			}
+		}
+		vld_scriptorium_idea = {
+			picture = generic_research_bonus
+			allowed = { always = yes }
+			removal_cost = -1
+			modifier = {
+				research_speed_factor = 0.10
+			}
+		}
+		vld_murom_forges = {
+			picture = generic_production_bonus
+			allowed = { always = yes }
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = 0.15
+			}
+		}
+		vld_slavic_granary = {
+			picture = generic_agrarian_reform
+			allowed = { always = yes }
+			removal_cost = -1
+			modifier = {
+				supply_consumption_factor = -0.10
+				monthly_population = 0.15
+			}
+		}
+		vld_novgorod_hegemony = {
+			picture = generic_flexible_foreign_policy
+			allowed = { always = yes }
+			removal_cost = -1
+			modifier = {
+				trade_opinion_factor = 0.10
+				political_power_factor = 0.05
+			}
+		}
+		vld_tsargrad_pact_idea = {
+			picture = generic_constitutional_guarantees
+			allowed = { always = yes }
+			removal_cost = -1
+			modifier = {
+				research_speed_factor = 0.05
+				opinion_gain_monthly_factor = 0.15
+			}
+		}
+		vld_all_rus_tsardom = {
+			picture = generic_victors_of_ww1
+			allowed = { always = yes }
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.10
+				war_support_factor = 0.10
+				political_power_factor = 0.10
+			}
+		}
+	}
+}

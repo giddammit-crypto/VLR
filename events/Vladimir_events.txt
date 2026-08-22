@@ -519,7 +519,7 @@ country_event = {
 
 	trigger = {
 		tag = VLD
-		has_completed_focus = VLD_standing_druzhina
+		has_completed_focus = VLD_druzhina_reform
 		NOT = { has_country_flag = vld_first_tank_event_done }
 	}
 

@@ -5,8 +5,8 @@ state = {
 	manpower = 45819
 
 	history = {
-		owner = DAN
-		add_core_of = DAN
+		owner = DEN
+		add_core_of = DEN
 		
 		buildings = {
 			infrastructure = 2

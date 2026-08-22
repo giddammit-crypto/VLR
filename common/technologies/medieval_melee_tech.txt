@@ -2,10 +2,7 @@ technologies = {
 	tier_1_axes_spears = {
 		research_cost = 1.0
 		start_year = 800
-		folder = {
-			name = infantry_folder
-			position = { x = 0 y = 0 }
-		}
+		# folder removed: overlaps the canonical 880 infantry node
 		categories = {
 			infantry_weapons
 		}
@@ -22,10 +19,6 @@ technologies = {
 	carolingian_swords = {
 		research_cost = 1.5
 		start_year = 950
-		folder = {
-			name = infantry_folder
-			position = { x = 0 y = 2 }
-		}
 		categories = {
 			infantry_weapons
 		}
@@ -42,10 +35,6 @@ technologies = {
 	damascus_steel_sabres = {
 		research_cost = 2.0
 		start_year = 1150
-		folder = {
-			name = infantry_folder
-			position = { x = 0 y = 4 }
-		}
 		categories = {
 			infantry_weapons
 		}
@@ -62,10 +51,6 @@ technologies = {
 	halberds_twohanded = {
 		research_cost = 2.5
 		start_year = 1350
-		folder = {
-			name = infantry_folder
-			position = { x = 0 y = 6 }
-		}
 		categories = {
 			infantry_weapons
 		}
@@ -81,10 +66,6 @@ technologies = {
 	early_matchlock_arquebus = {
 		research_cost = 3.0
 		start_year = 1500
-		folder = {
-			name = infantry_folder
-			position = { x = 0 y = 8 }
-		}
 		categories = {
 			infantry_weapons
 		}
@@ -101,10 +82,6 @@ technologies = {
 	muskets_regimental_pikes = {
 		research_cost = 3.5
 		start_year = 1620
-		folder = {
-			name = infantry_folder
-			position = { x = 0 y = 10 }
-		}
 		categories = {
 			infantry_weapons
 		}

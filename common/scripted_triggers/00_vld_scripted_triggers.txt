@@ -1,0 +1,1 @@
+# Placeholder so replace_path = "common/scripted_triggers" does not leave an empty folder.

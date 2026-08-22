@@ -2,6 +2,9 @@ capital = 251
 
 set_technology = {
 	vld_tech_weapons_880 = 1
+	vld_tech_spears_880 = 1
+	vld_tech_light_cav_880 = 1
+	vld_tech_scout_pigeons_880 = 1
 	vld_tech_leather_armor = 1
 	vld_tech_monoxyle = 1
 	vld_tech_bloomery_iron = 1
@@ -25,7 +28,7 @@ set_popularities = {
 create_country_leader = {
 	name = "Шаман Кудым-Ош"
 	desc = "Легендарный вождь и хранитель Великой Перми."
-	picture = "GFX_portrait_VLD_chaplain_tikhon"
+	picture = "GFX_portrait_PRM_kudym"
 	expire = "1960.1.1"
 	ideology = despotism
 }

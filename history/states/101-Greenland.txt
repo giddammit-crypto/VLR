@@ -10,8 +10,8 @@ state = {
 	state_category = wasteland
 	
 	history = {
-		owner = DAN
-		add_core_of = DAN
+		owner = DEN
+		add_core_of = DEN
 		buildings = {
 			infrastructure = 1
 			12512 ={

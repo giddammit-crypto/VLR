@@ -1,0 +1,70 @@
+sub_units = {
+	artillery = {
+		abbreviation = "ART"
+		sprite = artillery
+		map_icon_category = other
+		priority = 7
+		active = no
+		type = {
+			infantry
+			support
+		}
+		group = support
+		categories = {
+			category_support
+			category_army
+		}
+		combat_width = 0
+		max_strength = 10
+		max_organisation = 30
+		manpower = 300
+		training_time = 80
+		need = { support_equipment = 10 }
+	}
+
+	engineer = {
+		abbreviation = "ENG"
+		sprite = engineer
+		map_icon_category = other
+		priority = 8
+		active = no
+		type = {
+			infantry
+			support
+		}
+		group = support
+		categories = {
+			category_support
+			category_army
+		}
+		combat_width = 0
+		max_strength = 10
+		max_organisation = 30
+		manpower = 300
+		training_time = 80
+		need = { support_equipment = 10 }
+	}
+
+	recon = {
+		abbreviation = "REC"
+		sprite = recon
+		map_icon_category = other
+		priority = 9
+		active = no
+		type = {
+			infantry
+			support
+		}
+		group = support
+		categories = {
+			category_support
+			category_army
+		}
+		combat_width = 0
+		max_strength = 10
+		max_organisation = 30
+		manpower = 300
+		training_time = 80
+		need = { support_equipment = 10 }
+	}
+}
