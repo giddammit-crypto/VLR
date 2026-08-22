@@ -254,3 +254,71 @@ countrydatabase.cpp:137: Duplicate Country Tag - WES / TAH / COR / VEN / PAL / P
 > `common/frontend/backgrounds/base_backgrounds.txt` намеренно пуст. Удаление
 > нестандартного override-контейнера возвращает ванильное поведение кнопки; кастомный
 > фон подтягивается через `GFX_frontend_bg` как основной фон меню.
+
+---
+
+## 7. РЕВИЗИЯ 2 (по прогону 15:48 — состояние репозитория после «патча» §3)
+
+**Статус:** предыдущий «патч» (§3) был применён не полностью и содержал
+неверные замены. Свежий лог (15:48) показал, что часть «исправлений» сама
+стала источником ошибок. Настоящая секция — фактические причины и реальные
+фиксы, применённые к коду.
+
+### 7.1 Подтверждённые первопричины (текущее состояние)
+
+| # | Факт | Доказательство |
+|---|---|---|
+| 1 | `generic_medieval_focus` с `factor = 1` (все страны) конкурировал с ванильным `generic_focus` за default-слот ~79 стран мира. На этапе «Calculating Checksum» движок переобрабатывал все деревья и лог обрывался на серии `Only one national focus tree should be default, switching from generic_focus to generic_medieval_focus` (79x за 1 секунду) | хвост `err2.txt` (14:51:43) — последняя запись лога перед крашем |
+| 2 | `strategic_bombing` — стат саб-юнита **strategic**, его нет у **cas**: `cas = { strategic_bombing = 0.15 }` в `vld_air_techs.txt:70` | `persistent.cpp:67: Unexpected token: strategic_bombing` (15:48) |
+| 3 | `military_factory_repair_factor` **не существует** (замена из §3.4 тоже неверна; в корпусе модов 0 вхождений). Валидный аналог: `production_speed_arms_factory_factor` | `Unknown modifier` (15:48) |
+| 4 | Категория законов рекрутства в 1.19 — **`mobilization_laws`** (не `conscription` и не `conscription_laws`). Подтверждено: валидные ключи `economy`/`trade_laws`/`country` грузятся без ошибок; `mobilization_laws` — имя слота в `idea_categories` (00_idea.txt) | `Unknown category for : conscription` (15:48) |
+| 5 | `history/countries/SPA - Nationalist Spain.txt` — мёртвый файл: тег `SPA` не зарегистрирован в сборке игрока (все 3 прогона: `SPA - is not in the tag list`), а в файле только заглушка с `capital = 0` | `countrytag.cpp:135` + `history.cpp:269` |
+| 6 | `music/vld_music.txt` был написан в несуществующем формате (`station = { }`, `song = { name = ... }`). Формат 1.19: `music_station = "имя"` + `music = { song = "имя_трека" chance = { base = N modifier = {...} } }` (сравн. Kaiserreich `music/*.txt`) | 5 ошибок `musicmanager/pdx_audio/parser` (15:48) |
+| 7 | `add_equipment_to_stockpile = { type = convoy ... }` — convoy не тип снаряжения, а специальное складское поле → `invalid database object: convoy` | `database_scoped_variables.cpp:63` (14:50, файл не менялся с тех пор) |
+| 8 | У воздушных архетипов `vld_scout_birds` / `vld_siege_engine` не было `air_map_icon_frame` | `equipment.cpp:1162: No map icon frame set for` (15:48) |
+| 9 | `breakthrough_factor` (без префикса) и `max_organisation` в блоке саб-юнита — невалидные токены 1.19 | аудит по корпусу 1.19-модов |
+| 10 | **67 дублирующихся loc-ключей на язык** внутри файлов мода («The game has loc key collisions») | полный кросс-референс `localisation/*/*.yml` |
+| 11 | 10 кастомных спрайтов фокусов (`GFX_focus_VLD_*`, текстуры в `gfx/interface/goals/`) были осиротевшими — дерево ссылалось на ванильные `GFX_goal_generic_*` | `nationalfocus.cpp:637/642: Missing icon` |
+
+### 7.2 Применённые исправления (реальные)
+
+| Файл | Было | Стало |
+|---|---|---|
+| `common/technologies/vld_air_techs.txt` | `cas = { strategic_bombing = 0.15 }` | `strategic = { strategic_bombing = 0.15 }` |
+| `common/technologies/vld_medieval_armor.txt` | `breakthrough_factor = 0.15` | `army_breakthrough_factor = 0.15` |
+| `common/technologies/medieval_melee_tech.txt` | `infantry = { ... max_organisation = 15 }` | `infantry = { ... morale = 0.15 }` |
+| `common/ideas/medieval_economy.txt` | `military_factory_repair_factor = 0.20` | `production_speed_arms_factory_factor = 0.20` |
+| `common/ideas/medieval_manpower.txt` | категория `conscription` | категория `mobilization_laws` |
+| `history/countries/SPA - Nationalist Spain.txt` | (существовал) | **удалён** |
+| `music/vld_music.txt` | `station={}`/`song={name=...}` | `music_station = "vld"` + 3 трека `music = { song = "..." }` (формат 1.19) |
+| `music/vld_music.asset` | 2 трека | + `wooden_churches_of_rus` (файл .ogg ранее не регистрировался) |
+| `common/national_focus/vladimir_grand_880.txt` | `add_equipment_to_stockpile = { type = convoy amount = 20 producer = VLD }` | `add_to_variable = { convoy = 20 }` |
+| `common/national_focus/vladimir_grand_880.txt` | 10 фокусов с `GFX_goal_generic_*` | 10 фокусов с кастомными `GFX_focus_VLD_*` (текстуры и spriteTypes уже были) |
+| `common/national_focus/generic_medieval.txt` | `factor = 1` (все страны кроме VLD) | `factor = 0` + `add = 1` только для 37 тегов мода |
+| `common/units/equipment/medieval_armor_equipment.txt` | без `air_map_icon_frame` | `air_map_icon_frame = 1` у `vld_scout_birds` и `vld_siege_engine` |
+| `localisation/{english,russian}/*.yml` | 67 дубля ключей на язык | дубли удалены (сохранён вариант из файла, грузящегося последним — видимый текст не изменился); BOM у всех `.yml` сохранён |
+
+### 7.3 Не входит в мод (файлы базовой игры / других модов стека — не чинится из этого репозитория)
+
+* `gfx/flags/CSA_neutrality.tga` — ванильный флаг CSA с неверной глубиной пикселей.
+* `GER_/SOV_super_heavy_armor_entity` — ванильная equipment-графика; в моде нет `common/equipment_graphics/`.
+* `BLT_scripted_effects.txt`, game rules `LIT_ai_behavior`/`EST_ai_behavior`,
+  `FR_SCRIPTING_FULL_AUTOMATED.txt`, `AAT_Nordics_scripted_loc.txt`,
+  `WTT_china_political_struggle_loc` — файлы других модов в стеке игрока.
+* `Invalid ideology centrism/moderatism` в историях `ANG/AZR/BRI/...` —
+  истории других модов; `centrism`/`moderatism` определены в `common/ideologies/00_ideologies.txt` мода.
+* `Invalid Decision ID` (USA_*, YUG_*, SWI_*, VIC_*), `Invalid focus for ai strategy` — ванильные AI/decision-данные.
+* `script_enum_equipment_bonus_type` — предупреждение-документация движка о ванильном перечне; для тихого лога нужно переопределять ванильный `common/scripted_enums*`, что рискованно при других модах в стеке.
+
+### 7.4 Остаточные риски (не мешают загрузке, требуют внимания)
+
+1. **11 тегов-переименований** (`WES`, `TAH`, `COR`, `VEN`, `PAL`, `PAP`, `PRU`,
+   `RAS`, `SIL`, `EST`, `GLC`) убраны из `common/country_tags/` ради тишины
+   `Duplicate Country Tag`, но файлы `history/countries/<TEG> - <Медieval-страна>.txt`
+   при этом **смешиваются с ванильными странами того же тега** (WES = West Germany
+   получает данные Wessex и т.д.). Правильное решение — см. §4.1 (свободные теги +
+   перенос owner/add_core_of в стейтах). Требует отдельной сессии.
+2. Стейты — полная копия ванильного набора (1081 шт.), пересечений провинций
+   **0** (проверено скриптом), дубли state id — **0**.
+3. Локализация: после дедупликации — 1077 уникальных ключей на язык, BOM у всех
+   `.yml`, битых UTF-8/`U+FFFD`/`\x00`/`\u00A0` в скриптах — не найдено.

@@ -33,7 +33,9 @@ ideas = {
 			modifier = {
 				consumer_goods_expected_value = 0.20
 				industrial_capacity_factory = 0.15
-				military_factory_repair_factor = 0.20
+				# military_factory_repair_factor не существует в движке 1.19;
+				# военная казна ускоряет стройку военных заводов:
+				production_speed_arms_factory_factor = 0.20
 			}
 			ai_will_do = { factor = 3 }
 		}

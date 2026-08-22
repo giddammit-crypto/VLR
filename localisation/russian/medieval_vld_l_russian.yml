@@ -3,9 +3,6 @@
  BYZ_neutrality:0 "Византийская Империя"
  BYZ_neutrality_DEF:0 "Византийская Империя"
  BYZ_neutrality_ADJ:0 "Византийский"
- HRE_neutrality:0 "Священная Римская Империя"
- HRE_neutrality_DEF:0 "Священная Римская Империя"
- HRE_neutrality_ADJ:0 "Имперский"
  VEN_democratic:0 "Светлейшая Республика Венеция"
  VEN_democratic_DEF:0 "Светлейшая Республика Венеция"
  VEN_democratic_ADJ:0 "Венецианский"
@@ -26,12 +23,6 @@
  CAS_neutrality_ADJ:0 "Кастильский"
 
  # Vladimir Names
- VLD_neutrality:0 "Владимиро-Суздальское Великое Княжество"
- VLD_neutrality_DEF:0 "Владимиро-Суздальское Великое Княжество"
- VLD_democratic:0 "Владимирская Вечевая Земля"
- VLD_democratic_DEF:0 "Владимирская Вечевая Земля"
- VLD_fascism:0 "Опричная Дружина Мономашичей"
- VLD_fascism_DEF:0 "Опричная Дружина Мономашичей"
 
  # Focuses
  VLD_slovo_o_polku:0 "Слово о Полку Владимировом"
@@ -66,8 +57,6 @@
  VLD_zalessye_clearing_desc:0 "Расчистка плодородных ополий Залесья обеспечивает стремительный рост населения и хлебных запасов."
  VLD_iron_mines_murom:0 "Муромские Болотные Руды"
  VLD_iron_mines_murom_desc:0 "Добыча руды и кузнечное дело в Муроме обеспечивают войска превосходным оружием и доспехами."
- VLD_white_stone_quarries:0 "Каменоломни Мячково и Клязьмы"
- VLD_white_stone_quarries_desc:0 "Добыча белого известняка для монументального соборного и крепостного строительства."
 
  # Decisions
  vld_dec_call_opolchenie:0 "Созвать Посадское Ополчение"

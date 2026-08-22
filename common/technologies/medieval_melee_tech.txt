@@ -155,7 +155,8 @@ technologies = {
 
 			soft_attack = 0.30
 
-			max_organisation = 15
+			# max_organisation — не стат саб-юнита; для боя ближнего боя валиден morale
+			morale = 0.15
 
 		}
 

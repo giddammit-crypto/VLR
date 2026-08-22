@@ -1,17 +1,35 @@
-music = {
-	station = {
-		name = "vld_main_theme"
-	}
+# =====================================================================
+# Музыкальный станций мода VLR (формат 1.19):
+#   music_station = "имя"  — строка, НЕ блок station = { }
+#   music = { song = "имя_трека" chance = { ... } }
+# Имена треков разрешаются через music/vld_music.asset (name -> .ogg).
+# chance: base = N; modifier = { add/factor = N <триггер> }.
+# =====================================================================
 
-	song = {
-		name = "vld_track_theme_d2"
-		chance = {
-			factor = 4
-			modifier = {
-				factor = 5
-				tag = VLD
-				has_war = no
-			}
-		}
+music_station = "vld"
+
+# Основная тема (плейлист по умолчанию, все страны)
+music = {
+	song = "maintheme"
+	chance = {
+		base = 5
+	}
+}
+
+# Альтернативная вариация — усиливается для VLD в мирное время
+music = {
+	song = "vld_track_theme_d2"
+	chance = {
+		base = 5
+		modifier = { add = 5 tag = VLD has_war = no }
+	}
+}
+
+# Деревянные церкви Руси — фоновый трек
+music = {
+	song = "wooden_churches_of_rus"
+	chance = {
+		base = 3
+		modifier = { factor = 0.5 has_war = yes }
 	}
 }
