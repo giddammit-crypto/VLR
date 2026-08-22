@@ -1,5 +1,6 @@
 ﻿
 state = {
+	owner = WLD
 	id = 111
 	name = "STATE_111" # UUSIMA
 	manpower = 559000

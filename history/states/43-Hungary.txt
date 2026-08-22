@@ -1,5 +1,6 @@
 ﻿
 state={
+	owner = WLD
 	id=43
 	name="STATE_43" # Northern Hungary
 	manpower = 3750752

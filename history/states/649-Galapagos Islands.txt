@@ -1,4 +1,5 @@
 ﻿state = {
+	owner = WLD
 	id = 649
 	name = "STATE_649"
 	state_category = small_island

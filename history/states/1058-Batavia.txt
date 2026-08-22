@@ -1,4 +1,5 @@
 ﻿state={
+	owner = WLD
 	id=1058
 	name="STATE_1058" # Batavia/Jakarta
 	manpower = 3845381

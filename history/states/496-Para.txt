@@ -1,5 +1,6 @@
 ﻿
 state = {
+	owner = WLD
 	id = 496
 	name = "STATE_496" # Minas Gerais
 	manpower = 4603600

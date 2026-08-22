@@ -122,8 +122,8 @@ sub_units = {
 		sprite = artillery
 		map_icon_category = other
 		priority = 1800
+		ai_priority = 100
 		active = yes
-
 		type = { artillery }
 		group = artillery
 		categories = {

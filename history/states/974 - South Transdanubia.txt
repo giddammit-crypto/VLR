@@ -1,4 +1,5 @@
 ﻿state = {
+	owner = WLD
 	id = 974
 	name = "STATE_974" # South Transdanubia
 	manpower = 732535
