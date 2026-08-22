@@ -1,6 +1,7 @@
-# Medieval tags + remaps only.
-# Filename is NOT 00_countries.txt so HOI4 1.19 vanilla tags still load.
-# Last definition wins for remapped vanilla tags.
+# Medieval-only country tags.
+# Keep vanilla tags out of this file: duplicate tag registrations are logged as errors
+# and may destabilize game setup on HOI4 1.19. Historical owners that use vanilla
+# tags are handled by history/countries/*.txt overrides instead.
 
 # --- CUSTOM TAGS (880 AD) ---
 VLD = "countries/Vladimir.txt"
@@ -41,15 +42,5 @@ CAS = "countries/Castile.txt"
 HRE = "countries/HRE.txt"
 BYZ = "countries/Byzantium.txt"
 
-# Remap vanilla tags that own medieval start land onto mod country files.
-WES = "countries/Wessex.txt"
-TAH = "countries/Samanids.txt"
-COR = "countries/Cordoba.txt"
-VEN = "countries/Venice.txt"
-PAL = "countries/Pala.txt"
-PRU = "countries/PrussiaTribes.txt"
-EST = "countries/EstoniaTribes.txt"
-PAP = "countries/PapalStates.txt"
-SIL = "countries/Silla.txt"
-RAS = "countries/Rashtrakuta.txt"
-GLC = "countries/GaliciaVolhynia.txt"
+# Additional non-vanilla alias used by old state/history revisions.
+KRD = "countries/Cordoba.txt"
