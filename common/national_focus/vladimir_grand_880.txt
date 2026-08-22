@@ -27,7 +27,7 @@ focus_tree = {
 	# ===== ВЕТВЬ ВЛАСТИ И ВЕЧА =====
 	focus = {
 		id = VLD_centralize_zalesye
-		icon = GFX_focus_generic_treaty
+		icon = GFX_goal_generic_forceful_treaty
 		prerequisite = { focus = VLD_monomakh_succession }
 		relative_position_id = VLD_monomakh_succession
 		x = -12
@@ -54,7 +54,7 @@ focus_tree = {
 	}
 	focus = {
 		id = VLD_veche_suppression
-		icon = GFX_focus_generic_strike_at_democracy
+		icon = GFX_goal_generic_political_pressure
 		prerequisite = { focus = VLD_boyar_duma_subjugation }
 		relative_position_id = VLD_boyar_duma_subjugation
 		x = 0
@@ -141,7 +141,7 @@ focus_tree = {
 	# ===== ВЕТВЬ ВОЕННОЙ СИЛЫ =====
 	focus = {
 		id = VLD_druzhina_reform
-		icon = GFX_focus_generic_military_mission
+		icon = GFX_goal_generic_allies_build_infantry
 		prerequisite = { focus = VLD_monomakh_succession }
 		relative_position_id = VLD_monomakh_succession
 		x = -4
@@ -246,7 +246,7 @@ focus_tree = {
 	# ===== ВЕТВЬ ЗОДЧЕСТВА И ЗЕМЛИ =====
 	focus = {
 		id = VLD_white_stone_quarries
-		icon = GFX_focus_generic_industry_1
+		icon = GFX_goal_generic_construct_civ_factory
 		prerequisite = { focus = VLD_monomakh_succession }
 		relative_position_id = VLD_monomakh_succession
 		x = 4
@@ -259,7 +259,7 @@ focus_tree = {
 	}
 	focus = {
 		id = VLD_church_of_intercession
-		icon = GFX_focus_generic_social_services
+		icon = GFX_goal_generic_national_unity
 		prerequisite = { focus = VLD_white_stone_quarries }
 		relative_position_id = VLD_white_stone_quarries
 		x = 0
@@ -287,7 +287,7 @@ focus_tree = {
 	}
 	focus = {
 		id = VLD_clearing_the_wild_woods
-		icon = GFX_focus_generic_agriculture
+		icon = GFX_goal_generic_positive_trade_relations
 		prerequisite = { focus = VLD_klyazma_trade_route }
 		relative_position_id = VLD_klyazma_trade_route
 		x = 0
@@ -334,7 +334,7 @@ focus_tree = {
 	}
 	focus = {
 		id = VLD_monastery_scriptoriums
-		icon = GFX_focus_generic_social_services
+		icon = GFX_goal_generic_national_unity
 		prerequisite = { focus = VLD_salt_mines_of_galich }
 		relative_position_id = VLD_salt_mines_of_galich
 		x = 0
@@ -392,7 +392,7 @@ focus_tree = {
 	}
 	focus = {
 		id = VLD_subjugate_murom
-		icon = GFX_focus_generic_provoke_war
+		icon = GFX_goal_generic_major_war
 		prerequisite = { focus = VLD_subjugate_suzdal }
 		relative_position_id = VLD_subjugate_suzdal
 		x = 0
@@ -449,7 +449,7 @@ focus_tree = {
 	}
 	focus = {
 		id = VLD_crush_khazar_vassals
-		icon = GFX_focus_generic_strike_at_democracy
+		icon = GFX_goal_generic_political_pressure
 		prerequisite = { focus = VLD_conquest_of_bulgar }
 		relative_position_id = VLD_conquest_of_bulgar
 		x = 0

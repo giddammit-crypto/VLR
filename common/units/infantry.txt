@@ -1,4 +1,0 @@
-# Vanilla infantry / cavalry stay defined by the base game.
-# Extra medieval line battalions live in medieval_subunits.txt.
-sub_units = {
-}

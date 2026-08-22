@@ -1,5 +1,3 @@
-music_station = "vld_radio"
-
 music = {
 	song = "vld_track_theme_d2"
 	chance = {

@@ -1,4 +1,0 @@
-# Do not redefine vanilla NSB chassis (light_tank_chassis / medium_tank_chassis /
-# super_heavy_tank_chassis). Incomplete overrides crash HOI4 1.19 during equipment init.
-equipments = {
-}

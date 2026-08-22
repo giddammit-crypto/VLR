@@ -2,8 +2,12 @@ focus_tree = {
 	id = generic_medieval_focus
 	country = {
 		factor = 1
+		modifier = {
+			factor = 0
+			tag = VLD
+		}
 	}
-	default = yes
+	default = no
 	reset_on_civilwar = no
 
 	focus = {
