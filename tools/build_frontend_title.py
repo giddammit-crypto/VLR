@@ -89,11 +89,11 @@ def main() -> None:
         "-stroke", "rgba(22,13,4,0.90)",
         "-strokewidth", "4",
         "-fill", "rgba(22,13,4,0.90)",
-        "-annotate", "+1076+968", AUTHOR,
+        "-annotate", "+1186+948", AUTHOR,
         "-stroke", "#332006",
         "-strokewidth", "1",
         "-fill", "#edd08b",
-        "-annotate", "+1070+964", AUTHOR,
+        "-annotate", "+1180+944", AUTHOR,
         str(OUT),
     ]
     run(args)
