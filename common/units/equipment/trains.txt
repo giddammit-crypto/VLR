@@ -1,0 +1,25 @@
+equipments = {
+	train_equipment = {
+		year = 880
+		is_archetype = yes
+		is_buildable = no
+		picture = archetype_train_equipment
+		type = train
+		group_by = archetype
+		interface_category = interface_category_land
+		
+		max_strength = 10
+		reliability = 0.85
+		build_cost_ic = 5
+		resources = {
+			wood = 1
+		}
+	}
+
+	train_equipment_1 = {
+		year = 880
+		archetype = train_equipment
+		priority = 10
+		build_cost_ic = 5
+	}
+}

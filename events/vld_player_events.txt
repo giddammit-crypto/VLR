@@ -1,0 +1,31 @@
+add_namespace = vld_player
+
+# Венчание Андрея Боголюбского / Перенос великокняжеского стола
+country_event = {
+	id = vld_player.1
+	title = vld_player.1.t
+	desc = vld_player.1.d
+	picture = GFX_report_event_vladimir_coronation
+
+	is_triggered_only = yes
+
+	option = {
+		name = vld_player.1.a
+		ai_chance = { factor = 90 }
+		
+		add_stability = 0.10
+		add_war_support = 0.05
+		set_capital = 253
+		add_political_power = 120
+		
+		news_event = { id = vld_news.1 days = 1 }
+	}
+
+	option = {
+		name = vld_player.1.b
+		ai_chance = { factor = 10 }
+		
+		add_stability = -0.05
+		add_political_power = -50
+	}
+}

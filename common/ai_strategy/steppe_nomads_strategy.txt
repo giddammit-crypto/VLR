@@ -1,0 +1,30 @@
+steppe_nomad_behavior = {
+	enable = {
+		OR = {
+			tag = PCH
+			tag = KHZ
+			tag = TRK
+		}
+	}
+	abort = {
+		always = no
+	}
+
+	ai_strategy = {
+		type = unit_ratio
+		id = cavalry
+		value = 60
+	}
+
+	ai_strategy = {
+		type = declare_war
+		id = VLD
+		value = 150
+	}
+
+	ai_strategy = {
+		type = conquer
+		id = 226
+		value = 200
+	}
+}

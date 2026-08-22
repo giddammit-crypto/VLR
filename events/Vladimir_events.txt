@@ -1,0 +1,787 @@
+add_namespace = vld_event
+
+# 1. Открытие Золотых Ворот
+country_event = {
+	id = vld_event.1
+	title = vld_event.1.t
+	desc = vld_event.1.d
+	picture = GFX_report_event_soviet_soldiers
+
+	is_triggered_only = yes
+
+	option = {
+		name = vld_event.1.a
+		add_stability = 0.05
+		add_political_power = 25
+	}
+	option = {
+		name = vld_event.1.b
+		army_experience = 15
+		add_war_support = 0.05
+	}
+}
+
+# 2. Колокол созывает Вече
+country_event = {
+	id = vld_event.2
+	title = vld_event.2.t
+	desc = vld_event.2.d
+	picture = GFX_report_event_gathering_protest
+
+	is_triggered_only = yes
+
+	option = {
+		name = vld_event.2.a
+		add_popularity = {
+			ideology = democratic
+			popularity = 0.15
+		}
+		add_political_power = 50
+	}
+	option = {
+		name = vld_event.2.b
+		add_popularity = {
+			ideology = neutrality
+			popularity = 0.15
+		}
+		add_stability = 0.05
+	}
+	option = {
+		name = vld_event.2.c
+		add_popularity = {
+			ideology = communism
+			popularity = 0.15
+		}
+		add_war_support = 0.05
+	}
+}
+
+# 3. Кризис на границе с СССР
+country_event = {
+	id = vld_event.3
+	title = vld_event.3.t
+	desc = vld_event.3.d
+	picture = GFX_report_event_soldiers_marching
+
+	trigger = {
+		tag = VLD
+		NOT = { has_country_flag = vld_oka_border_crisis_done }
+		date > 1936.5.1
+	}
+
+	mean_time_to_happen = {
+		days = 60
+	}
+
+	option = {
+		name = vld_event.3.a
+		set_country_flag = vld_oka_border_crisis_done
+		add_war_support = 0.10
+		add_opinion_modifier = {
+			target = SOV
+			modifier = negative_30
+		}
+	}
+	option = {
+		name = vld_event.3.b
+		set_country_flag = vld_oka_border_crisis_done
+		add_stability = 0.05
+		add_political_power = -30
+	}
+}
+
+# 4. Находка в Успенском соборе
+country_event = {
+	id = vld_event.4
+	title = vld_event.4.t
+	desc = vld_event.4.d
+	picture = GFX_report_event_001
+
+	trigger = {
+		tag = VLD
+		NOT = { has_country_flag = vld_relic_found }
+		date > 1936.8.1
+	}
+
+	mean_time_to_happen = {
+		days = 90
+	}
+
+	option = {
+		name = vld_event.4.a
+		set_country_flag = vld_relic_found
+		add_war_support = 0.10
+		add_stability = 0.05
+		add_political_power = 50
+	}
+}
+
+# 5. Бунт в Шуйских мануфактурах
+country_event = {
+	id = vld_event.5
+	title = vld_event.5.t
+	desc = vld_event.5.d
+	picture = GFX_report_event_worker_protests
+
+	trigger = {
+		tag = VLD
+		NOT = { has_country_flag = vld_shuya_strike_handled }
+		date > 1937.2.1
+	}
+
+	mean_time_to_happen = {
+		days = 120
+	}
+
+	option = {
+		name = vld_event.5.a
+		set_country_flag = vld_shuya_strike_handled
+		add_political_power = -50
+		add_stability = 0.05
+	}
+	option = {
+		name = vld_event.5.b
+		set_country_flag = vld_shuya_strike_handled
+		add_timed_idea = {
+			idea = vld_shuya_strike
+			days = 90
+		}
+	}
+}
+
+# 6. Дипломатическая миссия в Европу
+country_event = {
+	id = vld_event.6
+	title = vld_event.6.t
+	desc = vld_event.6.d
+	picture = GFX_report_event_generic_sign_treaty1
+
+	is_triggered_only = yes
+
+	option = {
+		name = vld_event.6.a
+		add_opinion_modifier = {
+			target = ENG
+			modifier = positive_50
+		}
+		add_opinion_modifier = {
+			target = FRA
+			modifier = positive_50
+		}
+		add_political_power = 40
+	}
+}
+
+# 7. Перенос ставки в Суздаль
+country_event = {
+	id = vld_event.7
+	title = vld_event.7.t
+	desc = vld_event.7.d
+	picture = GFX_report_event_generic_conference
+
+	is_triggered_only = yes
+
+	option = {
+		name = vld_event.7.a
+		253 = {
+			add_building_construction = {
+				type = bunker
+				level = 2
+				instant_build = yes
+				province = 3370
+			}
+		}
+		army_experience = 10
+	}
+}
+
+# 8. Ультиматум Коминтерна
+country_event = {
+	id = vld_event.8
+	title = vld_event.8.t
+	desc = vld_event.8.d
+	picture = GFX_report_event_soviet_soldiers
+
+	is_triggered_only = yes
+
+	option = {
+		name = vld_event.8.a
+		SOV = {
+			annex_country = {
+				target = VLD
+				transfer_troops = yes
+			}
+		}
+	}
+	option = {
+		name = vld_event.8.b
+		SOV = {
+			puppet = VLD
+		}
+		add_stability = -0.10
+	}
+	option = {
+		name = vld_event.8.c
+		create_wargoal = {
+			type = annex_everything
+			target = SOV
+		}
+		add_war_support = 0.20
+	}
+}
+
+# 9. Коронация во Владимире
+country_event = {
+	id = vld_event.9
+	title = vld_event.9.t
+	desc = vld_event.9.d
+	picture = GFX_report_event_001
+
+	is_triggered_only = yes
+
+	option = {
+		name = vld_event.9.a
+		add_stability = 0.10
+		add_political_power = 100
+	}
+}
+
+# 10. Возрождение Белокаменной Руси
+country_event = {
+	id = vld_event.10
+	title = vld_event.10.t
+	desc = vld_event.10.d
+	picture = GFX_report_event_001
+
+	is_triggered_only = yes
+
+	option = {
+		name = vld_event.10.a
+		add_stability = 0.20
+		add_war_support = 0.20
+		add_political_power = 150
+	}
+}
+
+# ====================================================
+# СЕРИЯ A: ПОЛИТИЧЕСКИЙ ВЗРЫВ 1936-37
+# ====================================================
+
+# 21. Возвращение Наследника
+country_event = {
+	id = vld_event.21
+	title = vld_event.21.t
+	desc = vld_event.21.d
+	picture = GFX_report_event_001
+
+	trigger = {
+		tag = VLD
+		date > 1936.3.1
+		NOT = { has_country_flag = vld_event_21_done }
+	}
+
+	mean_time_to_happen = { days = 40 }
+
+	option = {
+		name = vld_event.21.a
+		set_country_flag = vld_event_21_done
+		add_popularity = { ideology = neutrality popularity = 0.15 }
+		add_political_power = 50
+	}
+	option = {
+		name = vld_event.21.b
+		set_country_flag = vld_event_21_done
+		add_popularity = { ideology = democratic popularity = 0.10 }
+		add_stability = 0.05
+	}
+}
+
+# 22. Манифест Посадника
+country_event = {
+	id = vld_event.22
+	title = vld_event.22.t
+	desc = vld_event.22.d
+	picture = GFX_report_event_gathering_protest
+
+	trigger = {
+		tag = VLD
+		date > 1936.4.1
+		NOT = { has_country_flag = vld_event_22_done }
+	}
+
+	mean_time_to_happen = { days = 45 }
+
+	option = {
+		name = vld_event.22.a
+		set_country_flag = vld_event_22_done
+		add_popularity = { ideology = democratic popularity = 0.20 }
+		add_political_power = 40
+	}
+	option = {
+		name = vld_event.22.b
+		set_country_flag = vld_event_22_done
+		add_stability = 0.05
+		add_popularity = { ideology = neutrality popularity = 0.05 }
+	}
+}
+
+# 23. Саботаж на Клязьме
+country_event = {
+	id = vld_event.23
+	title = vld_event.23.t
+	desc = vld_event.23.d
+	picture = GFX_report_event_worker_protests
+
+	trigger = {
+		tag = VLD
+		date > 1936.7.1
+		NOT = { has_country_flag = vld_event_23_done }
+	}
+
+	mean_time_to_happen = { days = 60 }
+
+	option = {
+		name = vld_event.23.a
+		set_country_flag = vld_event_23_done
+		253 = {
+			damage_building = {
+				type = infrastructure
+				damage = 1
+			}
+		}
+		add_political_power = -30
+	}
+}
+
+# 24. Провозглашение независимости Церкви
+country_event = {
+	id = vld_event.24
+	title = vld_event.24.t
+	desc = vld_event.24.d
+	picture = GFX_report_event_001
+
+	trigger = {
+		tag = VLD
+		date > 1936.9.1
+		NOT = { has_country_flag = vld_event_24_done }
+	}
+
+	mean_time_to_happen = { days = 50 }
+
+	option = {
+		name = vld_event.24.a
+		set_country_flag = vld_event_24_done
+		add_stability = 0.08
+		add_political_power = 60
+	}
+}
+
+# ====================================================
+# СЕРИЯ Б: ВНЕШНИЕ ОТНОШЕНИЯ И УЛЬТИМАТУМЫ
+# ====================================================
+
+# 25. Советский Ультиматум: Ульяновск/Муром
+country_event = {
+	id = vld_event.25
+	title = vld_event.25.t
+	desc = vld_event.25.d
+	picture = GFX_report_event_soviet_soldiers
+
+	trigger = {
+		tag = VLD
+		NOT = { has_country_flag = vld_sov_ultimatum_done }
+		date > 1937.6.1
+	}
+
+	mean_time_to_happen = { days = 90 }
+
+	option = {
+		name = vld_event.25.a
+		set_country_flag = vld_sov_ultimatum_done
+		add_war_support = 0.15
+		create_wargoal = {
+			type = annex_everything
+			target = SOV
+		}
+	}
+	option = {
+		name = vld_event.25.b
+		set_country_flag = vld_sov_ultimatum_done
+		add_stability = -0.15
+		add_political_power = -50
+	}
+}
+
+# 26. Дипломатический прием в Берлине
+country_event = {
+	id = vld_event.26
+	title = vld_event.26.t
+	desc = vld_event.26.d
+	picture = GFX_report_event_generic_sign_treaty1
+
+	is_triggered_only = yes
+
+	option = {
+		name = vld_event.26.a
+		add_opinion_modifier = { target = GER modifier = positive_50 }
+		add_political_power = 40
+	}
+	option = {
+		name = vld_event.26.b
+		add_opinion_modifier = { target = GER modifier = negative_30 }
+		add_stability = 0.03
+	}
+}
+
+# 27. Гарантии от Парижа
+country_event = {
+	id = vld_event.27
+	title = vld_event.27.t
+	desc = vld_event.27.d
+	picture = GFX_report_event_generic_conference
+
+	is_triggered_only = yes
+
+	option = {
+		name = vld_event.27.a
+		FRA = { give_guarantee = VLD }
+		add_stability = 0.05
+	}
+}
+
+# 28. Гражданская война в Испании: Мы и Они
+country_event = {
+	id = vld_event.28
+	title = vld_event.28.t
+	desc = vld_event.28.d
+	picture = GFX_report_event_soldiers_marching
+
+	trigger = {
+		tag = VLD
+		has_global_flag = spanish_civil_war_flag
+		NOT = { has_country_flag = vld_spain_stance_done }
+	}
+
+	mean_time_to_happen = { days = 20 }
+
+	option = {
+		name = vld_event.28.a
+		set_country_flag = vld_spain_stance_done
+		add_war_support = 0.05
+		army_experience = 10
+	}
+	option = {
+		name = vld_event.28.b
+		set_country_flag = vld_spain_stance_done
+		add_stability = 0.05
+	}
+}
+
+# ====================================================
+# СЕРИЯ В: ВНУТРЕННИЕ СМУТЫ И ДОСТИЖЕНИЯ
+# ====================================================
+
+# 29. Забастовка Московских Трамвайщиков
+country_event = {
+	id = vld_event.29
+	title = vld_event.29.t
+	desc = vld_event.29.d
+	picture = GFX_report_event_worker_protests
+
+	trigger = {
+		tag = VLD
+		owns_state = 219
+		date > 1937.3.1
+		NOT = { has_country_flag = vld_tram_strike_done }
+	}
+
+	mean_time_to_happen = { days = 80 }
+
+	option = {
+		name = vld_event.29.a
+		set_country_flag = vld_tram_strike_done
+		add_political_power = -40
+		add_stability = 0.03
+	}
+	option = {
+		name = vld_event.29.b
+		set_country_flag = vld_tram_strike_done
+		add_stability = -0.05
+	}
+}
+
+# 30. Первый Владимирский Танк
+country_event = {
+	id = vld_event.30
+	title = vld_event.30.t
+	desc = vld_event.30.d
+	picture = GFX_report_event_001
+
+	trigger = {
+		tag = VLD
+		has_completed_focus = VLD_standing_druzhina
+		NOT = { has_country_flag = vld_first_tank_event_done }
+	}
+
+	mean_time_to_happen = { days = 30 }
+
+	option = {
+		name = vld_event.30.a
+		set_country_flag = vld_first_tank_event_done
+		army_experience = 15
+		add_tech_bonus = {
+			name = vld_tank_bonus
+			bonus = 0.5
+			uses = 1
+			category = armor
+		}
+	}
+}
+
+# 31. Наводнение на Волге
+country_event = {
+	id = vld_event.31
+	title = vld_event.31.t
+	desc = vld_event.31.d
+	picture = GFX_report_event_001
+
+	trigger = {
+		tag = VLD
+		date > 1937.4.1
+		NOT = { has_country_flag = vld_volga_flood_done }
+	}
+
+	mean_time_to_happen = { days = 70 }
+
+	option = {
+		name = vld_event.31.a
+		set_country_flag = vld_volga_flood_done
+		add_political_power = -30
+		248 = {
+			damage_building = {
+				type = infrastructure
+				damage = 1
+			}
+		}
+	}
+}
+
+# 32. Загадка Суздальских Подземелий
+country_event = {
+	id = vld_event.32
+	title = vld_event.32.t
+	desc = vld_event.32.d
+	picture = GFX_report_event_001
+
+	trigger = {
+		tag = VLD
+		date > 1937.8.1
+		NOT = { has_country_flag = vld_suzdal_dungeon_done }
+	}
+
+	mean_time_to_happen = { days = 80 }
+
+	option = {
+		name = vld_event.32.a
+		set_country_flag = vld_suzdal_dungeon_done
+		add_political_power = 60
+		add_stability = 0.05
+	}
+}
+
+# 33. Восстание в Шуе
+country_event = {
+	id = vld_event.33
+	title = vld_event.33.t
+	desc = vld_event.33.d
+	picture = GFX_report_event_worker_protests
+
+	trigger = {
+		tag = VLD
+		communism > 0.35
+		NOT = { has_government = communism }
+		NOT = { has_country_flag = vld_shuya_revolt_done }
+	}
+
+	mean_time_to_happen = { days = 40 }
+
+	option = {
+		name = vld_event.33.a
+		set_country_flag = vld_shuya_revolt_done
+		add_stability = -0.10
+		add_popularity = { ideology = communism popularity = -0.15 }
+		add_political_power = -50
+	}
+}
+
+# ====================================================
+# СЕРИЯ Г: СЮЖЕТНЫЕ АРКИ
+# ====================================================
+
+# 34. Трагедия на границе
+country_event = {
+	id = vld_event.34
+	title = vld_event.34.t
+	desc = vld_event.34.d
+	picture = GFX_report_event_soldiers_marching
+
+	trigger = {
+		tag = VLD
+		date > 1938.1.1
+		NOT = { has_country_flag = vld_border_tragedy_done }
+	}
+
+	mean_time_to_happen = { days = 100 }
+
+	option = {
+		name = vld_event.34.a
+		set_country_flag = vld_border_tragedy_done
+		add_war_support = 0.10
+		add_opinion_modifier = { target = SOV modifier = negative_50 }
+	}
+}
+
+# 35. Коронация Великого Князя (Ивент)
+country_event = {
+	id = vld_event.35
+	title = vld_event.35.t
+	desc = vld_event.35.d
+	picture = GFX_report_event_001
+
+	is_triggered_only = yes
+
+	option = {
+		name = vld_event.35.a
+		set_politics = {
+			ruling_party = neutrality
+			elections_allowed = no
+		}
+		add_stability = 0.15
+		add_political_power = 120
+	}
+}
+
+# 36. Капитуляция Москвы / Триумф
+country_event = {
+	id = vld_event.36
+	title = vld_event.36.t
+	desc = vld_event.36.d
+	picture = GFX_report_event_001
+
+	trigger = {
+		tag = VLD
+		owns_state = 219
+		has_war_with = SOV
+		SOV = { surrender_progress > 0.5 }
+		NOT = { has_country_flag = vld_triumph_sov_done }
+	}
+
+	mean_time_to_happen = { days = 15 }
+
+	option = {
+		name = vld_event.36.a
+		set_country_flag = vld_triumph_sov_done
+		add_war_support = 0.20
+		add_stability = 0.15
+		add_political_power = 150
+	}
+}
+
+# 37. Подписание Пакта Риббентропа-Молотова: Наши Опасения
+country_event = {
+	id = vld_event.37
+	title = vld_event.37.t
+	desc = vld_event.37.d
+	picture = GFX_report_event_generic_sign_treaty1
+
+	trigger = {
+		tag = VLD
+		has_global_flag = molotov_ribbentrop_pact_signed
+		NOT = { has_country_flag = vld_mr_pact_reaction_done }
+	}
+
+	mean_time_to_happen = { days = 10 }
+
+	option = {
+		name = vld_event.37.a
+		set_country_flag = vld_mr_pact_reaction_done
+		add_war_support = 0.10
+		add_political_power = 30
+	}
+}
+
+# 38. Присоединение Рязани
+country_event = {
+	id = vld_event.38
+	title = vld_event.38.t
+	desc = vld_event.38.d
+	picture = GFX_report_event_001
+
+	trigger = {
+		tag = VLD
+		owns_state = 254
+		NOT = { has_country_flag = vld_ryazan_union_done }
+	}
+
+	mean_time_to_happen = { days = 20 }
+
+	option = {
+		name = vld_event.38.a
+		set_country_flag = vld_ryazan_union_done
+		add_manpower = 15000
+		add_political_power = 50
+		add_stability = 0.05
+	}
+}
+
+# 39. Попытка Коммунистического Переворота
+country_event = {
+	id = vld_event.39
+	title = vld_event.39.t
+	desc = vld_event.39.d
+	picture = GFX_report_event_worker_protests
+
+	trigger = {
+		tag = VLD
+		communism > 0.30
+		NOT = { has_government = communism }
+		NOT = { has_country_flag = vld_coup_attempt_done }
+	}
+
+	mean_time_to_happen = { days = 60 }
+
+	option = {
+		name = vld_event.39.a
+		set_country_flag = vld_coup_attempt_done
+		add_stability = -0.15
+		add_political_power = -75
+		add_popularity = { ideology = communism popularity = -0.15 }
+	}
+	option = {
+		name = vld_event.39.b
+		set_country_flag = vld_coup_attempt_done
+		set_politics = {
+			ruling_party = communism
+			elections_allowed = no
+		}
+		add_stability = -0.10
+	}
+}
+
+# 40. Сбор русских земель: Эндшпиль
+country_event = {
+	id = vld_event.40
+	title = vld_event.40.t
+	desc = vld_event.40.d
+	picture = GFX_report_event_001
+
+	is_triggered_only = yes
+
+	option = {
+		name = vld_event.40.a
+		set_cosmetic_tag = VLD_WHITE_STONE_EMPIRE
+		add_stability = 0.25
+		add_war_support = 0.25
+		add_political_power = 200
+	}
+}

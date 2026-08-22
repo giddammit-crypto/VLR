@@ -1,0 +1,34 @@
+spriteTypes = {
+	# Главный утвержденный фон меню (Триумф у Золотых Ворот)
+	spriteType = {
+		name = "GFX_frontend_bg"
+		texturefile = "gfx/interface/vld_frontend_bg.dds"
+	}
+
+	# Резервная привязка для кастомного контейнера интерфейса
+	spriteType = {
+		name = "GFX_vld_frontend_bg"
+		texturefile = "gfx/interface/vld_frontend_bg.dds"
+		effectFile = "gfx/FX/buttonstate_nodowneffect.lua"
+	}
+
+	# Подложка под описание
+	spriteType = {
+		name = "GFX_vld_parchment_plate"
+		texturefile = "gfx/interface/vld_parchment_plate.dds"
+	}
+
+	# Малый гербовый лев для плашки
+	spriteType = {
+		name = "GFX_vld_lion_icon_small"
+		texturefile = "gfx/interface/vld_lion_icon_small.dds"
+	}
+
+	# Стилизованные кнопки меню
+	spriteType = {
+		name = "GFX_vld_main_menu_button"
+		texturefile = "gfx/interface/vld_menu_button_strip.dds"
+		noOfFrames = 3
+		effectFile = "gfx/FX/buttonstate.lua"
+	}
+}

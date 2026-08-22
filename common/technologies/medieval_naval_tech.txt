@@ -1,0 +1,111 @@
+technologies = {
+	viking_longship_drakkar = {
+		research_cost = 1.0
+		start_year = 800
+		folder = {
+			name = naval_folder
+			position = { x = 6 y = 0 }
+		}
+		categories = {
+			naval_equipment
+		}
+		ai_will_do = { factor = 10 }
+		navy_speed_factor = 0.10
+		path = {
+			path = {
+				lead_to_tech = byzantine_dromon
+			}
+		}
+	}
+
+	byzantine_dromon = {
+		research_cost = 1.5
+		start_year = 850
+		folder = {
+			name = naval_folder
+			position = { x = 6 y = 2 }
+		}
+		categories = {
+			naval_equipment
+		}
+		ai_will_do = { factor = 10 }
+		navy_screen_attack_factor = 0.15
+		path = {
+			path = {
+				lead_to_tech = slavic_koch_lodya
+			}
+		}
+	}
+
+	slavic_koch_lodya = {
+		research_cost = 2.0
+		start_year = 1100
+		folder = {
+			name = naval_folder
+			position = { x = 6 y = 4 }
+		}
+		categories = {
+			naval_equipment
+		}
+		ai_will_do = { factor = 10 }
+		convoy_escort_efficiency = 0.20
+		path = {
+			path = {
+				lead_to_tech = mediterranean_galley
+			}
+		}
+	}
+
+	mediterranean_galley = {
+		research_cost = 2.5
+		start_year = 1250
+		folder = {
+			name = naval_folder
+			position = { x = 6 y = 6 }
+		}
+		categories = {
+			naval_equipment
+		}
+		ai_will_do = { factor = 10 }
+		navy_capital_attack_factor = 0.20
+		path = {
+			path = {
+				lead_to_tech = great_cogg_nef
+			}
+		}
+	}
+
+	great_cogg_nef = {
+		research_cost = 3.0
+		start_year = 1400
+		folder = {
+			name = naval_folder
+			position = { x = 6 y = 8 }
+		}
+		categories = {
+			naval_equipment
+		}
+		ai_will_do = { factor = 10 }
+		navy_capital_defence_factor = 0.25
+		path = {
+			path = {
+				lead_to_tech = carrack_galleon
+			}
+		}
+	}
+
+	carrack_galleon = {
+		research_cost = 3.5
+		start_year = 1550
+		folder = {
+			name = naval_folder
+			position = { x = 6 y = 10 }
+		}
+		categories = {
+			naval_equipment
+		}
+		ai_will_do = { factor = 10 }
+		navy_capital_attack_factor = 0.35
+		navy_capital_defence_factor = 0.35
+	}
+}

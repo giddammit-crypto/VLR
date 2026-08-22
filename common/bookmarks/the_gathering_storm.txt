@@ -1,0 +1,29 @@
+bookmarks = {
+	bookmark = {
+		name = "GATHERING_OF_RUS_880_NAME"
+		desc = "GATHERING_OF_RUS_880_DESC"
+		date = 880.1.1.12
+		picture = "GFX_select_date_1936"
+		default_country = "VLD"
+		default = yes
+
+		"VLD" = {
+			history = "VLD_GATHERING_880_INFO"
+			ideology = neutrality
+			ideas = {
+				vld_white_stone_heritage
+				vld_veche_traditions
+				vld_druzhina_corps
+			}
+			focuses = {
+				VLD_autocracy_of_vladimir
+				VLD_standing_druzhina
+				VLD_holy_relics_veneration
+			}
+		}
+
+		"---" = {
+			history = "OTHER_MEDIEVAL_REALMS_INFO"
+		}
+	}
+}

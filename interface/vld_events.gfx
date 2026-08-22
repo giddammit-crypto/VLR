@@ -1,0 +1,14 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_report_event_vladimir_coronation"
+		texturefile = "gfx/event_pictures/report_event_vladimir_coronation.dds"
+	}
+	spriteType = {
+		name = "GFX_report_event_steppe_raid"
+		texturefile = "gfx/event_pictures/report_event_steppe_raid.dds"
+	}
+	spriteType = {
+		name = "GFX_news_event_vladimir_rise"
+		texturefile = "gfx/event_pictures/news_event_vladimir_rise.dds"
+	}
+}

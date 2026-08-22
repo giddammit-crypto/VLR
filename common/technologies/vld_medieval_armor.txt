@@ -1,0 +1,126 @@
+technologies = {
+	vld_tech_leather_armor = {
+		research_cost = 1.0
+		start_year = 880
+		folder = {
+			name = armour_folder
+			position = { x = 0 y = 0 }
+		}
+		categories = {
+			armor
+		}
+		ai_will_do = { factor = 20 }
+		path = {
+			path = {
+				lead_to_tech = vld_tech_chainmail
+			}
+		}
+		army_infantry_defence_factor = 0.05
+	}
+
+	vld_tech_chainmail = {
+		prerequisites = {
+			vld_tech_leather_armor
+		}
+		research_cost = 1.2
+		start_year = 880
+		folder = {
+			name = armour_folder
+			position = { x = 0 y = 2 }
+		}
+		categories = {
+			armor
+		}
+		ai_will_do = { factor = 20 }
+		army_armor_factor = 0.08
+		experience_loss_factor = -0.05
+	}
+
+	vld_tech_heavy_cavalry = {
+		research_cost = 1.5
+		start_year = 950
+		ahead_penalty_factor = 2.0
+		folder = {
+			name = armour_folder
+			position = { x = 2 y = 2 }
+		}
+		categories = {
+			armor
+		}
+		ai_will_do = { factor = 15 }
+		path = {
+			path = {
+				lead_to_tech = vld_tech_lamellar
+			}
+		}
+		cavalry_breakthrough_factor = 0.20
+		cavalry_attack_factor = 0.10
+	}
+
+	vld_tech_lamellar = {
+		prerequisites = {
+			vld_tech_heavy_cavalry
+		}
+		research_cost = 2.0
+		start_year = 1100
+		ahead_penalty_factor = 2.0
+		folder = {
+			name = armour_folder
+			position = { x = 2 y = 4 }
+		}
+		categories = {
+			armor
+		}
+		ai_will_do = { factor = 15 }
+		path = {
+			path = {
+				lead_to_tech = vld_tech_wagon_fort
+			}
+		}
+		army_armor_factor = 0.15
+		cavalry_defence_factor = 0.10
+	}
+
+	vld_tech_wagon_fort = {
+		prerequisites = {
+			vld_tech_lamellar
+		}
+		research_cost = 2.2
+		start_year = 1250
+		ahead_penalty_factor = 2.0
+		folder = {
+			name = armour_folder
+			position = { x = 2 y = 6 }
+		}
+		categories = {
+			armor
+		}
+		ai_will_do = { factor = 15 }
+		path = {
+			path = {
+				lead_to_tech = vld_tech_plate_armor
+			}
+		}
+		army_core_defence_factor = 0.20
+		breakthrough_factor = 0.15
+	}
+
+	vld_tech_plate_armor = {
+		prerequisites = {
+			vld_tech_wagon_fort
+		}
+		research_cost = 2.5
+		start_year = 1400
+		ahead_penalty_factor = 2.0
+		folder = {
+			name = armour_folder
+			position = { x = 2 y = 8 }
+		}
+		categories = {
+			armor
+		}
+		ai_will_do = { factor = 15 }
+		army_armor_factor = 0.25
+		army_infantry_defence_factor = 0.20
+	}
+}

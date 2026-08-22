@@ -1,0 +1,62 @@
+capital = 253
+
+# OOB
+oob = "VLD_1936"
+
+# Technology
+set_technology = {
+	vld_tech_weapons_880 = 1
+	vld_tech_leather_armor = 1
+	vld_tech_monoxyle = 1
+	vld_tech_bloomery_iron = 1
+	vld_tech_siege_ram = 1
+}
+
+# Politics
+set_politics = {
+	ruling_party = neutrality
+	last_election = "1935.1.1"
+	election_frequency = 48
+	elections_allowed = no
+}
+
+set_popularities = {
+	neutrality = 60
+	democratic = 20
+	communism = 15
+	fascism = 5
+}
+
+# Ideas
+add_ideas = {
+	vld_white_stone_heritage
+	vld_veche_traditions
+	vld_druzhina_corps
+}
+
+# Recruited Characters
+recruit_character = VLD_andrey_bogolyubsky
+recruit_character = VLD_rostislav_vladimirsky
+recruit_character = VLD_posadnik_suzdal
+recruit_character = VLD_commissar_marfa
+recruit_character = VLD_oprichnik_malyuta
+recruit_character = VLD_artyom_shcherbatov
+recruit_character = VLD_sergey_suzdaltsev
+recruit_character = VLD_dmitry_volzhsky
+recruit_character = VLD_valery_peresvet
+recruit_character = VLD_boris_rostovsky
+recruit_character = VLD_nikolay_nizhegorodsky
+recruit_character = VLD_voivode_kovrov
+recruit_character = VLD_ilya_muromets_modern
+recruit_character = VLD_dmitry_ryazantsev
+recruit_character = VLD_pavel_shcherbakov
+recruit_character = VLD_mikhail_klyazminsky
+recruit_character = VLD_vasily_lebedev
+recruit_character = VLD_general_infantry
+recruit_character = VLD_general_armor
+recruit_character = VLD_stepan_kostromskoy
+recruit_character = VLD_mikhail_tulsky
+recruit_character = VLD_air_sokol
+recruit_character = VLD_alexey_pereslavsky
+recruit_character = VLD_matvey_volkov
+recruit_character = VLD_admiral_ermolay

@@ -1,0 +1,298 @@
+guiTypes = {
+	# =======================================================
+	# БАЗОВЫЙ КОНТЕЙНЕР ЭКРАНА (ВКЛЮЧАЕТ БЛОК ОПИСАНИЯ И АВТОРА)
+	# =======================================================
+	containerWindowType = {
+		name = "frontend_background"
+		position = { x = 0 y = 0 }
+		size = { 
+			width = 1920 
+			height = 1080 
+			min = { width = 100% height = 100% }
+			max = { width = 100% height = 10000 }
+			preserve_aspect_ratio = yes
+		}
+		Orientation = center
+		Origo = center
+		clipping = no
+
+		# Фоновый арт мода
+		iconType = {
+			name = "vld_frontend_bg_img"
+			spriteType = "GFX_frontend_bg"
+			position = { x = 0 y = 0 }
+			Orientation = "CENTER"
+			centerposition = yes
+			alwaystransparent = yes
+		}
+
+		# ---------------------------------------------------
+		# БЛОК ОПИСАНИЯ И АВТОРА (ЛЕВЫЙ ВЕРХНИЙ УГОЛ)
+		# ---------------------------------------------------
+		containerWindowType = {
+			name = "vld_author_credits_panel"
+			position = { x = 35 y = 35 }
+			size = { width = 460 height = 145 }
+			Orientation = UPPER_LEFT
+
+			# Темная полупрозрачная подложка
+			background = {
+				name = "vld_credits_plate"
+				spriteType = "GFX_tiling_sort_button"
+				alwaystransparent = yes
+			}
+
+			# Название модификации
+			instantTextBoxType = {
+				name = "vld_title_text"
+				position = { x = 20 y = 15 }
+				font = "hoi_24header"
+				text = "ВЛАДИМИРСКАЯ РУСЬ (VIII–XIV вв.)"
+				maxWidth = 420
+				maxHeight = 30
+				fixedsize = yes
+				format = left
+				alwaystransparent = yes
+			}
+
+			# Жанр
+			instantTextBoxType = {
+				name = "vld_genre_text"
+				position = { x = 20 y = 48 }
+				font = "hoi_18mbs"
+				text = "Альтернативная История"
+				maxWidth = 420
+				maxHeight = 22
+				fixedsize = yes
+				format = left
+				alwaystransparent = yes
+			}
+
+			# Создатель
+			instantTextBoxType = {
+				name = "vld_author_text"
+				position = { x = 20 y = 74 }
+				font = "hoi_18mbs"
+				text = "Разработка: Амброзиев Олег"
+				maxWidth = 420
+				maxHeight = 22
+				fixedsize = yes
+				format = left
+				alwaystransparent = yes
+			}
+
+			# Стартовая дата
+			instantTextBoxType = {
+				name = "vld_era_text"
+				position = { x = 20 y = 104 }
+				font = "hoi_16mbs"
+				text = "Старт: 880 год от Р.Х."
+				maxWidth = 420
+				maxHeight = 20
+				fixedsize = yes
+				format = left
+				alwaystransparent = yes
+			}
+		}
+	}
+
+	# =======================================================
+	# ЦЕНТРИРОВАННАЯ ПАНЕЛЬ ОСНОВНЫХ КНОПОК МЕНЮ
+	# =======================================================
+	containerWindowType = {
+		name = "mainmenu_panel_top"
+		position = { x = -160 y = -140 }
+		size = { width = 320 height = 395 }
+		Orientation = CENTER
+
+		background = {
+			name = "main_menu_bg"
+			spriteType = "GFX_tiling_frontend_bg"
+		}
+
+		ButtonType = {
+			name = "single_player_button"
+			position = { x = 16 y = 18 }
+			quadTextureSprite = "GFX_main_lobby_button"
+			font = "hoi_24header"
+			text = "НАЧАТЬ ПОХОД"
+			
+			clicksound = click_default
+			pdx_tooltip = "START_SINGLE_PLAYER"
+		}
+
+		ButtonType = {
+			name = "multi_player_button"
+			position = { x = 16 y = 68 }
+			quadTextureSprite = "GFX_main_lobby_button"
+			font = "hoi_24header"
+			text = "РАТНЫЙ СОЮЗ"
+			clicksound = click_default
+			pdx_tooltip = "START_MULTI_PLAYER"
+		}
+
+		ButtonType = {
+			name = "settings_button"
+			position = { x = 16 y = 118 }
+			quadTextureSprite = "GFX_main_lobby_button"
+			font = "hoi_24header"
+			text = "НАСТРОЙКИ"
+			clicksound = click_default
+			pdx_tooltip = "OPTIONS"
+		}
+
+		ButtonType = {
+			name = "credits_button"
+			position = { x = 16 y = 168 }
+			quadTextureSprite = "GFX_main_lobby_button"
+			font = "hoi_24header"
+			text = "АВТОРЫ"
+			clicksound = click_default
+			pdx_tooltip = "CREDITS"
+		}
+
+		ButtonType = {
+			name = "nudge_wiki_button"
+			position = { x = 16 y = 218 }
+			quadTextureSprite = "GFX_main_lobby_button"
+			font = "hoi_24header"
+			text = "ЛЕТОПИСИ"
+			clicksound = click_default
+		}
+
+		ButtonType = {
+			name = "exit_button"
+			position = { x = 16 y = 278 }
+			quadTextureSprite = "GFX_main_lobby_button"
+			font = "hoi_24header"
+			text = "ВЫХОД"
+			clicksound = click_default
+			pdx_tooltip = "EXIT_GAME"
+		}
+	}
+
+	# =======================================================
+	# МЕНЮ ОДИНОЧНОЙ ИГРЫ
+	# =======================================================
+	containerWindowType = {
+		name = "mainmenu_single_player"
+		position = { x = -160 y = -140 }
+		size = { width = 320 height = 395 }
+		Orientation = CENTER
+				
+		background = {
+			name = "Background"		
+			quadTextureSprite = "GFX_tiled_window"
+		}
+		
+		ButtonType = {
+			name = "sp_continue_button"
+			position = { x = 16 y = 18 }
+			quadTextureSprite = "GFX_main_lobby_button"	
+			buttonText = "FE_CONTINUE"
+			buttonFont = "hoi_24header"
+			clicksound = click_default
+			oversound = ui_menu_over
+		}
+		
+		iconType = {
+			name = "sp_continue_flag_left"
+			quadTextureSprite = "GFX_flag_small2_not_masked"
+			position = { x = 35 y = 22 }
+			Orientation = "UPPER_LEFT"
+			alwaystransparent = yes
+		}
+		
+		iconType = {
+			name = "sp_continue_flag_left_overlay"
+			quadTextureSprite = "GFX_flag_small2_not_masked"
+			position = { x = 35 y = 22 }
+			Orientation = "UPPER_LEFT"
+			alwaystransparent = yes
+		}
+		
+		iconType = {
+			name = "sp_continue_flag_right"
+			quadTextureSprite = "GFX_flag_small2_not_masked"
+			position = { x = 245 y = 22 }
+			Orientation = "UPPER_LEFT"
+			alwaystransparent = yes
+		}
+		
+		iconType = {
+			name = "sp_continue_flag_right_overlay"
+			quadTextureSprite = "GFX_flag_small2_not_masked"
+			position = { x = 245 y = 22 }
+			Orientation = "UPPER_LEFT"
+			alwaystransparent = yes
+		}
+		
+		ButtonType = {
+			name = "sp_new_button"
+			position = { x = 16 y = 58 }
+			quadTextureSprite = "GFX_main_lobby_button"	
+			buttonText = "FE_NEW"
+			buttonFont = "hoi_24header"
+			clicksound = click_default
+			oversound = ui_menu_over
+		}
+		
+		ButtonType = {
+			name = "sp_load_button"
+			position = { x = 16 y = 98 }
+			quadTextureSprite = "GFX_main_lobby_button"	
+			buttonText = "MENU_BAR_LOAD"
+			buttonFont = "hoi_24header"
+			clicksound = click_default
+			oversound = ui_menu_over
+		}
+
+		ButtonType = {
+			name = "sp_tutorial_button"
+			position = { x = 16 y = 138 }
+			quadTextureSprite = "GFX_main_lobby_button"	
+			buttonText = "FE_TUTORIAL"
+			buttonFont = "hoi_24header"
+			clicksound = click_default
+			oversound = ui_menu_over
+		}
+		
+		ButtonType = {
+			name = "sp_back_button"
+			position = { x = 16 y = 218 }
+			quadTextureSprite = "GFX_main_lobby_button"	
+			buttonText = "BACK"
+			buttonFont = "hoi_24header"
+			clicksound = click_close
+			oversound = ui_menu_over
+			shortcut = "ESCAPE"
+		}
+	}
+
+	# =======================================================
+	# ОТКЛЮЧЕНИЕ ВАНИЛЬНЫХ БАННЕРОВ И ЛОГОТИПОВ
+	# =======================================================
+	containerWindowType = {
+		name = "mainmenu_panel_bottom"
+		position = { x = 9999 y = 9999 }
+		size = { width = 320 height = 395 }
+	}
+
+	containerWindowType = {
+		name = "mainmenu_panel_upperleft"
+		position = { x = 9999 y = 9999 }
+		size = { width = 256 height = 768 }
+	}
+
+	containerWindowType = {
+		name = "mainmenu_panel_upperright"
+		position = { x = 9999 y = 9999 }
+		size = { width = 256 height = 768 }
+	}
+
+	containerWindowType = {
+		name = "mainmenu_dlc_ownership"
+		position = { x = 9999 y = 9999 }
+		size = { width = 370 height = 684 }
+	}
+}

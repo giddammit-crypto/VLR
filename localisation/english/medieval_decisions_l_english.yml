@@ -1,0 +1,37 @@
+﻿l_english:
+ vld_propaganda_category_title:0 "Princely Word and Assembly Bell"
+ vld_political_actions_category_title:0 "Princely Justice and Judgment"
+ vld_logistics_category_title:0 "Trade Routes and River Portages"
+
+ vld_send_heralds:0 "Dispatch Princely Heralds"
+ vld_send_heralds_desc:0 "Royal heralds travel to market squares and towns, proclaiming the Prince's decree and calling for loyalty to the throne."
+
+ vld_bayan_tales:0 "Tales of Bayans and Gusli Songs"
+ vld_bayan_tales_desc:0 "Legendary bards sing epics of our ancestors' heroic deeds, bolstering the martial morale of the host."
+
+ vld_lower_obrok:0 "Lighten Tribute and Manorial Dues"
+ vld_lower_obrok_desc:0 "Temporary tax relief for yeomen and artisans to ease social unrest and ensure realm stability."
+
+ vld_crush_bandits:0 "Disperse Forest Outlaws"
+ vld_crush_bandits_desc:0 "Dispatching mounted knights into the wilderness to hunt down outlaws and marauders."
+
+ vld_pacify_veche:0 "Pacify the Unruly Borough"
+ vld_pacify_veche_desc:0 "Stationing retainers in craftsman quarters to prevent urban riots and assembly insubordination."
+
+ vld_quell_peasant_riots:0 "Suppress Serf Uprisings"
+ vld_quell_peasant_riots_desc:0 "Restoring order in rebellious rural pogosts and enforcing feudal obligations."
+
+ vld_ban_veche:0 "Lower the Assembly Bell"
+ vld_ban_veche_desc:0 "Definitive abolition of town assemblies. The sacred bell is removed and stored in the Grand Princely treasury."
+
+ vld_church_censorship:0 "Episcopal Oversight of Chronicles"
+ vld_church_censorship_desc:0 "All monastic scripts and royal chronicles undergo strict doctrinal inspection by church prelates."
+
+ vld_clear_river_routes:0 "Clear River Portages and Canals"
+ vld_clear_river_routes_desc:0 "Dredging shallow channels and paving timber corduroys across Oka, Klyazma, and Volga portages."
+
+ vld_requisition_wagons:0 "Muster Merchant Supply Wagons"
+ vld_requisition_wagons_desc:0 "Temporary levy of merchant riverboats and wagons to rush arrows, iron, and grain to the frontline host."
+
+ vld_white_stone_cathedral_construction:0 "Erect the White-Stone Assumption Cathedral in Vladimir"
+ vld_white_stone_cathedral_construction_desc:0 "The Grand Prince summons master masons to erect a monumental white-stone cathedral in the capital, an enduring bastion of faith and authority across Zalesye."

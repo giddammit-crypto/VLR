@@ -1,0 +1,93 @@
+equipments = {
+	light_tank_chassis = {
+		year = 880
+		is_archetype = yes
+		is_buildable = no
+		picture = archetype_light_tank_equipment
+		type = armor
+		group_by = archetype
+		interface_category = interface_category_land
+		
+		max_strength = 2
+		reliability = 0.85
+		maximum_speed = 12
+		build_cost_ic = 2.0
+		resources = {
+			steel = 1
+		}
+	}
+
+	vld_light_cavalry_equipment_1 = {
+		year = 880
+		archetype = light_tank_chassis
+		priority = 10
+		maximum_speed = 12
+		soft_attack = 8
+		hard_attack = 2
+		breakthrough = 6
+		armor_value = 5
+		build_cost_ic = 2.0
+	}
+
+	medium_tank_chassis = {
+		year = 880
+		is_archetype = yes
+		is_buildable = no
+		picture = archetype_medium_tank_equipment
+		type = armor
+		group_by = archetype
+		interface_category = interface_category_land
+		
+		max_strength = 2
+		reliability = 0.85
+		maximum_speed = 8
+		build_cost_ic = 4.0
+		resources = {
+			steel = 2
+		}
+	}
+
+	vld_heavy_druzhina_equipment_1 = {
+		year = 950
+		archetype = medium_tank_chassis
+		priority = 20
+		maximum_speed = 8
+		soft_attack = 16
+		hard_attack = 6
+		breakthrough = 15
+		armor_value = 20
+		build_cost_ic = 4.0
+	}
+
+	super_heavy_tank_chassis = {
+		year = 880
+		is_archetype = yes
+		is_buildable = no
+		picture = archetype_super_heavy_tank_equipment
+		type = armor
+		group_by = archetype
+		interface_category = interface_category_land
+		
+		max_strength = 5
+		reliability = 0.90
+		maximum_speed = 4
+		build_cost_ic = 8.0
+		resources = {
+			wood = 2
+			steel = 2
+		}
+	}
+
+	vld_gulyay_gorod_equipment_1 = {
+		year = 1150
+		archetype = super_heavy_tank_chassis
+		priority = 30
+		maximum_speed = 4
+		soft_attack = 25
+		hard_attack = 10
+		defense = 35
+		breakthrough = 25
+		armor_value = 35
+		build_cost_ic = 8.0
+	}
+}

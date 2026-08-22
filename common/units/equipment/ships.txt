@@ -1,0 +1,83 @@
+equipments = {
+	ship_hull_light = {
+		year = 880
+		is_archetype = yes
+		is_buildable = no
+		picture = archetype_destroyer
+		type = ship
+		group_by = archetype
+		interface_category = interface_category_sea
+		
+		max_strength = 30
+		reliability = 0.85
+		maximum_speed = 20
+		build_cost_ic = 20
+		resources = {
+			wood = 1
+		}
+	}
+
+	vld_boat_1 = {
+		year = 880
+		archetype = ship_hull_light
+		priority = 10
+		build_cost_ic = 20
+		sub_detection = 10
+		naval_speed = 20
+	}
+
+	ship_hull_cruiser = {
+		year = 880
+		is_archetype = yes
+		is_buildable = no
+		picture = archetype_light_cruiser
+		type = ship
+		group_by = archetype
+		interface_category = interface_category_sea
+		
+		max_strength = 60
+		reliability = 0.85
+		maximum_speed = 16
+		build_cost_ic = 40
+		resources = {
+			wood = 2
+		}
+	}
+
+	vld_galley_1 = {
+		year = 880
+		archetype = ship_hull_cruiser
+		priority = 10
+		build_cost_ic = 40
+		naval_speed = 16
+		lg_attack = 6
+	}
+
+	ship_hull_heavy = {
+		year = 880
+		is_archetype = yes
+		is_buildable = no
+		picture = archetype_battleship
+		type = ship
+		group_by = archetype
+		interface_category = interface_category_sea
+		
+		max_strength = 120
+		reliability = 0.85
+		maximum_speed = 12
+		build_cost_ic = 80
+		resources = {
+			wood = 3
+			steel = 1
+		}
+	}
+
+	vld_dromon_1 = {
+		year = 950
+		archetype = ship_hull_heavy
+		priority = 20
+		build_cost_ic = 80
+		naval_speed = 12
+		hg_attack = 12
+	}
+}

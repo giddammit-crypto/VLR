@@ -1,0 +1,36 @@
+equipments = {
+	support_equipment = {
+		year = 880
+		is_archetype = yes
+		is_buildable = no
+		picture = archetype_support_equipment
+		type = support
+		group_by = archetype
+		interface_category = interface_category_land
+		
+		max_strength = 1
+		reliability = 0.85
+		build_cost_ic = 1.0
+		resources = {
+			wood = 1
+			steel = 1
+		}
+	}
+
+	vld_support_equipment_1 = {
+		year = 880
+		archetype = support_equipment
+		priority = 10
+		build_cost_ic = 1.0
+		soft_attack = 2
+		defense = 5
+	}
+	
+	support_equipment_1 = {
+		year = 880
+		archetype = support_equipment
+		is_buildable = no
+		active = no
+		build_cost_ic = 1.0
+	}
+}

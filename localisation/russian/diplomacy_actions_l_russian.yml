@@ -1,0 +1,36 @@
+﻿l_russian:
+ # --- ОСНОВНЫЕ ДИПЛОМАТИЧЕСКИЕ ДЕЙСТВИЯ ---
+ DIPLOMACY_JUSTIFY_WAR_GOAL_TITLE:0 "Объявить Феодальную Вражду"
+ DIPLOMACY_JUSTIFY_WAR_GOAL_DESC:0 "Собрать свидетельства о нарушении крестного целования или заявить династические права на удел."
+ 
+ DIPLOMACY_DECLARE_WAR_TITLE:0 "Пойти Ратью (Объявить Войну)"
+ DIPLOMACY_DECLARE_WAR_DESC:0 "Направить гонца с объявлением ратного похода и обнажить мечи."
+ 
+ DIPLOMACY_CALL_ALLIES_TITLE:0 "Призвать Союзных Князей"
+ DIPLOMACY_CALL_ALLIES_DESC:0 "Послать грамоты с требованием ратной помощи по крестному целованию."
+ 
+ DIPLOMACY_JOIN_WAR_TITLE:0 "Вступить в Ратный Поход"
+ 
+ DIPLOMACY_SEND_VOLUNTEERS_TITLE:0 "Послать Наемную Дружину"
+ DIPLOMACY_SEND_VOLUNTEERS_DESC:0 "Отправить отряд варяжских или половецких витязей на помощь соседнему государству."
+ 
+ DIPLOMACY_LEND_LEASE_TITLE:0 "Отправить Ратный Обоз"
+ DIPLOMACY_LEND_LEASE_DESC:0 "Направить обозы с кольчугами, мечами, зерном и смолой."
+ 
+ DIPLOMACY_NON_AGGRESSION_PACT_TITLE:0 "Рядная Грамота о Мире"
+ DIPLOMACY_NON_AGGRESSION_PACT_DESC:0 "Скрепить клятву на кресте о взаимном ненападении и ненарушении межей."
+ 
+ DIPLOMACY_GIVE_GUARANTEE_TITLE:0 "Взять под Княжеское Покровительство"
+ DIPLOMACY_GIVE_GUARANTEE_DESC:0 "Обещать защиту удела от любого посягательства ценой собственного меча."
+ 
+ DIPLOMACY_CREATE_FACTION_TITLE:0 "Утвердить Великий Ратный Союз"
+ DIPLOMACY_CREATE_FACTION_DESC:0 "Создать военную коалицию княжеств и королевств для общего похода."
+ 
+ DIPLOMACY_MILITARY_ACCESS_TITLE:0 "Испросить Право Прохода Рати"
+ DIPLOMACY_MILITARY_ACCESS_DESC:0 "Получить дозволение вести войско через чужие волости без разорения сел."
+
+ # --- СТАТУСЫ СУБЪЕКТОВ (МАРИОНЕТОК) ---
+ AUTONOMY_PUPPET:0 "Вассальный Удел"
+ AUTONOMY_INTEGRATED_PUPPET:0 "Княжеское Наместничество"
+ AUTONOMY_COLONY:0 "Данническая Земля"
+ AUTONOMY_DOMINION:0 "Союзный Удельный Стол"

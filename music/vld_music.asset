@@ -1,0 +1,13 @@
+# Главная тема (воспроизводится при запуске игры, на экранах загрузки и в главном меню)
+music = {
+	name = "maintheme"
+	file = "vld_maintheme_d2.ogg"
+	volume = 0.85
+}
+
+# Регистрация трека для ротации в плейлисте
+music = {
+	name = "vld_track_theme_d2"
+	file = "vld_maintheme_d2.ogg"
+	volume = 0.80
+}

@@ -1,0 +1,14 @@
+ideas = {
+	country = {
+		vld_steppe_tribute = {
+			picture = generic_goods_red_bonus
+			allowed = {
+				always = yes
+			}
+			modifier = {
+				consumer_goods_factor = 0.05
+				political_power_gain = -0.10
+			}
+		}
+	}
+}

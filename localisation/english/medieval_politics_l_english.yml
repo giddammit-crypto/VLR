@@ -1,0 +1,73 @@
+﻿l_english:
+ # Ideologies
+ neutrality:0 "Feudal Autocracy"
+ neutrality_desc:0 "Autocratic rule of a sovereign princely dynasty supported by boyars and knights."
+ neutrality_noun:0 "Autocracy"
+ democratic:0 "Veche Republic"
+ democratic_desc:0 "Commercial republican governance guided by the town bell assembly and merchant guilds."
+ democratic_noun:0 "Veche"
+ fascism:0 "Militarist Order"
+ fascism_desc:0 "Crusading knightly orders and expansionist steppe khaganates."
+ fascism_noun:0 "Order"
+ communism:0 "Communal Theocracy"
+ communism_desc:0 "Egalitarian monastic communes and fraternal peasant communities."
+ communism_noun:0 "Commune"
+
+ FEUDAL_AUTOCRACY:0 "Feudal Autocracy"
+ FEUDAL_AUTOCRACY_DESC:0 "Sovereignty rests entirely within the hands of the Grand Prince by divine right."
+ VECHE_DEMOCRACY:0 "Veche Republic"
+ VECHE_DEMOCRACY_DESC:0 "The sacred assembly bell gathers free burghers upon Cathedral Square."
+ MILITARIST_ORDER:0 "Militarist Order"
+ MILITARIST_ORDER_DESC:0 "Devotion to the cross and sword governed by martial statutes."
+ COMMUNAL_THEOCRACY:0 "Communal Theocracy"
+ COMMUNAL_THEOCRACY_DESC:0 "Fraternal agrarian commune under apostolic guidance."
+
+ # Diplomacy
+ DIPLOMACY_JUSTIFY_WAR_TITLE:0 "Declare Feudal Blood Feud"
+ DIPLOMACY_SEND_VOLUNTEERS_TITLE:0 "Dispatch Mercenary Host"
+ DIPLOMACY_LEND_LEASE_TITLE:0 "Send Supply Wagon Train"
+ DIPLOMACY_CREATE_FACTION_TITLE:0 "Form Sovereign Coalition"
+
+ # Conscription Laws
+ idea_knyaz_druzhina:0 "Princely Retinue"
+ idea_knyaz_druzhina_desc:0 "Only the steel-clad knights and elite champions take the field."
+ idea_boyar_levy:0 "Boyar Estate Levy"
+ idea_boyar_levy_desc:0 "Muster of landed gentry and feudal retainers."
+ idea_posad_opolchenie:0 "Burgher and Peasant Levy"
+ idea_posad_opolchenie_desc:0 "Craftsmen and yeomen muster with spears and shields."
+ idea_total_levy:0 "Total Realm Levies"
+ idea_total_levy_desc:0 "Universal conscription of all able-bodied men."
+ idea_last_cross_kiss:0 "Solemn Oath to the Cross"
+ idea_last_cross_kiss_desc:0 "Sacred covenant to defend the holy land to the last man."
+
+ # Economy Laws
+ idea_polyudie_economy:0 "Traditional Polyudie"
+ idea_polyudie_economy_desc:0 "Annual winter royal tribute collection circuit."
+ idea_charter_graves:0 "Royal Charters and Administrative Pogosts"
+ idea_charter_graves_desc:0 "Systematic tax assessment and royal fortified garrisons."
+ idea_war_levy_economy:0 "War Campaign Contribution"
+ idea_war_levy_economy_desc:0 "Directing all blacksmiths and armories toward the grand host."
+ idea_siege_state_economy:0 "Fortress Siege Economy"
+ idea_siege_state_economy_desc:0 "Concentrating all provisions and arms behind citadel walls."
+
+ # Trade Laws
+ idea_autarkic_subsistence:0 "Closed Manorial Subsistence"
+ idea_autarkic_subsistence_desc:0 "Self-contained manorial economy with minimal export."
+ idea_portage_tolls:0 "Portage and River Tolls"
+ idea_portage_tolls_desc:0 "Levying customs on foreign trade caravans and merchant riverboats."
+ idea_open_merchant_courts:0 "Open Foreign Merchant Courts"
+ idea_open_merchant_courts_desc:0 "Free access for Hanseatic, Byzantine, and foreign merchants."
+
+ # Medieval Resources
+ oil:0 "Pitch and Tar"
+ oil_desc:0 "Tree resin and tar essential for caulking longships, torches, and incendiary siphons."
+ aluminium:0 "Copper and Bronze"
+ aluminium_desc:0 "Copper, tin, and bronze used in bell founding, coinage, and master craft."
+ rubber:0 "Leather and Furs"
+ rubber_desc:0 "Treated leather, hide, and precious furs for horse barding, armor strapping, and trade."
+ tungsten:0 "Fine Tempered Steel"
+ tungsten_desc:0 "High-carbon crucible and damascus steel forged for elite blades and armaments."
+ chromium:0 "White Limestone"
+ chromium_desc:0 "Quarried white limestone for monumental cathedral and kremlin citadel construction."
+ steel:0 "Bog Iron"
+ steel_desc:0 "Malleable wrought iron smelted from local bog ores in bloomery furnaces."

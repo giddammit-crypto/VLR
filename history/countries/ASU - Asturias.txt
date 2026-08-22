@@ -1,0 +1,30 @@
+capital = 171
+
+set_politics = {
+	ruling_party = neutrality
+	last_election = "880.1.1"
+	election_frequency = 48
+	elections_allowed = no
+}
+
+set_popularities = {
+	neutrality = 85
+	fascism = 10
+	democratic = 5
+	communism = 0
+}
+
+create_country_leader = {
+	name = "Король Альфонсо III Великий"
+	desc = "Король Астурии, Галисии и Леона, вождь Реконкисты."
+	picture = "GFX_portrait_asturias_alfonso.dds"
+	expire = "910.1.1"
+	ideology = despotism
+}
+
+set_technology = {
+	vld_tech_spear_infantry_1 = 1
+	vld_tech_wooden_shield_1 = 1
+	vld_tech_iron_swords = 1
+	vld_tech_chainmail_1 = 1
+}

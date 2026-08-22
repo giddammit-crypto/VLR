@@ -1,0 +1,18 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_tech_heavy_druzhina_medium"
+		texturefile = "gfx/interface/technologies/tech_heavy_druzhina.dds"
+	}
+	spriteType = {
+		name = "GFX_tech_gulyay_gorod_medium"
+		texturefile = "gfx/interface/technologies/tech_gulyay_gorod.dds"
+	}
+	spriteType = {
+		name = "GFX_tech_siege_trebuchet_medium"
+		texturefile = "gfx/interface/technologies/tech_siege_trebuchet.dds"
+	}
+	spriteType = {
+		name = "GFX_tech_vladimir_longship_medium"
+		texturefile = "gfx/interface/technologies/tech_vladimir_longship.dds"
+	}
+}

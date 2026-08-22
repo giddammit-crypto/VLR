@@ -1,0 +1,33 @@
+capital = 225
+
+set_technology = {
+	vld_tech_weapons_880 = 1
+	vld_tech_leather_armor = 1
+	vld_tech_monoxyle = 1
+	vld_tech_bloomery_iron = 1
+	vld_tech_siege_ram = 1
+	vld_tech_composite_bow = 1
+	vld_tech_heavy_cavalry = 1
+}
+
+set_politics = {
+	ruling_party = neutrality
+	last_election = "1936.1.1"
+	election_frequency = 48
+	elections_allowed = no
+}
+
+set_popularities = {
+	neutrality = 75
+	fascism = 20
+	democratic = 5
+	communism = 0
+}
+
+create_country_leader = {
+	name = "Каган Иосиф"
+	desc = "Верховный правитель Хазарского каганата."
+	picture = "GFX_portrait_VLD_andrey_bogolyubsky"
+	expire = "1960.1.1"
+	ideology = despotism
+}

@@ -1,0 +1,39 @@
+technologies = {
+	# 880 ГОД: Речные Струги и Ладьи
+	vld_tech_river_boats_880 = {
+		enable_equipments = {
+			vld_boat_1
+			vld_galley_1
+		}
+		research_cost = 1.0
+		start_year = 880
+		
+		folder = {
+			name = naval_folder
+			position = { x = 0 y = 0 }
+		}
+		
+		ai_will_do = {
+			factor = 5
+		}
+	}
+
+	# 950 ГОД: Огненосные Галеры-Дромоны
+	vld_tech_dromons_950 = {
+		enable_equipments = {
+			vld_dromon_1
+		}
+		prerequisites = { vld_tech_river_boats_880 = yes }
+		research_cost = 1.5
+		start_year = 950
+		
+		folder = {
+			name = naval_folder
+			position = { x = 2 y = 2 }
+		}
+		
+		ai_will_do = {
+			factor = 4
+		}
+	}
+}

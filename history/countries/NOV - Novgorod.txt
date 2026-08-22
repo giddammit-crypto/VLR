@@ -1,0 +1,31 @@
+capital = 218
+
+set_technology = {
+	vld_tech_weapons_880 = 1
+	vld_tech_leather_armor = 1
+	vld_tech_monoxyle = 1
+	vld_tech_bloomery_iron = 1
+	vld_tech_siege_ram = 1
+}
+
+set_politics = {
+	ruling_party = democratic
+	last_election = "1936.1.1"
+	election_frequency = 48
+	elections_allowed = yes
+}
+
+set_popularities = {
+	democratic = 65
+	neutrality = 25
+	communism = 0
+	fascism = 10
+}
+
+create_country_leader = {
+	name = "Посадник Гостомысл"
+	desc = "Выборный глава Новгородского веча."
+	picture = "GFX_portrait_VLD_posadnik_suzdal"
+	expire = "1960.1.1"
+	ideology = conservatism
+}

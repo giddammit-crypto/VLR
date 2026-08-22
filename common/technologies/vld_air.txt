@@ -1,0 +1,55 @@
+technologies = {
+	# 880 ГОД: Засечные Разведчики (Истребители)
+	vld_tech_scout_network_880 = {
+		enable_equipments = {
+			vld_scout_pigeons_1
+		}
+		research_cost = 1.0
+		start_year = 880
+		
+		folder = {
+			name = air_techs_folder
+			position = { x = 0 y = 0 }
+		}
+		
+		ai_will_do = {
+			factor = 5
+		}
+	}
+
+	# 950 ГОД: Сифоны Греческого Огня (Штурмовики / CAS)
+	vld_tech_greek_fire_siphons_950 = {
+		enable_equipments = {
+			vld_greek_fire_equipment_1
+		}
+		research_cost = 1.5
+		start_year = 950
+		
+		folder = {
+			name = air_techs_folder
+			position = { x = 2 y = 2 }
+		}
+		
+		ai_will_do = {
+			factor = 5
+		}
+	}
+
+	# 1150 ГОД: Тяжелые Осадные Пороки (Стратегические бомбардировщики)
+	vld_tech_heavy_trebuchet_1150 = {
+		enable_equipments = {
+			vld_trebuchet_equipment_1
+		}
+		research_cost = 2.0
+		start_year = 1150
+		
+		folder = {
+			name = air_techs_folder
+			position = { x = 4 y = 4 }
+		}
+		
+		ai_will_do = {
+			factor = 4
+		}
+	}
+}

@@ -1,0 +1,28 @@
+﻿l_english:
+ # Event 1: Coronation
+ vld_player.1.t:0 "Coronation of the Grand Prince in Vladimir"
+ vld_player.1.d:0 "Lords and boyars of Zalesye gather beneath the arches of the Golden Gates. The Grand Prince takes up the holy crown, establishing the center of Rus sovereignty in Vladimir-on-Klyazma."
+ vld_player.1.a:0 "Let the glory of our new capital shine forth!"
+ vld_player.1.b:0 "Keep the ancient customary ways..."
+
+ # Event 2: Steppe Storm
+ vld_hist.1.t:0 "Steppe Campfires on the Oka Frontier"
+ vld_hist.1.d:0 "Messengers bring urgent warning: thousands of steppe horse archers have crossed the fortified frontier abatis. Villages burn as the nomads demand silver tribute or threaten to besiege our frontier outposts."
+ vld_hist.1.a:0 "Saddle the steeds! Our druzhina shall meet them with steel!"
+ vld_hist.1.b:0 "Pay the tribute in silver to keep the peace..."
+ vld_border_skirmish_tt:0 "§RFrontier garrisons will engage in bloody battle, infrastructure will be damaged.§!"
+
+ # News Events
+ vld_news.1.t:0 "News from Zalesye: Rise of Vladimir"
+ vld_news.1.d:0 "Merchants and pilgrims carry word across the courts of Europe and the East: Vladimir Rus has established unshakeable hegemony over Zalesye and prepares to unite all Russian lands."
+ vld_news.1.a:0 "Our word is resolute and eternal!"
+ vld_news.1.b:0 "A formidable power rises on the eastern horizon..."
+
+ # World Events
+ vld_world.1.t:0 "Imperial Triumph in Constantinople"
+ vld_world.1.d:0 "The Byzantine Empire celebrates the securing of imperial frontiers and vibrant trade along the route from the Varangians to the Greeks."
+ vld_world.1.a:0 "Glory to Romania!"
+
+ # Ideas
+ vld_steppe_tribute:0 "Steppe Tribute Payment"
+ vld_steppe_tribute_desc:0 "Temporary delivery of silver and furs to steppe khagans to shield frontier pogosts from destruction."

@@ -1,0 +1,46 @@
+technologies = {
+	# 880 ГОД: Базовые мечи и рогатины (Доступно сразу)
+	vld_tech_weapons_880 = {
+		enable_equipments = {
+			vld_melee_weapons_1
+		}
+		research_cost = 1.0
+		start_year = 880
+		
+		folder = {
+			name = infantry_folder
+			position = { x = 0 y = 0 }
+		}
+		
+		categories = {
+			infantry_weapons
+		}
+		
+		ai_will_do = {
+			factor = 10
+		}
+	}
+
+	# 950 ГОД: Ульфберты и закаленные клинки
+	vld_tech_weapons_950 = {
+		enable_equipments = {
+			vld_melee_weapons_2
+		}
+		prerequisites = { vld_tech_weapons_880 = yes }
+		research_cost = 1.2
+		start_year = 950
+		ahead_penalty_factor = 2.0
+		
+		folder = {
+			name = infantry_folder
+			position = { x = 0 y = 2 }
+		}
+		
+		soft_attack = 0.10
+		breakthrough = 0.05
+		
+		ai_will_do = {
+			factor = 5
+		}
+	}
+}

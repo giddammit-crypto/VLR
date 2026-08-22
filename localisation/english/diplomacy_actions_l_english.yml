@@ -1,0 +1,36 @@
+﻿l_english:
+ # --- DIPLOMATIC ACTIONS ---
+ DIPLOMACY_JUSTIFY_WAR_GOAL_TITLE:0 "Declare Feudal Blood Feud"
+ DIPLOMACY_JUSTIFY_WAR_GOAL_DESC:0 "Gather grievances over broken oaths or assert dynastic claims upon a fiefdom."
+ 
+ DIPLOMACY_DECLARE_WAR_TITLE:0 "Muster the Host (Declare War)"
+ DIPLOMACY_DECLARE_WAR_DESC:0 "Dispatch royal heralds and unsheathe holy steel."
+ 
+ DIPLOMACY_CALL_ALLIES_TITLE:0 "Summon Allied Princes"
+ DIPLOMACY_CALL_ALLIES_DESC:0 "Send royal charters demanding military host obligation."
+ 
+ DIPLOMACY_JOIN_WAR_TITLE:0 "Join the Grand Host"
+ 
+ DIPLOMACY_SEND_VOLUNTEERS_TITLE:0 "Dispatch Mercenary Retinue"
+ DIPLOMACY_SEND_VOLUNTEERS_DESC:0 "Send seasoned Varangian or knightly retainers to aid a friendly realm."
+ 
+ DIPLOMACY_LEND_LEASE_TITLE:0 "Send Supply Wagon Train"
+ DIPLOMACY_LEND_LEASE_DESC:0 "Dispatch supply trains laden with grain, chainmail, arrows, and pitch."
+ 
+ DIPLOMACY_NON_AGGRESSION_PACT_TITLE:0 "Peace Covenant"
+ DIPLOMACY_NON_AGGRESSION_PACT_DESC:0 "Solemn oath upon the holy relics of non-aggression and mutual respect of borders."
+ 
+ DIPLOMACY_GIVE_GUARANTEE_TITLE:0 "Sovereign Princely Protection"
+ DIPLOMACY_GIVE_GUARANTEE_DESC:0 "Pledge the royal sword to defend this realm from all foreign incursions."
+ 
+ DIPLOMACY_CREATE_FACTION_TITLE:0 "Forge Grand Sovereign Coalition"
+ DIPLOMACY_CREATE_FACTION_DESC:0 "Establish a holy military coalition of kindred realms."
+ 
+ DIPLOMACY_MILITARY_ACCESS_TITLE:0 "Request Military March Passage"
+ DIPLOMACY_MILITARY_ACCESS_DESC:0 "Obtain formal right of military transit across neighboring territories."
+
+ # --- SUBJECT AND VASSAL STATUSES ---
+ AUTONOMY_PUPPET:0 "Feudal Vassal Fief"
+ AUTONOMY_INTEGRATED_PUPPET:0 "Princely Lieutenancy"
+ AUTONOMY_COLONY:0 "Tributary Realm"
+ AUTONOMY_DOMINION:0 "Allied Princely Fief"

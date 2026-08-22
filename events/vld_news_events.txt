@@ -1,0 +1,22 @@
+add_namespace = vld_news
+
+# Весть миру: Владимир утверждает гегемонию на Руси
+news_event = {
+	id = vld_news.1
+	title = vld_news.1.t
+	desc = vld_news.1.d
+	picture = GFX_news_event_vladimir_rise
+	
+	is_triggered_only = yes
+	major = yes
+
+	option = {
+		name = vld_news.1.a
+		trigger = { tag = VLD }
+	}
+
+	option = {
+		name = vld_news.1.b
+		trigger = { NOT = { tag = VLD } }
+	}
+}

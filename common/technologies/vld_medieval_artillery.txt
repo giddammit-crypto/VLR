@@ -1,0 +1,101 @@
+technologies = {
+	vld_tech_siege_ram = {
+		research_cost = 1.0
+		start_year = 880
+		folder = {
+			name = artillery_folder
+			position = { x = 0 y = 0 }
+		}
+		categories = {
+			artillery
+		}
+		ai_will_do = { factor = 20 }
+		path = {
+			path = {
+				lead_to_tech = vld_tech_ballista
+			}
+		}
+		army_core_attack_factor = 0.15
+	}
+
+	vld_tech_ballista = {
+		prerequisites = {
+			vld_tech_siege_ram
+		}
+		research_cost = 1.5
+		start_year = 900
+		ahead_penalty_factor = 2.0
+		folder = {
+			name = artillery_folder
+			position = { x = 0 y = 2 }
+		}
+		categories = {
+			artillery
+		}
+		ai_will_do = { factor = 15 }
+		path = {
+			path = {
+				lead_to_tech = vld_tech_counterweight_trebuchet
+			}
+		}
+		artillery_attack_factor = 0.15
+	}
+
+	vld_tech_greek_fire_siphons = {
+		research_cost = 1.8
+		start_year = 1000
+		ahead_penalty_factor = 2.0
+		folder = {
+			name = artillery_folder
+			position = { x = 2 y = 2 }
+		}
+		categories = {
+			artillery
+		}
+		ai_will_do = { factor = 15 }
+		enemy_army_bonus_air_superiority_factor = -0.15
+		artillery_attack_factor = 0.25
+	}
+
+	vld_tech_counterweight_trebuchet = {
+		prerequisites = {
+			vld_tech_ballista
+		}
+		research_cost = 2.0
+		start_year = 1150
+		ahead_penalty_factor = 2.0
+		folder = {
+			name = artillery_folder
+			position = { x = 0 y = 4 }
+		}
+		categories = {
+			artillery
+		}
+		ai_will_do = { factor = 15 }
+		path = {
+			path = {
+				lead_to_tech = vld_tech_siege_bombard
+			}
+		}
+		artillery_attack_factor = 0.40
+	}
+
+	vld_tech_siege_bombard = {
+		prerequisites = {
+			vld_tech_counterweight_trebuchet
+		}
+		research_cost = 2.5
+		start_year = 1420
+		ahead_penalty_factor = 2.0
+		folder = {
+			name = artillery_folder
+			position = { x = 0 y = 6 }
+		}
+		categories = {
+			artillery
+		}
+		ai_will_do = { factor = 15 }
+		artillery_attack_factor = 0.50
+		army_core_attack_factor = 0.25
+	}
+}

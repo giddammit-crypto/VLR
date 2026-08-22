@@ -1,0 +1,19 @@
+vld_propaganda_category = {
+	icon = GFX_decision_category_generic_political_actions
+	priority = 90
+}
+
+vld_political_actions_category = {
+	icon = GFX_decision_category_political_actions
+	priority = 80
+}
+
+vld_logistics_category = {
+	icon = GFX_decision_category_generic_economy
+	priority = 70
+}
+
+vld_state_consolidation = {
+	icon = GFX_decision_category_generic_political_actions
+	priority = 60
+}

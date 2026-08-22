@@ -1,0 +1,26 @@
+﻿l_english:
+ vld_city_vladimir:0 "Vladimir"
+ vld_city_suzdal:0 "Suzdal"
+ vld_city_yaroslavl:0 "Yaroslavl"
+ vld_city_rostov:0 "Rostov the Great"
+ vld_city_nizhny_novgorod:0 "Nizhny Novgorod"
+ vld_city_kostroma:0 "Kostroma"
+ vld_city_pereslavl:0 "Pereslavl-Zalessky"
+ vld_city_murom:0 "Murom"
+ vld_city_yuriev_polsky:0 "Yuryev-Polsky"
+ vld_city_ryazan:0 "Ryazan"
+ vld_city_moscow:0 "Moscow"
+
+ vld_dec_upgrade_vladimir_city_model:0 "Upgrade Vladimir City 3D Model"
+ vld_dec_upgrade_vladimir_city_model_desc:0 "Vladimir deserves to be the most magnificent city on the map. We must invest into its architecture and restore the ancient capital's glory."
+ vld_dec_build_moscow_kremlin:0 "Construct Moscow Kremlin (3D)"
+ vld_dec_build_moscow_kremlin_desc:0 "The Moscow Kremlin represents an impregnable fortress of national defense."
+ vld_dec_rename_provinces_historically:0 "Historically Rename Provinces"
+ vld_dec_rename_provinces_historically_desc:0 "Restore ancient Russian historical names across all regional provinces."
+
+ vld_architectural_wonder:0 "Architectural Wonder of Vladimir"
+ vld_architectural_wonder_desc:0 "White-stone cathedrals, the Golden Gates, and modern city planning inspire visitors worldwide."
+ vld_unbreakable_stronghold:0 "Unbreakable Stronghold"
+ vld_unbreakable_stronghold_desc:0 "Kremlin fortifications turn the central citadel into an impenetrable bastion."
+
+ VLD_GATHERING_STORM_DESC:0 "Vladimir Rus' stands at the dawn of a new global era. Governing the ancient heartlands of North-Eastern Rus', from Vladimir and Suzdal to Moscow and the Volga, the realm must consolidate its authority, fortify its borders, and reclaim its ancestral destiny."

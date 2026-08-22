@@ -1,0 +1,92 @@
+technologies = {
+	alchemy_herbalism = {
+		research_cost = 1.0
+		start_year = 800
+		folder = {
+			name = industry_folder
+			position = { x = 10 y = 0 }
+		}
+		categories = {
+			industry
+		}
+		ai_will_do = { factor = 10 }
+		attrition = -0.10
+		path = {
+			path = {
+				lead_to_tech = water_wind_mills
+			}
+		}
+	}
+
+	water_wind_mills = {
+		research_cost = 1.5
+		start_year = 1000
+		folder = {
+			name = industry_folder
+			position = { x = 10 y = 2 }
+		}
+		categories = {
+			industry
+		}
+		ai_will_do = { factor = 10 }
+		production_speed_industrial_complex_factor = 0.10
+		path = {
+			path = {
+				lead_to_tech = parchment_scriptoriums
+			}
+		}
+	}
+
+	parchment_scriptoriums = {
+		research_cost = 2.0
+		start_year = 1150
+		folder = {
+			name = industry_folder
+			position = { x = 10 y = 4 }
+		}
+		categories = {
+			industry
+		}
+		ai_will_do = { factor = 10 }
+		research_speed_factor = 0.05
+		path = {
+			path = {
+				lead_to_tech = printing_press_fedorov
+			}
+		}
+	}
+
+	printing_press_fedorov = {
+		research_cost = 2.5
+		start_year = 1450
+		folder = {
+			name = industry_folder
+			position = { x = 10 y = 6 }
+		}
+		categories = {
+			industry
+		}
+		ai_will_do = { factor = 10 }
+		research_speed_factor = 0.15
+		path = {
+			path = {
+				lead_to_tech = manufactory_division_labor
+			}
+		}
+	}
+
+	manufactory_division_labor = {
+		research_cost = 3.0
+		start_year = 1580
+		folder = {
+			name = industry_folder
+			position = { x = 10 y = 8 }
+		}
+		categories = {
+			industry
+		}
+		ai_will_do = { factor = 10 }
+		production_factory_efficiency_gain_factor = 0.20
+		industrial_capacity_factory = 0.25
+	}
+}

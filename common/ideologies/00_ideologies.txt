@@ -1,0 +1,101 @@
+ideologies = {
+	neutrality = {
+		types = {
+			despotism = {}
+			oligarchism = {}
+			anarchism = {}
+			mod_neutrality = {}
+		}
+		dynamic_faction_names = {
+			"FACTION_NAME_NON_ALIGNED_1"
+			"FACTION_NAME_NON_ALIGNED_2"
+		}
+		color = { 150 150 150 }
+		war_impact_on_world_tension = 0.25
+		faction_impact_on_world_tension = 0.1
+		rules = {
+			can_force_government = yes
+			can_puppet = yes
+			can_send_volunteers = yes
+		}
+		modifiers = {
+			political_power_gain = 0.15
+			stability_factor = 0.10
+		}
+	}
+
+	democratic = {
+		types = {
+			conservatism = {}
+			liberalism = {}
+			socialism = {}
+		}
+		dynamic_faction_names = {
+			"FACTION_NAME_DEMOCRATIC_1"
+			"FACTION_NAME_DEMOCRATIC_2"
+		}
+		color = { 0 100 200 }
+		war_impact_on_world_tension = 0.25
+		faction_impact_on_world_tension = 0.1
+		rules = {
+			can_force_government = yes
+			can_puppet = yes
+			can_send_volunteers = yes
+		}
+		modifiers = {
+			trade_laws_cost_factor = -0.15
+		}
+	}
+
+	fascism = {
+		types = {
+			fascism_ideology = {}
+			nazism = {}
+			gen_nazism = {}
+			falangism = {}
+			rexism = {}
+		}
+		dynamic_faction_names = {
+			"FACTION_NAME_FASCIST_1"
+			"FACTION_NAME_FASCIST_2"
+		}
+		color = { 139 69 19 }
+		war_impact_on_world_tension = 1.0
+		faction_impact_on_world_tension = 1.0
+		rules = {
+			can_force_government = yes
+			can_puppet = yes
+			can_send_volunteers = yes
+		}
+		modifiers = {
+			justify_war_goal_time = -0.50
+			conscription = 0.03
+		}
+	}
+
+	communism = {
+		types = {
+			marxism = {}
+			leninism = {}
+			stalinism = {}
+			anti_revisionism = {}
+			anarchist_communism = {}
+		}
+		dynamic_faction_names = {
+			"FACTION_NAME_COMMUNIST_1"
+			"FACTION_NAME_COMMUNIST_2"
+		}
+		color = { 200 0 0 }
+		war_impact_on_world_tension = 0.75
+		faction_impact_on_world_tension = 0.5
+		rules = {
+			can_force_government = yes
+			can_puppet = yes
+			can_send_volunteers = yes
+		}
+		modifiers = {
+			army_core_defence_factor = 0.20
+			army_morale_factor = 0.15
+		}
+	}
+}

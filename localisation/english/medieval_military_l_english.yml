@@ -1,0 +1,48 @@
+﻿l_english:
+ # Folders
+ infantry_folder:0 "Infantry Host & Arms"
+ armour_folder:0 "Cavalry Retinues & Wagenburgs"
+ air_techs_folder:0 "Siege Engines, Scouts & Greek Fire"
+ naval_folder:0 "River & Sea Flotilla"
+ industry_folder:0 "Smithies, Bloomeries & Guilds"
+
+ # Infantry Techs
+ vld_tech_weapons_880:0 "Forged Spear and Axe"
+ vld_tech_weapons_880_desc:0 "The foundation of martial prowess: bloomery iron blades, sturdy shafts, and rawhide-covered shields."
+ vld_tech_weapons_950:0 "Hardened Frankish Swords"
+ vld_tech_weapons_950_desc:0 "Ulfberht-inscribed blades capable of cleaving mail and heavy boiled leather."
+
+ # Armor / Cavalry Techs
+ vld_tech_light_cavalry_880:0 "Swift Frontier Horsemen"
+ vld_tech_light_cavalry_880_desc:0 "Mounted archers and light scouts screening flanks and harrying enemy hosts."
+ vld_tech_medium_cavalry_950:0 "Armored Boyar Druzhina"
+ vld_tech_medium_cavalry_950_desc:0 "Knights encased in chainmail and scale armor riding barded warhorses to smash infantry lines."
+ vld_tech_gulyay_gorod_1150:0 "Mobile Wooden Wagenburg"
+ vld_tech_gulyay_gorod_1150_desc:0 "Movable oak barricades on wheels and sledges, invulnerable to arrows and light cavalry."
+
+ # "Aviation" / Siege Techs
+ vld_tech_scout_network_880:0 "Frontier Beacons & Carrier Pigeons"
+ vld_tech_scout_network_880_desc:0 "Border observation towers and signaling networks securing realm surveillance."
+ vld_tech_greek_fire_siphons_950:0 "Greek Fire Siphons"
+ vld_tech_greek_fire_siphons_950_desc:0 "Flame-projecting bronze siphons unleashing inextinguishable naphtha flames."
+ vld_tech_heavy_trebuchet_1150:0 "Gravity Counterweight Trebuchets"
+ vld_tech_heavy_trebuchet_1150_desc:0 "Mighty siege engines hurling massive stones and pitch barrels to breach castle walls."
+
+ # Naval Techs
+ vld_tech_river_boats_880:0 "River Strugs & Longboats"
+ vld_tech_river_boats_880_desc:0 "Fast oared river craft for patrol and swift amphibious raids."
+ vld_tech_dromons_950:0 "Fire-Bearing Dromons"
+ vld_tech_dromons_950_desc:0 "Heavy warships fitted with bow siphons projecting Greek fire."
+
+ # Industry Techs
+ vld_tech_iron_smelting_880:0 "Clay Bloomery Furnaces"
+ vld_tech_iron_smelting_880_desc:0 "Smelting bog iron in clay furnaces to supply princely armourers."
+ vld_tech_watermills_950:0 "Watermills and Sawmills"
+ vld_tech_watermills_950_desc:0 "Harnessing river power to mill grain and prepare seasoned timber."
+
+ # Units
+ vld_light_cavalry_unit:0 "Light Frontier Cavalry"
+ vld_heavy_druzhina_unit:0 "Heavy Princely Druzhina"
+ vld_gulyay_gorod_unit:0 "Siege Wagenburg (Gulyay-Gorod)"
+ infantry:0 "Infantry Host"
+ cavalry:0 "Mounted Druzhina"

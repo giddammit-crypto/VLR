@@ -1,0 +1,31 @@
+capital = 121
+
+set_technology = {
+	vld_tech_weapons_880 = 1
+	vld_tech_leather_armor = 1
+	vld_tech_monoxyle = 1
+	vld_tech_bloomery_iron = 1
+	vld_tech_siege_ram = 1
+}
+
+set_politics = {
+	ruling_party = neutrality
+	last_election = "880.1.1"
+	election_frequency = 48
+	elections_allowed = no
+}
+
+set_popularities = {
+	neutrality = 85
+	democratic = 10
+	fascism = 5
+	communism = 0
+}
+
+create_country_leader = {
+	name = "Король Эохейд"
+	desc = "Исторический правитель 880 года."
+	picture = "GFX_portrait_VLD_andrey_bogolyubsky"
+	expire = "920.1.1"
+	ideology = despotism
+}

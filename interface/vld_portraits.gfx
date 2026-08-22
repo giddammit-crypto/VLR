@@ -1,0 +1,209 @@
+spriteTypes = {
+	# Original Leaders
+	spriteType = {
+		name = "GFX_portrait_VLD_andrey_bogolyubsky"
+		texturefile = "gfx/leaders/VLD/portrait_VLD_andrey_bogolyubsky.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_portrait_VLD_andrey_bogolyubsky"
+		texturefile = "gfx/leaders/VLD/idea_portrait_VLD_andrey_bogolyubsky.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_VLD_posadnik_suzdal"
+		texturefile = "gfx/leaders/VLD/portrait_VLD_posadnik_suzdal.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_portrait_VLD_posadnik_suzdal"
+		texturefile = "gfx/leaders/VLD/idea_portrait_VLD_posadnik_suzdal.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_VLD_commissar_marfa"
+		texturefile = "gfx/leaders/VLD/portrait_VLD_commissar_marfa.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_portrait_VLD_commissar_marfa"
+		texturefile = "gfx/leaders/VLD/idea_portrait_VLD_commissar_marfa.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_VLD_oprichnik_malyuta"
+		texturefile = "gfx/leaders/VLD/portrait_VLD_oprichnik_malyuta.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_portrait_VLD_oprichnik_malyuta"
+		texturefile = "gfx/leaders/VLD/idea_portrait_VLD_oprichnik_malyuta.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_VLD_voivode_kovrov"
+		texturefile = "gfx/leaders/VLD/portrait_VLD_voivode_kovrov.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_portrait_VLD_voivode_kovrov"
+		texturefile = "gfx/leaders/VLD/idea_portrait_VLD_voivode_kovrov.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_VLD_general_infantry"
+		texturefile = "gfx/leaders/VLD/portrait_VLD_general_infantry.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_portrait_VLD_general_infantry"
+		texturefile = "gfx/leaders/VLD/idea_portrait_VLD_general_infantry.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_VLD_general_armor"
+		texturefile = "gfx/leaders/VLD/portrait_VLD_general_armor.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_portrait_VLD_general_armor"
+		texturefile = "gfx/leaders/VLD/idea_portrait_VLD_general_armor.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_VLD_admiral_ermolay"
+		texturefile = "gfx/leaders/VLD/portrait_VLD_admiral_ermolay.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_portrait_VLD_admiral_ermolay"
+		texturefile = "gfx/leaders/VLD/idea_portrait_VLD_admiral_ermolay.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_VLD_air_sokol"
+		texturefile = "gfx/leaders/VLD/portrait_VLD_air_sokol.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_portrait_VLD_air_sokol"
+		texturefile = "gfx/leaders/VLD/idea_portrait_VLD_air_sokol.dds"
+	}
+
+	# New Ministers & Boyars
+	spriteType = {
+		name = "GFX_portrait_VLD_rostislav_vladimirsky"
+		texturefile = "gfx/leaders/VLD/portrait_VLD_andrey_bogolyubsky.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_portrait_VLD_rostislav_vladimirsky"
+		texturefile = "gfx/leaders/VLD/idea_portrait_VLD_andrey_bogolyubsky.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_VLD_artyom_shcherbatov"
+		texturefile = "gfx/leaders/VLD/portrait_VLD_treasurer_boris.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_portrait_VLD_artyom_shcherbatov"
+		texturefile = "gfx/leaders/VLD/idea_portrait_VLD_treasurer_boris.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_VLD_sergey_suzdaltsev"
+		texturefile = "gfx/leaders/VLD/portrait_VLD_diplomat_feofan.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_portrait_VLD_sergey_suzdaltsev"
+		texturefile = "gfx/leaders/VLD/idea_portrait_VLD_diplomat_feofan.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_VLD_dmitry_volzhsky"
+		texturefile = "gfx/leaders/VLD/portrait_VLD_engineer_nikita.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_portrait_VLD_dmitry_volzhsky"
+		texturefile = "gfx/leaders/VLD/idea_portrait_VLD_engineer_nikita.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_VLD_valery_peresvet"
+		texturefile = "gfx/leaders/VLD/portrait_VLD_chaplain_tikhon.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_portrait_VLD_valery_peresvet"
+		texturefile = "gfx/leaders/VLD/idea_portrait_VLD_chaplain_tikhon.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_VLD_boris_rostovsky"
+		texturefile = "gfx/leaders/VLD/portrait_VLD_theorist_radomir.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_portrait_VLD_boris_rostovsky"
+		texturefile = "gfx/leaders/VLD/idea_portrait_VLD_theorist_radomir.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_VLD_nikolay_nizhegorodsky"
+		texturefile = "gfx/leaders/VLD/portrait_VLD_posadnik_suzdal.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_portrait_VLD_nikolay_nizhegorodsky"
+		texturefile = "gfx/leaders/VLD/idea_portrait_VLD_posadnik_suzdal.dds"
+	}
+
+	# New Army Generals
+	spriteType = {
+		name = "GFX_portrait_VLD_ilya_muromets_modern"
+		texturefile = "gfx/leaders/VLD/portrait_VLD_voivode_kovrov.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_portrait_VLD_ilya_muromets_modern"
+		texturefile = "gfx/leaders/VLD/idea_portrait_VLD_voivode_kovrov.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_VLD_dmitry_ryazantsev"
+		texturefile = "gfx/leaders/VLD/portrait_VLD_general_armor.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_portrait_VLD_dmitry_ryazantsev"
+		texturefile = "gfx/leaders/VLD/idea_portrait_VLD_general_armor.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_VLD_pavel_shcherbakov"
+		texturefile = "gfx/leaders/VLD/portrait_VLD_general_infantry.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_portrait_VLD_pavel_shcherbakov"
+		texturefile = "gfx/leaders/VLD/idea_portrait_VLD_general_infantry.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_VLD_mikhail_klyazminsky"
+		texturefile = "gfx/leaders/VLD/portrait_VLD_raider_lyutobor.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_portrait_VLD_mikhail_klyazminsky"
+		texturefile = "gfx/leaders/VLD/idea_portrait_VLD_raider_lyutobor.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_VLD_vasily_lebedev"
+		texturefile = "gfx/leaders/VLD/portrait_VLD_artillery_demid.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_portrait_VLD_vasily_lebedev"
+		texturefile = "gfx/leaders/VLD/idea_portrait_VLD_artillery_demid.dds"
+	}
+
+	# New Air & Naval
+	spriteType = {
+		name = "GFX_portrait_VLD_stepan_kostromskoy"
+		texturefile = "gfx/leaders/VLD/portrait_VLD_air_sokol.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_portrait_VLD_stepan_kostromskoy"
+		texturefile = "gfx/leaders/VLD/idea_portrait_VLD_air_sokol.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_VLD_mikhail_tulsky"
+		texturefile = "gfx/leaders/VLD/portrait_VLD_scout_vanka.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_portrait_VLD_mikhail_tulsky"
+		texturefile = "gfx/leaders/VLD/idea_portrait_VLD_scout_vanka.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_VLD_alexey_pereslavsky"
+		texturefile = "gfx/leaders/VLD/portrait_VLD_admiral_ermolay.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_portrait_VLD_alexey_pereslavsky"
+		texturefile = "gfx/leaders/VLD/idea_portrait_VLD_admiral_ermolay.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_VLD_matvey_volkov"
+		texturefile = "gfx/leaders/VLD/portrait_VLD_sniper_ilya.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_portrait_VLD_matvey_volkov"
+		texturefile = "gfx/leaders/VLD/idea_portrait_VLD_sniper_ilya.dds"
+	}
+}

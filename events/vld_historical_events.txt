@@ -1,0 +1,37 @@
+add_namespace = vld_hist
+
+country_event = {
+	id = vld_hist.1
+	title = vld_hist.1.t
+	desc = vld_hist.1.d
+	picture = GFX_report_event_steppe_raid
+
+	trigger = {
+		tag = VLD
+		date > 885.1.1
+		NOT = { has_country_flag = vld_first_steppe_raid }
+	}
+
+	mean_time_to_happen = {
+		days = 120
+	}
+
+	immediate = {
+		set_country_flag = vld_first_steppe_raid
+	}
+
+	option = {
+		name = vld_hist.1.a
+		ai_chance = { factor = 70 }
+		
+		add_command_power = 10
+		add_manpower = -1500
+	}
+
+	option = {
+		name = vld_hist.1.b
+		ai_chance = { factor = 30 }
+		
+		add_political_power = -60
+	}
+}

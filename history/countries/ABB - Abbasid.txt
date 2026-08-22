@@ -1,0 +1,34 @@
+capital = 291
+
+set_technology = {
+	vld_tech_weapons_880 = 1
+	vld_tech_leather_armor = 1
+	vld_tech_monoxyle = 1
+	vld_tech_bloomery_iron = 1
+	vld_tech_siege_ram = 1
+	vld_tech_chainmail = 1
+	vld_tech_greek_fire_siphons = 1
+	vld_tech_scriptorium = 1
+}
+
+set_politics = {
+	ruling_party = neutrality
+	last_election = "880.1.1"
+	election_frequency = 48
+	elections_allowed = no
+}
+
+set_popularities = {
+	neutrality = 85
+	democratic = 10
+	fascism = 5
+	communism = 0
+}
+
+create_country_leader = {
+	name = "Халиф Аль-Мутамид"
+	desc = "Исторический правитель 880 года."
+	picture = "GFX_portrait_VLD_theorist_radomir"
+	expire = "920.1.1"
+	ideology = despotism
+}

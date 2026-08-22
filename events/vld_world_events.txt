@@ -1,0 +1,29 @@
+add_namespace = vld_world
+
+# Вести из Царьграда: Византийский триумф
+country_event = {
+	id = vld_world.1
+	title = vld_world.1.t
+	desc = vld_world.1.d
+	picture = GFX_report_event_vladimir_coronation
+
+	trigger = {
+		tag = BYZ
+		date > 882.1.1
+		NOT = { has_country_flag = byz_initial_glory }
+	}
+
+	mean_time_to_happen = {
+		days = 90
+	}
+
+	immediate = {
+		set_country_flag = byz_initial_glory
+	}
+
+	option = {
+		name = vld_world.1.a
+		add_stability = 0.05
+		add_political_power = 50
+	}
+}

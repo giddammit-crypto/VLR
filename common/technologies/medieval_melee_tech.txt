@@ -1,0 +1,115 @@
+technologies = {
+	tier_1_axes_spears = {
+		research_cost = 1.0
+		start_year = 800
+		folder = {
+			name = infantry_folder
+			position = { x = 0 y = 0 }
+		}
+		categories = {
+			infantry_weapons
+		}
+		ai_will_do = { factor = 10 }
+		infantry_attack = 0.05
+		infantry_defence = 0.05
+		path = {
+			path = {
+				lead_to_tech = carolingian_swords
+			}
+		}
+	}
+
+	carolingian_swords = {
+		research_cost = 1.5
+		start_year = 950
+		folder = {
+			name = infantry_folder
+			position = { x = 0 y = 2 }
+		}
+		categories = {
+			infantry_weapons
+		}
+		ai_will_do = { factor = 10 }
+		infantry_attack = 0.10
+		infantry_breakthrough = 0.05
+		path = {
+			path = {
+				lead_to_tech = damascus_steel_sabres
+			}
+		}
+	}
+
+	damascus_steel_sabres = {
+		research_cost = 2.0
+		start_year = 1150
+		folder = {
+			name = infantry_folder
+			position = { x = 0 y = 4 }
+		}
+		categories = {
+			infantry_weapons
+		}
+		ai_will_do = { factor = 10 }
+		infantry_attack = 0.15
+		ap_attack = 0.10
+		path = {
+			path = {
+				lead_to_tech = halberds_twohanded
+			}
+		}
+	}
+
+	halberds_twohanded = {
+		research_cost = 2.5
+		start_year = 1350
+		folder = {
+			name = infantry_folder
+			position = { x = 0 y = 6 }
+		}
+		categories = {
+			infantry_weapons
+		}
+		ai_will_do = { factor = 10 }
+		infantry_defence = 0.25
+		path = {
+			path = {
+				lead_to_tech = early_matchlock_arquebus
+			}
+		}
+	}
+
+	early_matchlock_arquebus = {
+		research_cost = 3.0
+		start_year = 1500
+		folder = {
+			name = infantry_folder
+			position = { x = 0 y = 8 }
+		}
+		categories = {
+			infantry_weapons
+		}
+		ai_will_do = { factor = 10 }
+		infantry_attack = 0.20
+		soft_attack = 0.15
+		path = {
+			path = {
+				lead_to_tech = muskets_regimental_pikes
+			}
+		}
+	}
+
+	muskets_regimental_pikes = {
+		research_cost = 3.5
+		start_year = 1620
+		folder = {
+			name = infantry_folder
+			position = { x = 0 y = 10 }
+		}
+		categories = {
+			infantry_weapons
+		}
+		ai_will_do = { factor = 10 }
+		infantry_attack = 0.30
+		max_organisation = 15
+	}
+}

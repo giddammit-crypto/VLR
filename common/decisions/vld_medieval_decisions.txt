@@ -1,0 +1,220 @@
+vld_propaganda_category = {
+	# Белокаменное зодчество (Успенский Собор и Цитадель)
+	vld_white_stone_cathedral_construction = {
+		icon = GFX_decision_generic_infrastructure
+		cost = 150
+		days_remove = 365
+		
+		available = {
+			tag = VLD
+			owns_state = 253
+			controls_state = 253
+		}
+		visible = {
+			tag = VLD
+			owns_state = 253
+			NOT = { has_country_flag = vld_cathedral_built }
+		}
+		
+		modifier = {
+			stability_factor = 0.05
+			political_power_gain = 0.10
+		}
+		
+		complete_effect = {
+			set_country_flag = vld_cathedral_built
+			add_stability = 0.05
+			253 = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+					instant_build = yes
+				}
+			}
+		}
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	# Рассылка биричей (вместо радио)
+	vld_send_heralds = {
+		icon = GFX_decision_generic_speech
+		cost = 75
+		days_remove = 180
+
+		modifier = {
+			stability_factor = 0.05
+			war_support_factor = 0.05
+		}
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	# Сказания баянов (вместо фильмов)
+	vld_bayan_tales = {
+		icon = GFX_decision_generic_propaganda
+		cost = 100
+		days_remove = 365
+
+		modifier = {
+			political_power_gain = 0.10
+			army_morale_factor = 0.05
+		}
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+}
+
+vld_political_actions_category = {
+	# Ослабление оброка и снижение полюдья
+	vld_lower_obrok = {
+		icon = GFX_decision_generic_welfare
+		cost = 100
+		days_remove = 180
+
+		modifier = {
+			consumer_goods_factor = 0.05
+			stability_factor = 0.10
+		}
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	# Разгон разбойных ватаг
+	vld_crush_bandits = {
+		icon = GFX_decision_oppression
+		cost = 50
+		days_remove = 90
+
+		modifier = {
+			neutrality_drift = 0.05
+		}
+
+		complete_effect = {
+			add_stability = 0.02
+		}
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	# Усмирение бунтующего веча
+	vld_pacify_veche = {
+		icon = GFX_decision_oppression
+		cost = 50
+		days_remove = 90
+
+		modifier = {
+			neutrality_drift = 0.05
+		}
+
+		complete_effect = {
+			add_stability = 0.02
+		}
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	# Подавление бунтов смердов
+	vld_quell_peasant_riots = {
+		icon = GFX_decision_oppression
+		cost = 50
+		days_remove = 90
+
+		modifier = {
+			neutrality_drift = 0.05
+		}
+
+		complete_effect = {
+			add_stability = 0.02
+		}
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	# Снятие вечевого колокола
+	vld_ban_veche = {
+		icon = GFX_decision_generic_ban_party
+		cost = 100
+		available = {
+			neutrality > 0.50
+		}
+		visible = {
+			NOT = { has_country_flag = vld_veche_banned }
+		}
+
+		complete_effect = {
+			set_country_flag = vld_veche_banned
+			add_stability = 0.05
+		}
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	# Епископский надзор
+	vld_church_censorship = {
+		icon = GFX_decision_generic_censor
+		cost = 150
+		days_remove = 730
+		fire_only_once = yes
+
+		modifier = {
+			stability_factor = 0.15
+			political_power_gain = -0.05
+		}
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+}
+
+vld_logistics_category = {
+	# Расчистка речных волоков
+	vld_clear_river_routes = {
+		icon = GFX_decision_generic_infrastructure
+		cost = 100
+		days_remove = 180
+
+		modifier = {
+			supply_factor = 0.15
+			army_speed_factor = 0.05
+		}
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	# Сбор подвод под обоз
+	vld_requisition_wagons = {
+		icon = GFX_decision_generic_railway
+		cost = 50
+		days_remove = 90
+
+		modifier = {
+			supply_node_range = 0.20
+			consumer_goods_factor = 0.03
+		}
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+}

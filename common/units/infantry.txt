@@ -1,0 +1,254 @@
+sub_units = {
+	infantry = {
+		abbreviation = "INF"
+		sprite = infantry
+		map_icon_category = infantry
+		priority = 1
+		ai_priority = 100
+		active = yes
+
+		type = { infantry }
+		group = infantry
+		categories = {
+			category_front_line
+			category_light_infantry
+			category_all_infantry
+			category_army
+		}
+		combat_width = 2
+		max_strength = 20
+		max_organisation = 60
+		default_morale = 0.3
+		manpower = 1000
+		training_time = 60
+		maximum_speed = 4.0
+		need = { infantry_equipment = 100 }
+	}
+
+	cavalry = {
+		abbreviation = "CAV"
+		sprite = cavalry
+		map_icon_category = other
+		priority = 2
+		ai_priority = 80
+		active = yes
+		cavalry = yes
+
+		type = { infantry }
+		group = mobile
+		categories = {
+			category_front_line
+			category_cavalry
+			category_army
+		}
+		combat_width = 2
+		max_strength = 20
+		max_organisation = 50
+		default_morale = 0.3
+		manpower = 1000
+		training_time = 80
+		maximum_speed = 6.4
+		need = { infantry_equipment = 100 }
+	}
+
+	motorized = {
+		abbreviation = "MOT"
+		sprite = motorized
+		map_icon_category = other
+		priority = 3
+		active = no
+		type = { infantry }
+		group = mobile
+		categories = { category_front_line category_army }
+		combat_width = 2
+		max_strength = 20
+		max_organisation = 50
+		default_morale = 0.3
+		manpower = 1000
+		need = { infantry_equipment = 100 }
+	}
+
+	light_armor = {
+		abbreviation = "LARM"
+		sprite = light_armor
+		map_icon_category = armored
+		priority = 4
+		active = no
+		type = { armor }
+		group = armor
+		categories = { category_front_line category_all_armor category_army }
+		combat_width = 2
+		max_strength = 20
+		max_organisation = 50
+		default_morale = 0.3
+		manpower = 500
+		need = { light_tank_chassis = 50 }
+	}
+
+	medium_armor = {
+		abbreviation = "MARM"
+		sprite = medium_armor
+		map_icon_category = armored
+		priority = 5
+		active = no
+		type = { armor }
+		group = armor
+		categories = { category_front_line category_all_armor category_army }
+		combat_width = 3
+		max_strength = 25
+		max_organisation = 50
+		default_morale = 0.3
+		manpower = 500
+		need = { medium_tank_chassis = 40 }
+	}
+
+	heavy_armor = {
+		abbreviation = "HARM"
+		sprite = heavy_armor
+		map_icon_category = armored
+		priority = 6
+		active = no
+		type = { armor }
+		group = armor
+		categories = { category_front_line category_all_armor category_army }
+		combat_width = 3
+		max_strength = 30
+		max_organisation = 50
+		default_morale = 0.3
+		manpower = 500
+		need = { super_heavy_tank_chassis = 30 }
+	}
+
+	artillery = {
+		abbreviation = "ART"
+		sprite = artillery
+		map_icon_category = other
+		priority = 7
+		active = no
+		type = { infantry }
+		group = support
+		categories = { category_support category_army }
+		combat_width = 0
+		max_strength = 10
+		max_organisation = 30
+		manpower = 300
+		need = { support_equipment = 10 }
+	}
+
+	engineer = {
+		abbreviation = "ENG"
+		sprite = engineer
+		map_icon_category = other
+		priority = 8
+		active = no
+		type = { infantry }
+		group = support
+		categories = { category_support category_army }
+		combat_width = 0
+		max_strength = 10
+		max_organisation = 30
+		manpower = 300
+		need = { support_equipment = 10 }
+	}
+
+	recon = {
+		abbreviation = "REC"
+		sprite = recon
+		map_icon_category = other
+		priority = 9
+		active = no
+		type = { infantry }
+		group = support
+		categories = { category_support category_army }
+		combat_width = 0
+		max_strength = 10
+		max_organisation = 30
+		manpower = 300
+		need = { support_equipment = 10 }
+	}
+
+	# Naval sub-units to satisfy terrain checks
+	destroyer = {
+		abbreviation = "DD"
+		sprite = destroyer
+		map_icon_category = ship
+		active = no
+		type = { screen_ship }
+		group = screen
+		categories = { category_screen category_navy }
+		manpower = 200
+		need = { ship_hull_light = 1 }
+	}
+
+	light_cruiser = {
+		abbreviation = "CL"
+		sprite = light_cruiser
+		map_icon_category = ship
+		active = no
+		type = { screen_ship }
+		group = screen
+		categories = { category_screen category_navy }
+		manpower = 400
+		need = { ship_hull_cruiser = 1 }
+	}
+
+	heavy_cruiser = {
+		abbreviation = "CA"
+		sprite = heavy_cruiser
+		map_icon_category = ship
+		active = no
+		type = { capital_ship }
+		group = capital
+		categories = { category_capital_ship category_navy }
+		manpower = 600
+		need = { ship_hull_cruiser = 1 }
+	}
+
+	battleship = {
+		abbreviation = "BB"
+		sprite = battleship
+		map_icon_category = ship
+		active = no
+		type = { capital_ship }
+		group = capital
+		categories = { category_capital_ship category_navy }
+		manpower = 1000
+		need = { ship_hull_heavy = 1 }
+	}
+
+	battle_cruiser = {
+		abbreviation = "BC"
+		sprite = battle_cruiser
+		map_icon_category = ship
+		active = no
+		type = { capital_ship }
+		group = capital
+		categories = { category_capital_ship category_navy }
+		manpower = 800
+		need = { ship_hull_heavy = 1 }
+	}
+
+	carrier = {
+		abbreviation = "CV"
+		sprite = carrier
+		map_icon_category = ship
+		active = no
+		type = { carrier }
+		group = capital
+		categories = { category_capital_ship category_navy }
+		manpower = 1200
+		need = { ship_hull_heavy = 1 }
+	}
+
+	submarine = {
+		abbreviation = "SS"
+		sprite = submarine
+		map_icon_category = uboat
+		active = no
+		type = { submarine }
+		group = submarine
+		categories = { category_submarine category_navy }
+		manpower = 100
+		need = { ship_hull_light = 1 }
+	}
+}

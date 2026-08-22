@@ -1,0 +1,96 @@
+technologies = {
+	chainmail_weaving = {
+		research_cost = 1.0
+		start_year = 800
+		folder = {
+			name = armour_folder
+			position = { x = 2 y = 0 }
+		}
+		categories = {
+			armor
+		}
+		ai_will_do = { factor = 10 }
+		army_infantry_defence_factor = 0.05
+		experience_loss_factor = -0.10
+		path = {
+			path = {
+				lead_to_tech = lamellar_scale_armor
+			}
+		}
+	}
+
+	lamellar_scale_armor = {
+		research_cost = 1.5
+		start_year = 1000
+		folder = {
+			name = armour_folder
+			position = { x = 2 y = 2 }
+		}
+		categories = {
+			armor
+		}
+		ai_will_do = { factor = 10 }
+		cavalry_attack_factor = 0.10
+		cavalry_defence_factor = 0.10
+		path = {
+			path = {
+				lead_to_tech = brigandine_plate_armor
+			}
+		}
+	}
+
+	brigandine_plate_armor = {
+		research_cost = 2.0
+		start_year = 1250
+		folder = {
+			name = armour_folder
+			position = { x = 2 y = 4 }
+		}
+		categories = {
+			armor
+		}
+		ai_will_do = { factor = 10 }
+		cavalry_attack_factor = 0.15
+		cavalry_breakthrough_factor = 0.15
+		path = {
+			path = {
+				lead_to_tech = full_plate_knights
+			}
+		}
+	}
+
+	full_plate_knights = {
+		research_cost = 2.5
+		start_year = 1450
+		folder = {
+			name = armour_folder
+			position = { x = 2 y = 6 }
+		}
+		categories = {
+			armor
+		}
+		ai_will_do = { factor = 10 }
+		cavalry_defence_factor = 0.25
+		army_armor_factor = 0.20
+		path = {
+			path = {
+				lead_to_tech = reiters_feudal_cavalry
+			}
+		}
+	}
+
+	reiters_feudal_cavalry = {
+		research_cost = 3.0
+		start_year = 1600
+		folder = {
+			name = armour_folder
+			position = { x = 2 y = 8 }
+		}
+		categories = {
+			armor
+		}
+		ai_will_do = { factor = 10 }
+		cavalry_attack_factor = 0.25
+		cavalry_speed_factor = 0.10
+	}
+}

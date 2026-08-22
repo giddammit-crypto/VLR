@@ -1,0 +1,185 @@
+ideas = {
+	country = {
+		vld_white_stone_heritage = {
+			name = vld_white_stone_heritage
+			picture = generic_build_infrastructure
+			allowed = { always = yes }
+			removal_cost = -1
+			modifier = {
+				production_speed_infrastructure_factor = 0.15
+				production_speed_bunker_factor = 0.15
+				stability_factor = 0.05
+			}
+		}
+
+		vld_veche_traditions = {
+			name = vld_veche_traditions
+			picture = generic_democratic_drift_bonus
+			allowed = { always = yes }
+			removal_cost = -1
+			modifier = {
+				political_power_gain = -0.10
+				neutrality_drift = 0.03
+			}
+		}
+
+		vld_druzhina_corps = {
+			name = vld_druzhina_corps
+			picture = generic_reserve_divisions
+			allowed = { always = yes }
+			removal_cost = -1
+			modifier = {
+				special_forces_cap = 0.05
+				army_infantry_attack_factor = 0.05
+				army_infantry_defence_factor = 0.05
+				conscription_factor = -0.10
+			}
+		}
+
+		vld_boyar_duma = {
+			name = vld_boyar_duma
+			picture = generic_political_pressure
+			allowed = { always = yes }
+			removal_cost = -1
+			modifier = {
+				political_power_gain = 0.20
+				consumer_goods_expected_value = 0.05
+			}
+		}
+
+		vld_absolutism_spirit = {
+			name = vld_absolutism_spirit
+			picture = generic_militarism_final
+			allowed = { always = yes }
+			removal_cost = -1
+			modifier = {
+				army_attack_factor = 0.10
+				army_defence_factor = 0.10
+			}
+		}
+
+		vld_shuya_strike = {
+			name = vld_shuya_strike
+			picture = generic_disruption
+			allowed = { always = yes }
+			removal_cost = -1
+			modifier = {
+				consumer_goods_expected_value = 0.08
+				stability_factor = -0.05
+			}
+		}
+
+		vld_industrial_cooperation = {
+			name = vld_industrial_cooperation
+			picture = generic_production_bonus
+			allowed = { always = yes }
+			removal_cost = -1
+			modifier = {
+				production_speed_industrial_complex_factor = 0.10
+				license_purchase_cost = -0.15
+			}
+		}
+
+		vld_spiritual_unity = {
+			name = vld_spiritual_unity
+			picture = generic_morale_bonus
+			allowed = { always = yes }
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.10
+				war_support_factor = 0.05
+				drift_defence_factor = 0.20
+			}
+		}
+
+		vld_forest_ambush_spirit = {
+			name = vld_forest_ambush_spirit
+			picture = generic_infantry_bonus
+			allowed = { always = yes }
+			removal_cost = -1
+			modifier = {
+				army_infantry_attack_factor = 0.10
+				army_infantry_defence_factor = 0.10
+				army_speed_factor = 0.05
+			}
+		}
+
+		vld_recruitment_drive_spirit = {
+			name = vld_recruitment_drive_spirit
+			picture = generic_manpower_bonus
+			allowed = { always = yes }
+			removal_cost = -1
+			modifier = {
+				conscription = 0.02
+				army_core_attack_factor = 0.05
+				army_core_defence_factor = 0.05
+			}
+		}
+
+		vld_elite_guards_spirit = {
+			name = vld_elite_guards_spirit
+			picture = generic_special_forces_bonus
+			allowed = { always = yes }
+			removal_cost = -1
+			modifier = {
+				special_forces_attack_factor = 0.15
+				special_forces_defence_factor = 0.15
+			}
+		}
+
+		vld_timber_export_spirit = {
+			name = vld_timber_export_spirit
+			picture = generic_trade
+			allowed = { always = yes }
+			removal_cost = -1
+			modifier = {
+				consumer_goods_expected_value = -0.03
+				local_resources_factor = -0.10
+			}
+		}
+
+		vld_oka_defense_works_spirit = {
+			name = vld_oka_defense_works_spirit
+			picture = generic_fort_building
+			allowed = { always = yes }
+			removal_cost = -1
+			modifier = {
+				production_speed_bunker_factor = 0.30
+			}
+		}
+
+		vld_trade_fair_spirit = {
+			name = vld_trade_fair_spirit
+			picture = generic_trade
+			allowed = { always = yes }
+			removal_cost = -1
+			modifier = {
+				political_power_gain = 0.10
+				trade_laws_cost_factor = -0.20
+			}
+		}
+
+		vld_architectural_wonder = {
+			name = vld_architectural_wonder
+			picture = generic_build_infrastructure
+			allowed = { always = yes }
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.10
+				political_power_gain = 0.15
+				production_speed_buildings_factor = 0.10
+			}
+		}
+
+		vld_unbreakable_stronghold = {
+			name = vld_unbreakable_stronghold
+			picture = generic_fort_building
+			allowed = { always = yes }
+			removal_cost = -1
+			modifier = {
+				army_core_defence_factor = 0.10
+				production_speed_bunker_factor = 0.20
+			}
+		}
+	}
+}

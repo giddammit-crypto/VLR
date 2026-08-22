@@ -1,0 +1,84 @@
+technologies = {
+	vld_tech_monoxyle = {
+		research_cost = 1.0
+		start_year = 880
+		folder = {
+			name = naval_folder
+			position = { x = 0 y = 0 }
+		}
+		categories = {
+			naval_equipment
+		}
+		ai_will_do = { factor = 20 }
+		path = {
+			path = {
+				lead_to_tech = vld_tech_slavic_longship
+			}
+		}
+		naval_speed_factor = 0.10
+	}
+
+	vld_tech_slavic_longship = {
+		prerequisites = {
+			vld_tech_monoxyle
+		}
+		research_cost = 1.2
+		start_year = 880
+		folder = {
+			name = naval_folder
+			position = { x = 0 y = 2 }
+		}
+		categories = {
+			naval_equipment
+		}
+		ai_will_do = { factor = 20 }
+		path = {
+			path = {
+				lead_to_tech = vld_tech_river_fort_ship
+			}
+		}
+		navy_screen_attack_factor = 0.15
+	}
+
+	vld_tech_river_fort_ship = {
+		prerequisites = {
+			vld_tech_slavic_longship
+		}
+		research_cost = 1.8
+		start_year = 1050
+		ahead_penalty_factor = 2.0
+		folder = {
+			name = naval_folder
+			position = { x = 0 y = 4 }
+		}
+		categories = {
+			naval_equipment
+		}
+		ai_will_do = { factor = 15 }
+		path = {
+			path = {
+				lead_to_tech = vld_tech_baltic_cog
+			}
+		}
+		shore_bombardment_bonus = 0.15
+	}
+
+	vld_tech_baltic_cog = {
+		prerequisites = {
+			vld_tech_river_fort_ship
+		}
+		research_cost = 2.2
+		start_year = 1200
+		ahead_penalty_factor = 2.0
+		folder = {
+			name = naval_folder
+			position = { x = 0 y = 6 }
+		}
+		categories = {
+			naval_equipment
+		}
+		ai_will_do = { factor = 15 }
+		convoy_escort_efficiency = 0.25
+		navy_capital_defence_factor = 0.20
+	}
+}

@@ -1,0 +1,498 @@
+characters = {
+	VLD_andrey_bogolyubsky = {
+		name = VLD_andrey_bogolyubsky
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_VLD_andrey_bogolyubsky"
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			expire = "1965.1.1.1"
+			id = -1
+			traits = { vld_grand_prince }
+		}
+	}
+
+	VLD_rostislav_vladimirsky = {
+		name = VLD_rostislav_vladimirsky
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_VLD_rostislav_vladimirsky"
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			expire = "1965.1.1.1"
+			id = -1
+			traits = { vld_monomakh_heir popular_figurehead }
+		}
+	}
+
+	VLD_posadnik_suzdal = {
+		name = VLD_posadnik_suzdal
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_VLD_posadnik_suzdal"
+			}
+		}
+		country_leader = {
+			ideology = liberalism
+			expire = "1965.1.1.1"
+			id = -1
+			traits = { popular_figurehead }
+		}
+	}
+
+	VLD_commissar_marfa = {
+		name = VLD_commissar_marfa
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_VLD_commissar_marfa"
+			}
+		}
+		country_leader = {
+			ideology = stalinism
+			expire = "1965.1.1.1"
+			id = -1
+			traits = { revolutionary }
+		}
+	}
+
+	VLD_oprichnik_malyuta = {
+		name = VLD_oprichnik_malyuta
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_VLD_oprichnik_malyuta"
+			}
+		}
+		country_leader = {
+			ideology = fascism_ideology
+			expire = "1965.1.1.1"
+			id = -1
+			traits = { dictator }
+		}
+	}
+
+	# Political Advisors & Ministers
+	VLD_artyom_shcherbatov = {
+		name = VLD_artyom_shcherbatov
+		portraits = {
+			civilian = {
+				small = "GFX_idea_portrait_VLD_artyom_shcherbatov"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = VLD_artyom_shcherbatov
+			ledger = civilian
+			cost = 100
+			traits = { vld_traditionalist_boyar }
+		}
+	}
+
+	VLD_sergey_suzdaltsev = {
+		name = VLD_sergey_suzdaltsev
+		portraits = {
+			civilian = {
+				small = "GFX_idea_portrait_VLD_sergey_suzdaltsev"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = VLD_sergey_suzdaltsev
+			ledger = civilian
+			cost = 100
+			traits = { compassionate_gentleman ideological_crusader }
+		}
+	}
+
+	VLD_dmitry_volzhsky = {
+		name = VLD_dmitry_volzhsky
+		portraits = {
+			civilian = {
+				small = "GFX_idea_portrait_VLD_dmitry_volzhsky"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = VLD_dmitry_volzhsky
+			ledger = civilian
+			cost = 100
+			traits = { captain_of_industry war_industrialist }
+		}
+	}
+
+	VLD_valery_peresvet = {
+		name = VLD_valery_peresvet
+		portraits = {
+			civilian = {
+				small = "GFX_idea_portrait_VLD_valery_peresvet"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = VLD_valery_peresvet
+			ledger = civilian
+			cost = 100
+			traits = { spiritual_leader }
+		}
+	}
+
+	VLD_boris_rostovsky = {
+		name = VLD_boris_rostovsky
+		portraits = {
+			civilian = {
+				small = "GFX_idea_portrait_VLD_boris_rostovsky"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = VLD_boris_rostovsky
+			ledger = civilian
+			cost = 100
+			traits = { fortification_engineer }
+		}
+	}
+
+	VLD_nikolay_nizhegorodsky = {
+		name = VLD_nikolay_nizhegorodsky
+		portraits = {
+			civilian = {
+				small = "GFX_idea_portrait_VLD_nikolay_nizhegorodsky"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = VLD_nikolay_nizhegorodsky
+			ledger = civilian
+			cost = 100
+			traits = { quartermaster_general }
+		}
+	}
+
+	# Army High Command & Generals
+	VLD_voivode_kovrov = {
+		name = VLD_voivode_kovrov
+		portraits = {
+			army = {
+				large = "GFX_portrait_VLD_voivode_kovrov"
+				small = "GFX_idea_portrait_VLD_voivode_kovrov"
+			}
+		}
+		field_marshal = {
+			traits = { aggressive_assault offensive_doctrine }
+			skill = 4
+			attack_skill = 4
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 3
+		}
+		advisor = {
+			slot = army_chief
+			idea_token = VLD_voivode_kovrov
+			ledger = army
+			cost = 100
+			traits = { army_chief_offensive_2 }
+		}
+	}
+
+	VLD_ilya_muromets_modern = {
+		name = VLD_ilya_muromets_modern
+		portraits = {
+			army = {
+				large = "GFX_portrait_VLD_ilya_muromets_modern"
+				small = "GFX_idea_portrait_VLD_ilya_muromets_modern"
+			}
+		}
+		field_marshal = {
+			traits = { infantry_officer organizer defensive_doctrine }
+			skill = 5
+			attack_skill = 4
+			defense_skill = 5
+			planning_skill = 4
+			logistics_skill = 4
+		}
+		advisor = {
+			slot = army_chief
+			idea_token = VLD_ilya_muromets_modern
+			ledger = army
+			cost = 100
+			traits = { army_chief_defensive_2 }
+		}
+	}
+
+	VLD_dmitry_ryazantsev = {
+		name = VLD_dmitry_ryazantsev
+		portraits = {
+			army = {
+				large = "GFX_portrait_VLD_dmitry_ryazantsev"
+				small = "GFX_idea_portrait_VLD_dmitry_ryazantsev"
+			}
+		}
+		corps_commander = {
+			traits = { armor_officer panzer_expert trickster }
+			skill = 4
+			attack_skill = 5
+			defense_skill = 2
+			planning_skill = 3
+			logistics_skill = 3
+		}
+		advisor = {
+			slot = high_command
+			idea_token = VLD_dmitry_ryazantsev
+			ledger = army
+			cost = 100
+			traits = { army_armor_2 }
+		}
+	}
+
+	VLD_pavel_shcherbakov = {
+		name = VLD_pavel_shcherbakov
+		portraits = {
+			army = {
+				large = "GFX_portrait_VLD_pavel_shcherbakov"
+				small = "GFX_idea_portrait_VLD_pavel_shcherbakov"
+			}
+		}
+		corps_commander = {
+			traits = { infantry_leader ambusher }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 4
+			planning_skill = 2
+			logistics_skill = 3
+		}
+		advisor = {
+			slot = high_command
+			idea_token = VLD_pavel_shcherbakov
+			ledger = army
+			cost = 100
+			traits = { army_infantry_2 }
+		}
+	}
+
+	VLD_mikhail_klyazminsky = {
+		name = VLD_mikhail_klyazminsky
+		portraits = {
+			army = {
+				large = "GFX_portrait_VLD_mikhail_klyazminsky"
+				small = "GFX_idea_portrait_VLD_mikhail_klyazminsky"
+			}
+		}
+		corps_commander = {
+			traits = { commando ranger }
+			skill = 4
+			attack_skill = 4
+			defense_skill = 3
+			planning_skill = 4
+			logistics_skill = 2
+		}
+		advisor = {
+			slot = high_command
+			idea_token = VLD_mikhail_klyazminsky
+			ledger = army
+			cost = 100
+			traits = { army_commando_2 }
+		}
+	}
+
+	VLD_vasily_lebedev = {
+		name = VLD_vasily_lebedev
+		portraits = {
+			army = {
+				large = "GFX_portrait_VLD_vasily_lebedev"
+				small = "GFX_idea_portrait_VLD_vasily_lebedev"
+			}
+		}
+		corps_commander = {
+			traits = { engineer fortress_buster }
+			skill = 3
+			attack_skill = 2
+			defense_skill = 4
+			planning_skill = 3
+			logistics_skill = 2
+		}
+		advisor = {
+			slot = high_command
+			idea_token = VLD_vasily_lebedev
+			ledger = army
+			cost = 100
+			traits = { army_entrenchment_2 }
+		}
+	}
+
+	VLD_general_infantry = {
+		name = VLD_general_infantry
+		portraits = {
+			army = {
+				large = "GFX_portrait_VLD_general_infantry"
+				small = "GFX_idea_portrait_VLD_general_infantry"
+			}
+		}
+		corps_commander = {
+			traits = { infantry_officer organizer }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+
+	VLD_general_armor = {
+		name = VLD_general_armor
+		portraits = {
+			army = {
+				large = "GFX_portrait_VLD_general_armor"
+				small = "GFX_idea_portrait_VLD_general_armor"
+			}
+		}
+		corps_commander = {
+			traits = { panzer_leader cavalry_officer }
+			skill = 3
+			attack_skill = 4
+			defense_skill = 2
+			planning_skill = 3
+			logistics_skill = 2
+		}
+	}
+
+	# Air Force Staff
+	VLD_stepan_kostromskoy = {
+		name = VLD_stepan_kostromskoy
+		portraits = {
+			army = {
+				large = "GFX_portrait_VLD_stepan_kostromskoy"
+				small = "GFX_idea_portrait_VLD_stepan_kostromskoy"
+			}
+		}
+		advisor = {
+			slot = air_chief
+			idea_token = VLD_stepan_kostromskoy
+			ledger = air
+			cost = 100
+			traits = { air_close_air_support_2 }
+		}
+	}
+
+	VLD_mikhail_tulsky = {
+		name = VLD_mikhail_tulsky
+		portraits = {
+			army = {
+				large = "GFX_portrait_VLD_mikhail_tulsky"
+				small = "GFX_idea_portrait_VLD_mikhail_tulsky"
+			}
+		}
+		advisor = {
+			slot = high_command
+			idea_token = VLD_mikhail_tulsky
+			ledger = air
+			cost = 100
+			traits = { air_air_superiority_2 }
+		}
+	}
+
+	VLD_air_sokol = {
+		name = VLD_air_sokol
+		portraits = {
+			army = {
+				large = "GFX_portrait_VLD_air_sokol"
+				small = "GFX_idea_portrait_VLD_air_sokol"
+			}
+		}
+		advisor = {
+			slot = air_chief
+			idea_token = VLD_air_sokol
+			ledger = air
+			cost = 100
+			traits = { air_chief_all_weather_2 }
+		}
+	}
+
+	# Naval Staff
+	VLD_alexey_pereslavsky = {
+		name = VLD_alexey_pereslavsky
+		portraits = {
+			navy = {
+				large = "GFX_portrait_VLD_alexey_pereslavsky"
+				small = "GFX_idea_portrait_VLD_alexey_pereslavsky"
+			}
+		}
+		navy_leader = {
+			traits = { inshore_fighter spotter }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			maneuvering_skill = 4
+			coordination_skill = 2
+		}
+		advisor = {
+			slot = navy_chief
+			idea_token = VLD_alexey_pereslavsky
+			ledger = navy
+			cost = 100
+			traits = { navy_fleet_in_being_2 }
+		}
+	}
+
+	VLD_matvey_volkov = {
+		name = VLD_matvey_volkov
+		portraits = {
+			navy = {
+				large = "GFX_portrait_VLD_matvey_volkov"
+				small = "GFX_idea_portrait_VLD_matvey_volkov"
+			}
+		}
+		navy_leader = {
+			traits = { destroyer_leader }
+			skill = 2
+			attack_skill = 1
+			defense_skill = 3
+			maneuvering_skill = 2
+			coordination_skill = 3
+		}
+		advisor = {
+			slot = high_command
+			idea_token = VLD_matvey_volkov
+			ledger = navy
+			cost = 100
+			traits = { navy_anti_submarine_2 }
+		}
+	}
+
+	VLD_admiral_ermolay = {
+		name = VLD_admiral_ermolay
+		portraits = {
+			navy = {
+				large = "GFX_portrait_VLD_admiral_ermolay"
+				small = "GFX_idea_portrait_VLD_admiral_ermolay"
+			}
+		}
+		navy_leader = {
+			traits = { ironside spotter }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			maneuvering_skill = 2
+			coordination_skill = 3
+		}
+	}
+
+	# Industrial Manufacturers
+	VLD_designer_kolesov = {
+		name = VLD_designer_kolesov
+		portraits = {
+			army = {
+				small = "GFX_idea_portrait_VLD_designer_degtyarev"
+			}
+		}
+		advisor = {
+			slot = tank_manufacturer
+			idea_token = VLD_designer_kolesov
+			ledger = army
+			cost = 150
+			traits = { tank_manufacturer_medium }
+		}
+	}
+}
