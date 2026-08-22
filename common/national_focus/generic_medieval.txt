@@ -1,11 +1,50 @@
 focus_tree = {
 	id = generic_medieval_focus
+	# ВАЖНО: дерево задано ТОЛЬКО для стран мода (factor = 0 + add = 1 по тегам).
+	# Старый вариант (factor = 1 для всех) конкурировал с ванильным generic_focus
+	# за default-слот у ~80 стран мира и ронял движок на этапе
+	# "Calculating Checksum" (79x "Only one national focus tree should be
+	# default, switching from generic_focus to generic_medieval_focus").
+	# VLD исключён — у него своё дерево vladimir_grand_880.
 	country = {
-		factor = 1
-		modifier = {
-			factor = 0
-			tag = VLD
-		}
+		factor = 0
+		modifier = { add = 1 tag = ABB }
+		modifier = { add = 1 tag = KIE }
+		modifier = { add = 1 tag = NOV }
+		modifier = { add = 1 tag = PLC }
+		modifier = { add = 1 tag = SRB }
+		modifier = { add = 1 tag = ASU }
+		modifier = { add = 1 tag = DRV }
+		modifier = { add = 1 tag = PLK }
+		modifier = { add = 1 tag = SMO }
+		modifier = { add = 1 tag = SEV }
+		modifier = { add = 1 tag = VYT }
+		modifier = { add = 1 tag = RAD }
+		modifier = { add = 1 tag = VBG }
+		modifier = { add = 1 tag = KHZ }
+		modifier = { add = 1 tag = PCH }
+		modifier = { add = 1 tag = TRK }
+		modifier = { add = 1 tag = PRM }
+		modifier = { add = 1 tag = SIB }
+		modifier = { add = 1 tag = AQI }
+		modifier = { add = 1 tag = DNL }
+		modifier = { add = 1 tag = BUR }
+		modifier = { add = 1 tag = LOM }
+		modifier = { add = 1 tag = TUL }
+		modifier = { add = 1 tag = KIM }
+		modifier = { add = 1 tag = OGH }
+		modifier = { add = 1 tag = KHW }
+		modifier = { add = 1 tag = TNG }
+		modifier = { add = 1 tag = NNZ }
+		modifier = { add = 1 tag = LIA }
+		modifier = { add = 1 tag = KIR }
+		modifier = { add = 1 tag = GUR }
+		modifier = { add = 1 tag = TEU }
+		modifier = { add = 1 tag = LIV }
+		modifier = { add = 1 tag = CAS }
+		modifier = { add = 1 tag = HRE }
+		modifier = { add = 1 tag = BYZ }
+		modifier = { add = 1 tag = KRD }
 	}
 	default = no
 	reset_on_civilwar = no

@@ -1,7 +1,5 @@
 ﻿l_english:
  # Weapons and Bows
- vld_tech_weapons_880:0 "Forged Spear and Axe"
- vld_tech_weapons_880_desc:0 "Core early medieval infantry arms: forged spearheads and battle axes."
  vld_tech_composite_bow:0 "Composite Recurve Bow"
  vld_tech_composite_bow_desc:0 "Layered wood, horn, and sinew bow offering supreme range and kinetic impact."
  vld_tech_ulfberht:0 "Frankish Ulfberht Swords"
@@ -86,7 +84,3 @@
  vld_tech_greek_fire_950_desc:0 "Bronze dragon-mouth tubes projecting unquenchable naphtha."
  vld_tech_trebuchet_1150:0 "Siege Trebuchet"
  vld_tech_trebuchet_1150_desc:0 "Counterweight engine casting boulders against stone walls."
- vld_light_cavalry_unit:0 "Frontier Horse"
- vld_heavy_druzhina_unit:0 "Armoured Druzhina"
- vld_cataphract_unit:0 "Cataphracts"
- vld_gulyay_gorod_unit:0 "Gulyay-Gorod"

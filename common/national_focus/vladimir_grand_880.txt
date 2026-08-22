@@ -12,7 +12,7 @@ focus_tree = {
 
 	focus = {
 		id = VLD_monomakh_succession
-		icon = GFX_goal_generic_national_unity
+		icon = GFX_focus_VLD_monomakh_succession
 		x = 16
 		y = 0
 		cost = 8
@@ -68,7 +68,7 @@ focus_tree = {
 	}
 	focus = {
 		id = VLD_hereditary_autocracy
-		icon = GFX_goal_generic_national_unity
+		icon = GFX_focus_VLD_hereditary_autocracy
 		prerequisite = { focus = VLD_veche_suppression }
 		relative_position_id = VLD_veche_suppression
 		x = 0
@@ -123,7 +123,7 @@ focus_tree = {
 	}
 	focus = {
 		id = VLD_golden_gates_defense
-		icon = GFX_goal_generic_construct_military
+		icon = GFX_focus_VLD_golden_gates_defense
 		prerequisite = { focus = VLD_tribute_system_reform }
 		relative_position_id = VLD_tribute_system_reform
 		x = 0
@@ -154,7 +154,7 @@ focus_tree = {
 	}
 	focus = {
 		id = VLD_bear_riders_cult
-		icon = GFX_goal_generic_special_forces
+		icon = GFX_focus_VLD_bear_riders_cult
 		prerequisite = { focus = VLD_druzhina_reform }
 		relative_position_id = VLD_druzhina_reform
 		x = 0
@@ -226,12 +226,13 @@ focus_tree = {
 		cost = 8
 		completion_reward = {
 			add_ideas = vld_river_flotilla
-			add_equipment_to_stockpile = { type = convoy amount = 20 producer = VLD }
+			# convoy — специальное складское ресурсное поле, а не тип снаряжения:
+			add_to_variable = { convoy = 20 }
 		}
 	}
 	focus = {
 		id = VLD_standing_princely_host
-		icon = GFX_goal_generic_position_armies
+		icon = GFX_focus_VLD_standing_princely_host
 		prerequisite = { focus = VLD_river_flotilla_strany }
 		relative_position_id = VLD_river_flotilla_strany
 		x = 0
@@ -259,7 +260,7 @@ focus_tree = {
 	}
 	focus = {
 		id = VLD_church_of_intercession
-		icon = GFX_goal_generic_national_unity
+		icon = GFX_focus_VLD_church_of_intercession
 		prerequisite = { focus = VLD_white_stone_quarries }
 		relative_position_id = VLD_white_stone_quarries
 		x = 0
@@ -301,7 +302,7 @@ focus_tree = {
 	}
 	focus = {
 		id = VLD_founding_moscow_outpost
-		icon = GFX_goal_generic_construct_military
+		icon = GFX_focus_VLD_founding_moscow_outpost
 		prerequisite = { focus = VLD_clearing_the_wild_woods }
 		relative_position_id = VLD_clearing_the_wild_woods
 		x = 0
@@ -406,7 +407,7 @@ focus_tree = {
 	}
 	focus = {
 		id = VLD_claim_kiev_throne
-		icon = GFX_goal_generic_demand_territory
+		icon = GFX_focus_VLD_claim_kiev_throne
 		prerequisite = { focus = VLD_subjugate_murom }
 		relative_position_id = VLD_subjugate_murom
 		x = 0
@@ -486,7 +487,7 @@ focus_tree = {
 	}
 	focus = {
 		id = VLD_tsargrad_pact
-		icon = GFX_goal_generic_improve_relations
+		icon = GFX_focus_VLD_tsargrad_pact
 		prerequisite = { focus = VLD_danube_expedition }
 		relative_position_id = VLD_danube_expedition
 		x = 0
@@ -502,7 +503,7 @@ focus_tree = {
 	}
 	focus = {
 		id = VLD_all_russian_tsardom
-		icon = GFX_goal_generic_national_unity
+		icon = GFX_focus_VLD_all_russian_tsardom
 		prerequisite = { focus = VLD_golden_gates_defense }
 		prerequisite = { focus = VLD_standing_princely_host }
 		prerequisite = { focus = VLD_all_slavic_granary }

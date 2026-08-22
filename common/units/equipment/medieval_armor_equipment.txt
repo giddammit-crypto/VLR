@@ -148,6 +148,8 @@ equipments = {
 		picture = archetype_fighter_equipment
 		type = fighter
 		group_by = archetype
+		# без air_map_icon_frame движок пишет "No map icon frame set for"
+		air_map_icon_frame = 1
 		interface_category = interface_category_air
 		reliability = 0.90
 		maximum_speed = 100
@@ -171,6 +173,8 @@ equipments = {
 		picture = archetype_cas_equipment
 		type = cas
 		group_by = archetype
+		# без air_map_icon_frame движок пишет "No map icon frame set for"
+		air_map_icon_frame = 1
 		interface_category = interface_category_air
 		reliability = 0.85
 		maximum_speed = 80

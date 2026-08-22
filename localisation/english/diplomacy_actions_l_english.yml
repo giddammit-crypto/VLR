@@ -11,10 +11,8 @@
  
  DIPLOMACY_JOIN_WAR_TITLE:0 "Join the Grand Host"
  
- DIPLOMACY_SEND_VOLUNTEERS_TITLE:0 "Dispatch Mercenary Retinue"
  DIPLOMACY_SEND_VOLUNTEERS_DESC:0 "Send seasoned Varangian or knightly retainers to aid a friendly realm."
  
- DIPLOMACY_LEND_LEASE_TITLE:0 "Send Supply Wagon Train"
  DIPLOMACY_LEND_LEASE_DESC:0 "Dispatch supply trains laden with grain, chainmail, arrows, and pitch."
  
  DIPLOMACY_NON_AGGRESSION_PACT_TITLE:0 "Peace Covenant"
@@ -23,7 +21,6 @@
  DIPLOMACY_GIVE_GUARANTEE_TITLE:0 "Sovereign Princely Protection"
  DIPLOMACY_GIVE_GUARANTEE_DESC:0 "Pledge the royal sword to defend this realm from all foreign incursions."
  
- DIPLOMACY_CREATE_FACTION_TITLE:0 "Forge Grand Sovereign Coalition"
  DIPLOMACY_CREATE_FACTION_DESC:0 "Establish a holy military coalition of kindred realms."
  
  DIPLOMACY_MILITARY_ACCESS_TITLE:0 "Request Military March Passage"

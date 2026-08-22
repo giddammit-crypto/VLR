@@ -1,5 +1,7 @@
 ideas = {
-	conscription = {
+	# Валидная категория закона о рекрутстве в 1.19 — mobilization_laws
+	# (не conscription и не conscription_laws — оба отклоняются движком).
+	mobilization_laws = {
 		law = yes
 
 		idea_knyaz_druzhina = {

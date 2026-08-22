@@ -3,9 +3,6 @@
  BYZ_neutrality:0 "Byzantine Empire"
  BYZ_neutrality_DEF:0 "Byzantine Empire"
  BYZ_neutrality_ADJ:0 "Byzantine"
- HRE_neutrality:0 "Holy Roman Empire"
- HRE_neutrality_DEF:0 "Holy Roman Empire"
- HRE_neutrality_ADJ:0 "Imperial"
  VEN_democratic:0 "Serene Republic of Venice"
  VEN_democratic_DEF:0 "Serene Republic of Venice"
  VEN_democratic_ADJ:0 "Venetian"
@@ -26,12 +23,6 @@
  CAS_neutrality_ADJ:0 "Castilian"
 
  # Vladimir Names
- VLD_neutrality:0 "Grand Principality of Vladimir-Suzdal"
- VLD_neutrality_DEF:0 "Grand Principality of Vladimir-Suzdal"
- VLD_democratic:0 "Vladimir Veche Realm"
- VLD_democratic_DEF:0 "Vladimir Veche Realm"
- VLD_fascism:0 "Oprichnik Guard of Monomakh"
- VLD_fascism_DEF:0 "Oprichnik Guard of Monomakh"
 
  # Focuses
  VLD_slovo_o_polku:0 "The Tale of Igor's Campaign"
@@ -66,8 +57,6 @@
  VLD_zalessye_clearing_desc:0 "Agrarian expansion across fertile soils."
  VLD_iron_mines_murom:0 "Bog Iron of Murom"
  VLD_iron_mines_murom_desc:0 "Local iron works provide master crafted swords and armor."
- VLD_white_stone_quarries:0 "White Stone Quarries"
- VLD_white_stone_quarries_desc:0 "Limestone quarrying enables monumental cathedral construction."
 
  # Decisions
  vld_dec_call_opolchenie:0 "Summon the Peasant Levy"
