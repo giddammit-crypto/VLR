@@ -41,7 +41,7 @@ bookmarks = {
 		}
 
 		"WSX" = {
-			history = "ENG_GATHERING_DESC"
+			history = "WSX_GATHERING_DESC"
 			ideology = neutrality
 			minor = yes
 		}
