@@ -128,8 +128,6 @@ technologies = {
 
 			soft_attack = 0.20
 
-			soft_attack = 0.15
-
 		}
 
 		path = {

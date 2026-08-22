@@ -101,7 +101,9 @@ technologies = {
 			naval_equipment
 		}
 		ai_will_do = { factor = 10 }
-		heavy_cruiser = { hg_attack = 0.35 }
-		heavy_cruiser = { armor_value = 0.35 }
+		heavy_cruiser = {
+			hg_attack = 0.35
+			armor_value = 0.35
+		}
 	}
 }

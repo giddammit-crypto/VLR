@@ -82,7 +82,9 @@ technologies = {
 			artillery
 		}
 		ai_will_do = { factor = 10 }
-		artillery = { soft_attack = 0.40 }
-		artillery = { defense = 0.20 }
+		artillery = {
+			soft_attack = 0.40
+			defense = 0.20
+		}
 	}
 }

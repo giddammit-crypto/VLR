@@ -66,9 +66,10 @@ technologies = {
 			air_equipment
 		}
 		ai_will_do = { factor = 6 }
-		# Внутренний тип стратегического бомбардировщика — strategic_bomber (не strategic),
-		# стат бомбового удара по земле — air_bombing (не strategic_bombing).
-		strategic_bomber = {
+		# Требушет — осадное орудие типа CAS (archetype vld_siege_engine = type cas),
+		# поэтому бонус бомбового удара задаётся через валидный ключ саб-юнита `cas`
+		# (ключ `strategic_bomber` движок 1.19 отвергает: "Unknown modifier").
+		cas = {
 			air_bombing = 0.15
 		}
 	}
