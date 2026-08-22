@@ -82,8 +82,8 @@ technologies = {
 			leads_to_tech = vld_tech_plate_armor
 		}
 		army_core_defence_factor = 0.20
-		# bare `breakthrough_factor` не существует — валидный токен army_breakthrough_factor
-		army_breakthrough_factor = 0.15
+		# Валидный армийский модификатор 1.19 — breakthrough_factor (не army_breakthrough_factor).
+		breakthrough_factor = 0.15
 	}
 
 	vld_tech_plate_armor = {

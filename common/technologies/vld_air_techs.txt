@@ -66,9 +66,10 @@ technologies = {
 			air_equipment
 		}
 		ai_will_do = { factor = 6 }
-		# strategic_bombing — стат только саб-юнита strategic (не cas!)
-		strategic = {
-			strategic_bombing = 0.15
+		# Внутренний тип стратегического бомбардировщика — strategic_bomber (не strategic),
+		# стат бомбового удара по земле — air_bombing (не strategic_bombing).
+		strategic_bomber = {
+			air_bombing = 0.15
 		}
 	}
 }

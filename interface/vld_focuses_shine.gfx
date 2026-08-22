@@ -1,0 +1,49 @@
+# =====================================================================
+# Shine-версии 10 кастомных иконок фокусов VLD.
+# Без <icon>_shine движок логирует "Missing icon shine for focus".
+# Формат повторяет interface/vld_focuses.gfx (name + texturefile) —
+# тот же валидный синтаксис, что и у базовых спрайтов; анимация shine
+# подхватывается движком по имени спрайта. Текстуры — gfx/interface/goals/.
+# =====================================================================
+spriteTypes = {
+	spriteType = {
+		name = "GFX_focus_VLD_monomakh_succession_shine"
+		texturefile = "gfx/interface/goals/focus_VLD_monomakh_succession.dds"
+	}
+	spriteType = {
+		name = "GFX_focus_VLD_hereditary_autocracy_shine"
+		texturefile = "gfx/interface/goals/focus_VLD_hereditary_autocracy.dds"
+	}
+	spriteType = {
+		name = "GFX_focus_VLD_golden_gates_defense_shine"
+		texturefile = "gfx/interface/goals/focus_VLD_golden_gates_defense.dds"
+	}
+	spriteType = {
+		name = "GFX_focus_VLD_bear_riders_cult_shine"
+		texturefile = "gfx/interface/goals/focus_VLD_bear_riders_cult.dds"
+	}
+	spriteType = {
+		name = "GFX_focus_VLD_standing_princely_host_shine"
+		texturefile = "gfx/interface/goals/focus_VLD_standing_princely_host.dds"
+	}
+	spriteType = {
+		name = "GFX_focus_VLD_church_of_intercession_shine"
+		texturefile = "gfx/interface/goals/focus_VLD_church_of_intercession.dds"
+	}
+	spriteType = {
+		name = "GFX_focus_VLD_founding_moscow_outpost_shine"
+		texturefile = "gfx/interface/goals/focus_VLD_founding_moscow_outpost.dds"
+	}
+	spriteType = {
+		name = "GFX_focus_VLD_claim_kiev_throne_shine"
+		texturefile = "gfx/interface/goals/focus_VLD_claim_kiev_throne.dds"
+	}
+	spriteType = {
+		name = "GFX_focus_VLD_tsargrad_pact_shine"
+		texturefile = "gfx/interface/goals/focus_VLD_tsargrad_pact.dds"
+	}
+	spriteType = {
+		name = "GFX_focus_VLD_all_russian_tsardom_shine"
+		texturefile = "gfx/interface/goals/focus_VLD_all_russian_tsardom.dds"
+	}
+}
