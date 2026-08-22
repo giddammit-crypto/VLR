@@ -5,13 +5,11 @@ opinion_modifiers = {
 	vld_veche_anger = {
 		value = -40
 	}
-	positive_50 = {
-		value = 50
-	}
+	# negative_30 is not part of the vanilla opinion modifier set, so it is
+	# defined here for use by the medieval event chain.
+	# (positive_50 / negative_50 are vanilla and must not be redefined —
+	# redefining them logs "duplicate opinion modifier" and risks a hash mismatch.)
 	negative_30 = {
 		value = -30
-	}
-	negative_50 = {
-		value = -50
 	}
 }

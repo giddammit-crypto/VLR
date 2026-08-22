@@ -1,0 +1,6 @@
+# Map colours for cosmetic tags applied via set_cosmetic_tag.
+# Format matches common/countries/colors.txt (rgb or hsv allowed).
+VLD_WHITE_STONE_EMPIRE = {
+	color = rgb { 212 175 55 }
+	color_ui = rgb { 212 175 55 }
+}

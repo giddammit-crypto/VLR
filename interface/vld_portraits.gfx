@@ -206,4 +206,10 @@ spriteTypes = {
 		name = "GFX_idea_portrait_VLD_matvey_volkov"
 		texturefile = "gfx/leaders/VLD/idea_portrait_VLD_sniper_ilya.dds"
 	}
+
+	# Tank manufacturer (referenced as VLD_designer_kolesov)
+	spriteType = {
+		name = "GFX_idea_portrait_VLD_designer_degtyarev"
+		texturefile = "gfx/leaders/VLD/idea_portrait_VLD_designer_degtyarev.dds"
+	}
 }
