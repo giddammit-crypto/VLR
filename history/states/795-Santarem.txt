@@ -1,12 +1,12 @@
-state={
+﻿state={
 	id=795
 	name="STATE_795"
 	resources={
 		chromium=20.000 #added due to portugal setup
 	}
 	history={
-		owner = COR
-		add_core_of = COR
+		owner = KRD
+		add_core_of = KRD
 		victory_points = {
 			9869 1 
 		}

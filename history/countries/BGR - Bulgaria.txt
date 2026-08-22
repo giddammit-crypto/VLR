@@ -1,0 +1,23 @@
+﻿capital = 48
+
+set_politics = {
+	ruling_party = neutrality
+	last_election = "880.1.1"
+	election_frequency = 48
+	elections_allowed = no
+}
+
+set_popularities = {
+	neutrality = 85
+	democratic = 10
+	fascism = 5
+	communism = 0
+}
+
+create_country_leader = {
+	name = "Князь Борис-Михаил I"
+	desc = "Князь Первого Болгарского царства, креститель болгар."
+	picture = "GFX_portrait_BGR_boris"
+	expire = "920.1.1"
+	ideology = despotism
+}

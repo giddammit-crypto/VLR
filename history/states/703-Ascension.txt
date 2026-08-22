@@ -1,11 +1,11 @@
-state={
+﻿state={
 	id=703
 	name="STATE_703"
 	manpower=458
 	state_category = tiny_island
 	history= {
-		owner = WES
-		add_core_of = WES
+		owner = WSX
+		add_core_of = WSX
 		buildings = {
 			infrastructure = 1
 			13013 = {

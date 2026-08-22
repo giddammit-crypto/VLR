@@ -1,4 +1,4 @@
-state = {
+﻿state = {
 	id = 52
 	name = "STATE_52"
 	manpower = 2679413
@@ -27,12 +27,6 @@ state = {
 			arms_factory = 2
 			industrial_complex = 1
 			air_base = 6
-		}
-
-		1939.1.1 = {
-			buildings = {
-				air_base = 10
-			}
 		}
 	}
 

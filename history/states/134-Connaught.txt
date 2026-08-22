@@ -1,4 +1,4 @@
-
+﻿
 state=
 {
 	id=134
@@ -8,8 +8,8 @@ state=
 	state_category = town
 
 	history= {
-		owner = IRE
-		add_core_of = IRE
+		owner = EIR
+		add_core_of = EIR
 		victory_points = {
 			9303 3 #Galway
 		}

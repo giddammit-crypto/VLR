@@ -1,4 +1,4 @@
-state = {
+﻿state = {
 	id = 992
 	name = "STATE_992"
 	
@@ -23,11 +23,6 @@ state = {
 			5074 = {
 				naval_base = 1
 			}
-		}
-
-		1939.1.1 = {
-			owner = GUR
-		add_core_of = GUR
 		}
 
 	}

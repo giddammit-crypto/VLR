@@ -1,4 +1,4 @@
-
+﻿
 state={
 	id=189
 	name="STATE_189"
@@ -6,26 +6,7 @@ state={
 		steel=2.000
 	}
 
-	history={
-		owner = LIT
-		add_core_of = LIT
-		victory_points = {
-			9483 3
-		}
-		victory_points = {
-			6314 1
-		}
-		buildings = {
-			infrastructure = 3 #was: 5
-			6314 = {
-				naval_base = 1
-
-			}
-
-		}
-		
-
-	}
+	history = { }
 
 	provinces={
 		3337 3354 6314 9483 9499 9731 

@@ -1,4 +1,4 @@
-state=
+﻿state=
 {
 	id=145
 	name="STATE_145" #ÅLAND
@@ -6,22 +6,7 @@ state=
 	
 	state_category = small_island
 	
-	history = {
-		owner = SWE
-		add_core_of = SWE
-		
-		victory_points = { #Mariehman
-			9228 1
-		}
-
-		buildings = {
-			infrastructure = 2 #MM: Was 3
-			9228 = {
-				naval_base = 1
-			}
-		}
-		
-	}
+	history = { }
 	
 	provinces=	{
 		9228

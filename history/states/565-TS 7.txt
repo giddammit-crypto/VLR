@@ -1,4 +1,4 @@
-state = {
+﻿state = {
 	id = 565
 	name = "STATE_565" # Bodaybo
 
@@ -15,8 +15,6 @@ state = {
 
 		owner = SIB
 		add_core_of = SIB
-		add_core_of = EVE
-		add_core_of = FER 
 
 		buildings = {
 			infrastructure = 1

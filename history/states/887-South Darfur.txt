@@ -1,4 +1,4 @@
-state={
+﻿state={
 	id=887
 	name="STATE_887"
 
@@ -6,8 +6,8 @@ state={
 	state_category = wasteland
 	
 	history = {
-		owner = WES
-		add_core_of = WES
+		owner = WSX
+		add_core_of = WSX
 		
 		buildings = {
 			infrastructure = 1

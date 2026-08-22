@@ -1,4 +1,4 @@
-
+﻿
 state={
 	id=130
 	name="STATE_130"
@@ -12,8 +12,8 @@ state={
 	}
 
 	history={
-		owner = WES
-		add_core_of = WES
+		owner = WSX
+		add_core_of = WSX
 		victory_points = {
 			9379 10 
 		}
@@ -30,13 +30,6 @@ state={
 			air_base = 10
 			11297 = {
 				naval_base = 5
-			}
-		}
-		
-		1939.1.1 = {
-			buildings = {
-				arms_factory = 3
-				industrial_complex = 4
 			}
 		}
 	}

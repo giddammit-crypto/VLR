@@ -1,27 +1,8 @@
-state={
+﻿state={
 	id=93
 	name="STATE_93"
 
-	history={
-		victory_points = {
-			6557 1
-		}
-		#victory_points = {
-		#	572 5
-		#}
-		victory_points = {
-			422 3
-		}
-		owner = POL
-		add_core_of = POL
-		buildings = {
-			infrastructure = 3
-
-		}
-		
-		
-
-	}
+	history = { }
 
 	provinces={
 		422 474 513 572 3412 6435 6520 6557 11441 11543 

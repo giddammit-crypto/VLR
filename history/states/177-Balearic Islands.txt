@@ -1,4 +1,4 @@
-state = {
+﻿state = {
 	id = 177
 	name = "STATE_177"
 	manpower = 365500
@@ -11,10 +11,9 @@ state = {
 			9793 1
 		}
 
-		owner = COR
-		add_core_of = COR
+		owner = KRD
+		add_core_of = KRD
 		
-		add_claim_by = CAT
 
 		buildings = {
 			infrastructure = 3 #was: 6

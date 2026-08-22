@@ -23,8 +23,7 @@ kie_doctrine_dnieper = {
 nov_doctrine_baltic = {
 	enable = { tag = NOV }
 	abort = { always = no }
-	ai_strategy = { type = befriend id = DEN value = 40 }
-	ai_strategy = { type = befriend id = SWE value = 40 }
+	ai_strategy = { type = befriend id = DNK value = 40 }
 	ai_strategy = { type = contain id = VLD value = 70 }
 	ai_strategy = { type = building_target id = dockyard value = 30 }
 }
@@ -41,7 +40,7 @@ byz_doctrine_hegemony = {
 	enable = { tag = BYZ }
 	abort = { always = no }
 	ai_strategy = { type = antagonize id = ABB value = 80 }
-	ai_strategy = { type = antagonize id = BUL value = 60 }
+	ai_strategy = { type = antagonize id = BGR value = 60 }
 	ai_strategy = { type = befriend id = VLD value = 30 }
 	ai_strategy = { type = building_target id = dockyard value = 40 }
 }
@@ -50,7 +49,7 @@ abb_doctrine_caliphate = {
 	enable = { tag = ABB }
 	abort = { always = no }
 	ai_strategy = { type = antagonize id = BYZ value = 80 }
-	ai_strategy = { type = contain id = COR value = 20 }
+	ai_strategy = { type = contain id = KRD value = 20 }
 	ai_strategy = { type = building_target id = industrial_complex value = 40 }
 }
 
@@ -68,12 +67,12 @@ pch_doctrine_raid = {
 	ai_strategy = { type = antagonize id = KIE value = 100 }
 	ai_strategy = { type = antagonize id = VLD value = 80 }
 	ai_strategy = { type = antagonize id = BYZ value = 70 }
-	ai_strategy = { type = antagonize id = BUL value = 60 }
+	ai_strategy = { type = antagonize id = BGR value = 60 }
 	ai_strategy = { type = conquer id = KIE value = 50 }
 }
 
 wes_doctrine_burhs = {
-	enable = { tag = WES }
+	enable = { tag = WSX }
 	abort = { always = no }
 	ai_strategy = { type = antagonize id = DNL value = 120 }
 	ai_strategy = { type = conquer id = DNL value = 80 }
@@ -83,7 +82,7 @@ wes_doctrine_burhs = {
 asu_doctrine_reconquista = {
 	enable = { tag = ASU }
 	abort = { always = no }
-	ai_strategy = { type = antagonize id = COR value = 120 }
-	ai_strategy = { type = conquer id = COR value = 70 }
+	ai_strategy = { type = antagonize id = KRD value = 120 }
+	ai_strategy = { type = conquer id = KRD value = 70 }
 	ai_strategy = { type = building_target id = bunker value = 40 }
 }

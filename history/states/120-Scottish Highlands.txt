@@ -1,4 +1,4 @@
-state = {
+﻿state = {
 	id = 120
 	name = "STATE_120"
 	manpower = 247873
@@ -13,8 +13,8 @@ state = {
 
 	history= {
 		
-		owner = SCO
-		add_core_of = SCO
+		owner = SCT
+		add_core_of = SCT
 		victory_points = {
 			6062 1 #Skye/Stornoway
 		}

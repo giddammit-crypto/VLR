@@ -1,4 +1,4 @@
-state = {
+﻿state = {
 	id = 454
 	name = "STATE_454" #Palestine
 	manpower = 933142
@@ -7,9 +7,8 @@ state = {
 
 	history = {
 
-		owner = PAL
-		add_core_of = PAL
-		add_core_of = ISR
+		owner = PLB
+		add_core_of = PLB
 
 		buildings = {
 			infrastructure = 3 #was: 5

@@ -1,4 +1,4 @@
-state = {
+﻿state = {
 	id = 695
 	name = "STATE_695"
 	manpower = 76299
@@ -25,14 +25,6 @@ state = {
 			153 = {
 				naval_base = 1
 				coastal_bunker = 2
-			}
-		}
-
-		1939.1.1 = {
-			buildings = {
-				# From "Expand Curacao Oil Refieries"
-				industrial_complex = 1
-				synthetic_refinery = 1
 			}
 		}
 	}

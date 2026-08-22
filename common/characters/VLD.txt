@@ -1,4 +1,4 @@
-characters = {
+﻿characters = {
 	VLD_oleg_veshchiy = {
 		name = VLD_oleg_veshchiy
 		portraits = {
@@ -59,38 +59,7 @@ characters = {
 			traits = { popular_figurehead }
 		}
 	}
-
-	VLD_commissar_marfa = {
-		name = VLD_commissar_marfa
-		portraits = {
-			civilian = {
-				large = "GFX_portrait_VLD_commissar_marfa"
-			}
-		}
-		country_leader = {
-			ideology = stalinism
-			expire = "1965.1.1.1"
-			id = -1
-			traits = { revolutionary }
-		}
-	}
-
-	VLD_oprichnik_malyuta = {
-		name = VLD_oprichnik_malyuta
-		portraits = {
-			civilian = {
-				large = "GFX_portrait_VLD_oprichnik_malyuta"
-			}
-		}
-		country_leader = {
-			ideology = fascism_ideology
-			expire = "1965.1.1.1"
-			id = -1
-			traits = { dictator }
-		}
-	}
-
-	# Political Advisors & Ministers
+# Political Advisors & Ministers
 	VLD_artyom_shcherbatov = {
 		name = VLD_artyom_shcherbatov
 		portraits = {
@@ -375,140 +344,6 @@ characters = {
 	}
 
 	# Air Force Staff
-	VLD_stepan_kostromskoy = {
-		name = VLD_stepan_kostromskoy
-		portraits = {
-			army = {
-				large = "GFX_portrait_VLD_stepan_kostromskoy"
-				small = "GFX_idea_portrait_VLD_stepan_kostromskoy"
-			}
-		}
-		advisor = {
-			slot = air_chief
-			idea_token = VLD_stepan_kostromskoy
-			ledger = air
-			cost = 100
-			traits = { air_close_air_support_2 }
-		}
-	}
-
-	VLD_mikhail_tulsky = {
-		name = VLD_mikhail_tulsky
-		portraits = {
-			army = {
-				large = "GFX_portrait_VLD_mikhail_tulsky"
-				small = "GFX_idea_portrait_VLD_mikhail_tulsky"
-			}
-		}
-		advisor = {
-			slot = high_command
-			idea_token = VLD_mikhail_tulsky
-			ledger = air
-			cost = 100
-			traits = { air_air_superiority_2 }
-		}
-	}
-
-	VLD_air_sokol = {
-		name = VLD_air_sokol
-		portraits = {
-			army = {
-				large = "GFX_portrait_VLD_air_sokol"
-				small = "GFX_idea_portrait_VLD_air_sokol"
-			}
-		}
-		advisor = {
-			slot = air_chief
-			idea_token = VLD_air_sokol
-			ledger = air
-			cost = 100
-			traits = { air_chief_all_weather_2 }
-		}
-	}
-
-	# Naval Staff
-	VLD_alexey_pereslavsky = {
-		name = VLD_alexey_pereslavsky
-		portraits = {
-			navy = {
-				large = "GFX_portrait_VLD_alexey_pereslavsky"
-				small = "GFX_idea_portrait_VLD_alexey_pereslavsky"
-			}
-		}
-		navy_leader = {
-			traits = { inshore_fighter spotter }
-			skill = 3
-			attack_skill = 3
-			defense_skill = 3
-			maneuvering_skill = 4
-			coordination_skill = 2
-		}
-		advisor = {
-			slot = navy_chief
-			idea_token = VLD_alexey_pereslavsky
-			ledger = navy
-			cost = 100
-			traits = { navy_fleet_in_being_2 }
-		}
-	}
-
-	VLD_matvey_volkov = {
-		name = VLD_matvey_volkov
-		portraits = {
-			navy = {
-				large = "GFX_portrait_VLD_matvey_volkov"
-				small = "GFX_idea_portrait_VLD_matvey_volkov"
-			}
-		}
-		navy_leader = {
-			traits = { destroyer_leader }
-			skill = 2
-			attack_skill = 1
-			defense_skill = 3
-			maneuvering_skill = 2
-			coordination_skill = 3
-		}
-		advisor = {
-			slot = high_command
-			idea_token = VLD_matvey_volkov
-			ledger = navy
-			cost = 100
-			traits = { navy_anti_submarine_2 }
-		}
-	}
-
-	VLD_admiral_ermolay = {
-		name = VLD_admiral_ermolay
-		portraits = {
-			navy = {
-				large = "GFX_portrait_VLD_admiral_ermolay"
-				small = "GFX_idea_portrait_VLD_admiral_ermolay"
-			}
-		}
-		navy_leader = {
-			traits = { ironside spotter }
-			skill = 3
-			attack_skill = 3
-			defense_skill = 3
-			maneuvering_skill = 2
-			coordination_skill = 3
-		}
-	}
-
-	# Industrial Manufacturers
-	VLD_designer_kolesov = {
-		name = VLD_designer_kolesov
-		portraits = {
-			army = {
-				small = "GFX_idea_portrait_VLD_designer_degtyarev"
-			}
-		}
-		advisor = {
-			slot = tank_manufacturer
-			idea_token = VLD_designer_kolesov
-			ledger = army
-			cost = 150
-			traits = { tank_manufacturer_medium }
-		}
-	}
+# Naval Staff
+# Industrial Manufacturers
 }

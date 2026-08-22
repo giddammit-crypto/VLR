@@ -1,4 +1,4 @@
-state = {
+﻿state = {
 	id = 1025
 	name = "STATE_1025"
 	manpower = 295467
@@ -9,26 +9,7 @@ state = {
 	
 	state_category = pastoral
 
-	history = {
-
-		owner = PHI
-		add_core_of = PHI
-
-		buildings = {
-
-			infrastructure = 1
-
-			1421 = {
-				naval_base = 1
-			}
-
-		}
-
-		victory_points = {
-			1421 2 # Zamboanga
-		}
-		
-	}
+	history = { }
 
 	provinces = {
 		1421 4399 7360 7389 7417 10184 

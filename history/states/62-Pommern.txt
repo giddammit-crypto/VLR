@@ -1,4 +1,4 @@
-state = {
+﻿state = {
 	id = 62
 	name = "STATE_62"
 	manpower = 1006221
@@ -24,15 +24,6 @@ state = {
 		buildings = {
 			infrastructure = 3
 			fuel_silo = 1
-		}
-
-		1939.1.1 = {
-			buildings = {
-				air_base = 8
-				9388 = { #Not exact match with historical location but has supplies
-					air_facility = 1 #Representing Peenemünde's Research Facilities
-				}
-			}
 		}
 	}
 

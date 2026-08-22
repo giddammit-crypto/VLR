@@ -1,4 +1,4 @@
-
+﻿
 state={
 	id=249
 	name="STATE_249"
@@ -19,12 +19,6 @@ state={
 			6338 10
 		}
 		add_core_of = VBG
-		add_core_of = TAT
-		1939.1.1 = {
-			buildings = {
-				arms_factory = 2
-			}
-		}
 	}
 
 	provinces={

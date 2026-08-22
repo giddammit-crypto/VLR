@@ -1,4 +1,4 @@
-state = {
+﻿state = {
 	id = 640
 	name = "STATE_640"
 
@@ -9,20 +9,7 @@ state = {
 	manpower = 158241
 	state_category = town
 	
-	history = {
-
-		owner = BRM
-		add_core_of = BRM
-
-		buildings = {
-			infrastructure = 1
-		}
-
-		victory_points = {
-			1492 3 # Mandalay
-		}
-
-	}
+	history = { }
 
 	provinces = {
 		1492 4585 4626 7469 7562 12404 

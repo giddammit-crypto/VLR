@@ -1,4 +1,4 @@
-state = {
+﻿state = {
 	id = 56
 	name = "STATE_56"
 	manpower = 2058467
@@ -40,16 +40,6 @@ state = {
 				}
 			}
 			air_base = 3
-		}
-		
-		1939.1.1 = {
-			buildings = {
-				industrial_complex = 4
-				dockyard = 3
-				241 = {
-					naval_facility = 1 # Wilhelmshaven Naval Dockyards
-				}
-			}
 		}
 	}
 

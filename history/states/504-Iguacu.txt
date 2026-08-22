@@ -1,4 +1,4 @@
-
+﻿
 state = {
 	id = 504
 	name = "STATE_504"
@@ -6,20 +6,7 @@ state = {
 	
 	state_category = rural
 
-	history = {
-
-		owner = BRA
-		add_core_of = BRA
-
-		buildings = {
-			infrastructure = 1
-		}
-
-		victory_points = {
-			12951 2 
-		}
-
-	}
+	history = { }
 
 	provinces = {
 		5200 8224 12951 

@@ -1,4 +1,4 @@
-
+﻿
 state={
 	id=240
 	name="STATE_240" # Belgorod
@@ -10,16 +10,11 @@ state={
 		victory_points = {
 			9449 1
 		}
-		owner = GEO
+		owner = GRG
 		buildings = {
 			infrastructure = 3 #was: 5
 		}
-		add_core_of = GEO
-		1939.1.1 = {
-			buildings = {
-				industrial_complex = 1
-			}
-		}
+		add_core_of = GRG
 	}
 
 	provinces={

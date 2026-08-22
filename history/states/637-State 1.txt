@@ -1,4 +1,4 @@
-
+﻿
 state = {
 	id = 637
 	name = "STATE_637" #Kamchatka
@@ -14,7 +14,6 @@ state = {
 
 		}
 		add_core_of = SIB
-		add_core_of = FER
 	}
 
 	provinces = {

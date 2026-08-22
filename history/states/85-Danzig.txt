@@ -1,4 +1,4 @@
-state = {
+﻿state = {
 	id = 85
 	name = "STATE_85"
 	manpower = 366730
@@ -13,7 +13,6 @@ state = {
 		
 		
 		
-		add_claim_by = PRE
 
 		victory_points = {
 			362 10 # Danzig
@@ -29,10 +28,6 @@ state = {
 			362 = {
 				naval_base = 5
 			}
-		}
-		
-		1938.3.12 = {
-			add_claim_by = GER
 		}
 	}
 

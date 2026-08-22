@@ -1,4 +1,4 @@
-
+﻿
 state={
 	id=12
 	name="STATE_12"
@@ -10,8 +10,8 @@ state={
 	state_category = rural
 	
 	history={
-		owner = EST
-		add_core_of = EST
+		owner = ETB
+		add_core_of = ETB
 		victory_points = {
 			10493 1 #Valmiera
 		}

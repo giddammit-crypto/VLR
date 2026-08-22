@@ -1,4 +1,4 @@
-
+﻿
 state={
 	id=459
 	name="STATE_459" # Algiers
@@ -11,8 +11,8 @@ state={
 	}
 
 	history={
-		owner = FRA
-		add_core_of = FRA
+		owner = WFR
+		add_core_of = WFR
 		
 
 		victory_points = {

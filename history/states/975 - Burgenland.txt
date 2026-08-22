@@ -1,4 +1,4 @@
-state = {
+﻿state = {
 	id = 975
 	name = "STATE_975"
 	manpower = 298000
@@ -21,13 +21,6 @@ state = {
 		buildings = {
 			infrastructure = 1
 			industrial_complex = 1
-		}
-		
-		1938.3.12 = {
-			owner = HRE
-		add_core_of = HRE
-			controller = GER
-			
 		}
 
 	}

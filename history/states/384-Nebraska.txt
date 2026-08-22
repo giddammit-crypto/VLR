@@ -1,4 +1,4 @@
-
+﻿
 state={
 	id=384
 	name="STATE_384"
@@ -6,18 +6,7 @@ state={
 	
 	state_category = large_town
 
-	history={
-		owner = USA
-		buildings = {
-			infrastructure = 2
-			industrial_complex = 1
-		}
-		add_core_of = USA
-		victory_points = {
-			12586 1 
-		}
-
-	}
+	history = { }
 
 	provinces={
 		1683 3613 3708 3855 4749 4760 4830 7840 7852 10606 10676 12516 12586 

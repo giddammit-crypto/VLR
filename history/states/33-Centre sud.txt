@@ -1,4 +1,4 @@
-
+﻿
 state={
 	id=33
 	name="STATE_33"
@@ -10,8 +10,8 @@ state={
 		victory_points = {
 			651 1
 		}
-		owner = FRA
-		add_core_of = FRA
+		owner = WFR
+		add_core_of = WFR
 		
 		buildings = {
 			infrastructure = 3

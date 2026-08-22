@@ -1,4 +1,4 @@
-
+﻿
 state={
 	id=259
 	name="STATE_259" # Poltava
@@ -15,7 +15,6 @@ state={
 			infrastructure = 3 #was: 5
 		}
 		add_core_of = TRK
-		add_core_of = UKR
 	}
 
 	provinces={

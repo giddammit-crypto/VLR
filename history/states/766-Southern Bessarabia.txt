@@ -1,4 +1,4 @@
-state=
+﻿state=
 {
 	id=766
 	name="STATE_766"
@@ -12,8 +12,8 @@ state=
 		}
 		
 		
-		owner = BUL
-		add_core_of = BUL
+		owner = BGR
+		add_core_of = BGR
 		buildings = {
 			infrastructure = 2
 			dockyard = 1

@@ -1,4 +1,4 @@
-state = {
+﻿state = {
 	id = 1042
 	name = "STATE_1042"
 	manpower = 380000
@@ -7,20 +7,7 @@ state = {
 	history = {
 
 		owner = OGH
-		add_core_of = OGH
-		
-		
-		
-
-		1936.1.1 = {
-			IF = {
-				limit = {
-					has_dlc = "No Compromise, No Surrender" 
-				}
-				KHM = { transfer_state = PREV }
-				
-			}
-		}	
+		add_core_of = OGH	
 
 		buildings = {
 			infrastructure = 1
@@ -32,18 +19,6 @@ state = {
 
 		victory_points = {
 			1970 1 # Yecheng 
-		}
-
-		1938.10.25 = {
-			IF = {
-				limit = {
-					has_dlc = "No Compromise, No Surrender" 
-				}
-				remove_core_of = KHM
-			}	
-			owner = OGH
-		add_core_of = OGH
-			controller = SIK		
 		}
 	}
 

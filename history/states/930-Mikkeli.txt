@@ -1,4 +1,4 @@
-state={
+﻿state={
 	id=930
 	name="STATE_930" #MIKKELI
 
@@ -6,24 +6,7 @@ state={
 	
 	state_category = rural
 	
-	history={
-		owner = SWE
-		add_core_of = SWE
-		
-
-		victory_points = { #Mikkeli
-			165 1
-		}
-
-		victory_points = { #Savonlinna
-			37 1
-		}
-		
-		buildings = {
-			infrastructure = 1 #MM: Was 2
-		}
-		
-	}
+	history = { }
 
 	provinces={
 		37 165 3013 3131 9056 9073 9163 11043 11138 13104 13108 

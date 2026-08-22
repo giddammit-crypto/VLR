@@ -10,6 +10,7 @@
  
  SRB_neutrality:0 "Principality of Raska"
  SRB_neutrality_DEF:0 "The Principality of Raska"
+ SRB_neutrality_ADJ:0 "Serbian"
  SRB_democratic:0 "Zhupan Council"
  SRB_democratic_DEF:0 "The Zhupan Council"
  SRB_fascism:0 "Martial Raska"

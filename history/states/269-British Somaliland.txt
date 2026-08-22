@@ -1,4 +1,4 @@
-state=
+﻿state=
 {
 	id=269
 	name="STATE_269"
@@ -13,8 +13,8 @@ state=
 		victory_points = { 
 			5068 1
 		}
-		owner = WES
-		add_core_of = WES
+		owner = WSX
+		add_core_of = WSX
 		
 		buildings = {
 			infrastructure = 2

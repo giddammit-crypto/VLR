@@ -1,13 +1,10 @@
-state={
+﻿state={
 	id=962
 	name="STATE_962"
 	provinces={
 		13330 
 	}
-	history={
-		owner = BRA
-		add_core_of = BRA
-	}
+	history = { }
 	manpower=10348
 	impassable = yes
 	force_link_ownership_to = 495 # Amazonas

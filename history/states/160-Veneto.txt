@@ -1,4 +1,4 @@
-state = {
+﻿state = {
 	id = 160
 	name = "STATE_160"
 	resources = {
@@ -9,8 +9,8 @@ state = {
 	state_category = large_city
 
 	history = {
-		owner = VEN
-		add_core_of = VEN
+		owner = VNC
+		add_core_of = VNC
 		victory_points = { #Venezia
 			11584 10 
 		}
@@ -29,14 +29,6 @@ state = {
 			air_base = 3
 			11584 = {
 				naval_base = 6
-			}
-		}
-		
-		
-		1939.1.1 = {
-			buildings = {
-				dockyard = 2
-				industrial_complex = 5
 			}
 		}
 

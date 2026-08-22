@@ -1,0 +1,40 @@
+﻿l_english:
+
+ # ============================================================
+ # MEDIEVAL SUB-IDEOLOGY NAMES (VIII–XIV вв.)
+ # The four main ideology names (Autocracy/Veche/Order/Commune) are
+ # already defined in medieval_politics_l_english.yml. This file only
+ # re-themes the sub-ideologies (despotism, fascism_ideology, etc.).
+ # ============================================================
+
+ # --- Autocracy family (monarchy / aristocracy) ---
+ despotism:0 "Princely Autocracy"
+ oligarchism:0 "Boyar Duma"
+ anarchism:0 "Free Hosts"
+ centrism:0 "Clan Nobility"
+ moderatism:0 "Elder Council"
+ mod_neutrality:0 "Appanage Nobility"
+
+ # --- Veche family (republic) ---
+ conservatism:0 "Boyar Liberty"
+ liberalism:0 "Merchant Liberty"
+ socialism:0 "Common Folk"
+ democratic_opposition:0 "Veche Opposition"
+
+ # --- Horde family (militarism) ---
+ fascism_ideology:0 "War-band Order"
+ nazism:0 "Horde Order"
+ gen_nazism:0 "Steppe Host"
+ falangism:0 "Warriors"
+ rexism:0 "Voivodeship"
+ emperor_fascism:0 "Khan's Horde"
+ japan_militarism_ideology:0 "Princely Militarism"
+ populism:0 "Rabble"
+
+ # --- Commune family (egalitarian) ---
+ marxism:0 "Communal Equality"
+ leninism:0 "Peasant Truth"
+ stalinism:0 "Bailiff Rule"
+ anti_revisionism:0 "Old Faith"
+ anarchist_communism:0 "Peasant Free Host"
+ buddhist_socialism:0 "Monastic Commune"

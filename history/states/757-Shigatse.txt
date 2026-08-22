@@ -1,4 +1,4 @@
-state={
+﻿state={
 	id=757
 	name="STATE_757"
 	provinces={
@@ -8,8 +8,8 @@ state={
 	buildings_max_level_factor=1.000
 	state_category = rural
 	history={
-		owner = TIB
-		add_core_of = TIB
+		owner = TBN
+		add_core_of = TBN
 		buildings = {
 			infrastructure = 1
 			industrial_complex = 1

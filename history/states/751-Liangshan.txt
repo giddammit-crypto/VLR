@@ -1,4 +1,4 @@
-state = {
+﻿state = {
 	id = 751
 	name = "STATE_751"
 	
@@ -23,36 +23,6 @@ state = {
 
 		victory_points = {
 			10841 3 # Ya'An 
-		}
-
-		1936.1.1 = {
-			IF = {
-				limit = {
-					has_dlc = "No Compromise, No Surrender"
-				}
-				transfer_state_to = SIC
-				
-			}
-		}
-
-		1938.10.25 = {
-		IF = {
-				limit = {
-					has_dlc = "No Compromise, No Surrender" 
-				}
-				remove_core_of = SIC
-			}		
-			owner = TNG
-		add_core_of = TNG
-			controller = CHI
-		}
-
-		1939.1.1 = {
-			buildings = {
-				industrial_complex = 1
-				infrastructure = 1
-
-			}
 		}
 
 	}

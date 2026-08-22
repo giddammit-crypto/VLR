@@ -1,4 +1,4 @@
-
+﻿
 state={
 	id=194
 	name="STATE_194" # Mozyr
@@ -16,7 +16,6 @@ state={
 			6232 1
 		}
 		add_core_of = KIE
-		add_core_of = BLR
 	}
 
 	provinces={

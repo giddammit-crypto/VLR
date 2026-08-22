@@ -1,4 +1,4 @@
-state = {
+﻿state = {
 	id = 216
 	name = "STATE_216"
 	manpower = 229564
@@ -9,7 +9,6 @@ state = {
 
 		owner = NOV
 		add_core_of = NOV
-		add_core_of = KAR
 
 		victory_points = {
 			11159 1 # Petrozavodsk/Äänislinna

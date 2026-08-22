@@ -1,4 +1,4 @@
-
+﻿
 state={
 	id=24
 	name="STATE_24"
@@ -20,12 +20,6 @@ state={
 			infrastructure = 4
 			industrial_complex = 2
 
-		}
-		
-		1939.1.1 = {
-			buildings = {
-				industrial_complex = 4
-			}
 		}
 	}
 

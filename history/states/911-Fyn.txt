@@ -1,12 +1,12 @@
-state = {
+﻿state = {
 	id = 911
 	name = "STATE_911"
 	manpower = 497073
 	state_category = town
 
 	history = {
-		owner = DEN
-		add_core_of = DEN
+		owner = DNK
+		add_core_of = DNK
 		
 		victory_points = {
 			3325 5 
@@ -17,17 +17,6 @@ state = {
 			dockyard = 1
 			3325 = {
 				naval_base = 3
-			}
-		}
-		1939.1.1 = {
-			buildings = {
-				infrastructure = 3
-				industrial_complex = 1
-				dockyard = 1
-				fuel_silo = 1
-				3325 = {
-					naval_base = 3
-				}
 			}
 		}
 	}

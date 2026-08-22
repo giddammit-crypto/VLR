@@ -1,4 +1,4 @@
-state = {
+﻿state = {
 	id = 588
 	name = "STATE_588" # Semipalatinsk
 	
@@ -10,7 +10,6 @@ state = {
 
 	history = {
 		owner = TRK
-		add_core_of = KAZ
 		add_core_of = TRK
 
 		victory_points = {

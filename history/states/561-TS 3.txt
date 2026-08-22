@@ -1,4 +1,4 @@
-
+﻿
 state={
 	id = 561
 	name = "STATE_561" # Amur
@@ -10,7 +10,6 @@ state={
 
 		owner = SIB
 		add_core_of = SIB
-		add_core_of = FER
 
 		buildings = {
 			infrastructure = 2

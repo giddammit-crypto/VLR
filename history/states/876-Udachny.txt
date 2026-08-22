@@ -1,4 +1,4 @@
-state = {
+﻿state = {
 	id = 876 
 	name = "STATE_876" #Udachny
 
@@ -14,7 +14,6 @@ state = {
 		}
 
 		add_core_of = SIB
-		add_core_of = YAK
 
 	}
 

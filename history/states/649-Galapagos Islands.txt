@@ -1,26 +1,10 @@
-state = {
+﻿state = {
 	id = 649
 	name = "STATE_649"
 	state_category = small_island
 	manpower = 11532
 
-	history = {
-
-		owner = ECU
-		add_core_of = ECU
-
-		buildings = {
-			infrastructure = 1
-			5023 = {
-				naval_base = 1
-			}
-		}
-
-		victory_points = {
-			5023 1
-		}
-		
-	}
+	history = { }
 
 	provinces = { 5023 }
 

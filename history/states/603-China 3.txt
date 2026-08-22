@@ -1,4 +1,4 @@
-state={
+﻿state={
 	id=603
 	name="STATE_603"
 
@@ -11,16 +11,6 @@ state={
 			infrastructure = 1
 			industrial_complex = 1
 			arms_factory = 2
-
-		}
-		1939.1.1 = {
-			buildings = {
-				industrial_complex = 4
-				infrastructure = 2
-				air_base = 1
-				arms_factory = 2
-
-			}
 
 		}
 		victory_points = {

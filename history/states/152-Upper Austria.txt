@@ -1,4 +1,4 @@
-state = {
+﻿state = {
 	id = 152
 	name = "STATE_152"
 	manpower = 675377 # was 2275377
@@ -28,13 +28,6 @@ state = {
 
 		victory_points = {
 			9665 3
-		}
-
-		1938.3.12 = {
-			owner = HRE
-		add_core_of = HRE
-			controller = GER
-			
 		}
 	}
 

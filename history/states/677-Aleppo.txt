@@ -1,28 +1,9 @@
-
+﻿
 state={
 	id=677
 	name="STATE_677"
 
-	history={
-		owner = SYR
-		victory_points = {
-			12473 3 
-		}
-		victory_points = {
-			1056 1 
-		}
-		victory_points = {
-			1088 1 
-		}
-		buildings = {
-			infrastructure = 2
-			1088 = {
-				naval_base = 1
-			}
-		}
-		add_core_of = SYR
-
-	}
+	history = { }
 
 	provinces={
 		1056 1072 1088 7140 7671 10087 12473 

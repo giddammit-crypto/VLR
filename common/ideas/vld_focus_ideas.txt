@@ -182,7 +182,9 @@ ideas = {
 			removal_cost = -1
 			modifier = {
 				supply_consumption_factor = -0.10
-				monthly_population = 0.15
+				# monthly_population is not a HOI4 modifier; a larger grain stock
+				# is modelled via the recruitable-population factor instead.
+				conscription_factor = 0.15
 			}
 		}
 		vld_novgorod_hegemony = {

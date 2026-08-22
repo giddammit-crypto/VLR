@@ -1,4 +1,4 @@
-
+﻿
 state={
 	id = 657
 	name = "STATE_657" # Birobidzhan
@@ -17,7 +17,6 @@ state={
 			air_base = 2
 		}
 		add_core_of = SIB
-		add_core_of = FER
 	}
 
 	provinces = {

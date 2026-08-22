@@ -1,4 +1,4 @@
-
+﻿
 state={
 	id=128
 	name="STATE_128"
@@ -21,13 +21,6 @@ state={
 		}
 		victory_points = {
 			9297 25
-		}
-		
-		1939.1.1 = {
-			buildings = {
-				arms_factory = 3
-				industrial_complex = 4
-			}
 		}
 	}
 

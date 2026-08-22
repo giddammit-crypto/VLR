@@ -1,4 +1,4 @@
-
+﻿
 state={
 	id=614
 	name="STATE_614" # Hebei
@@ -20,25 +20,9 @@ state={
 		victory_points = {
 			4190 3 # Shijiazhuang
 		}
-
-		1936.1.1 = {
-			IF = {
-				limit = {
-					has_dlc = "No Compromise, No Surrender"
-				}
-				transfer_state_to = HBC
-				
-			}
-		}
 		
 		buildings = {
 			infrastructure = 2
-		}
-
-		1938.10.25 = {
-			owner = TNG
-		add_core_of = TNG
-			controller = JAP
 		}
 	}
 

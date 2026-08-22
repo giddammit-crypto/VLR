@@ -1,4 +1,4 @@
-# Реестр правителей и геральдики, 880 г.
+﻿# Реестр правителей и геральдики, 880 г.
 
 ## Портреты (DDS 156x210, `gfx/leaders/<TAG>/`)
 
@@ -10,11 +10,11 @@
 | SMO | Князь Ставр Кривичский | `GFX_portrait_SMO_stavr` | `portrait_SMO_stavr.dds` |
 | PLK | Князь Рогволод | `GFX_portrait_PLK_rogvolod` | `portrait_PLK_rogvolod.dds` |
 | SEV | Князь Святослав Северский | `GFX_portrait_SEV_svyatoslav` | `portrait_SEV_svyatoslav.dds` |
-| WES | Король Альфред Великий | `GFX_portrait_WES_alfred` | `portrait_WES_alfred.dds` |
+| WSX | Король Альфред Великий | `GFX_portrait_WSX_alfred` | `portrait_WSX_alfred.dds` |
 | DNL | Конунг Гутрум | `GFX_portrait_DNL_guthrum` | `portrait_DNL_guthrum.dds` |
 | BYZ | Василий I Македонянин | `GFX_portrait_BYZ_basil` | `portrait_BYZ_basil.dds` |
 | ABB | Халиф Аль-Мутамид | `GFX_portrait_ABB_mutamid` | `portrait_ABB_mutamid.dds` |
-| PAP | Папа Иоанн VIII | `GFX_portrait_PAP_john8` | `portrait_PAP_john8.dds` |
+| PPS | Папа Иоанн VIII | `GFX_portrait_PPS_john8` | `portrait_PPS_john8.dds` |
 | ASU | Альфонсо III Великий | `GFX_portrait_ASU_alfonso` | `portrait_ASU_alfonso.dds` |
 | PLC | Князь Земовит Пяст | `GFX_portrait_PLC_siemowit` | `portrait_PLC_siemowit.dds` |
 | HRE | Людовик III Младший | `GFX_portrait_HRE_louis` | `portrait_HRE_louis.dds` |
@@ -23,10 +23,10 @@
 | SRB | Жупан Мутимир | `GFX_portrait_SRB_mutimir` | `portrait_SRB_mutimir.dds` |
 | KHZ | Каган-Бек Манассия II | `GFX_portrait_KHZ_manasseh` | `portrait_KHZ_manasseh.dds` |
 | PCH | Хан Куркут | `GFX_portrait_PCH_kurkut` | `portrait_PCH_kurkut.dds` |
-| COR | Эмир Мухаммад I | `GFX_portrait_COR_muhammad` | `portrait_COR_muhammad.dds` |
+| KRD | Эмир Мухаммад I | `GFX_portrait_KRD_muhammad` | `portrait_KRD_muhammad.dds` |
 | VBG | Эльтебер Алмыш | `GFX_portrait_VBG_almysh` | `portrait_VBG_almysh.dds` |
-| VEN | Дож Орсо I Партечипацио | `GFX_portrait_VEN_orso` | `portrait_VEN_orso.dds` |
-| TAH | Эмир Наср I Саманид | `GFX_portrait_TAH_nasr` | `portrait_TAH_nasr.dds` |
+| VNC | Дож Орсо I Партечипацио | `GFX_portrait_VNC_orso` | `portrait_VNC_orso.dds` |
+| SMN | Эмир Наср I Саманид | `GFX_portrait_SMN_nasr` | `portrait_SMN_nasr.dds` |
 | TNG | Император Си-цзун | `GFX_portrait_TNG_xizong` | `portrait_TNG_xizong.dds` |
 | GUR | Махараджа Михира Бходжа | `GFX_portrait_GUR_bhoja` | `portrait_GUR_bhoja.dds` |
 | DEN | Конунг Зигфрид | `GFX_portrait_DEN_sigfred` | `portrait_DEN_sigfred.dds` |
@@ -37,7 +37,7 @@
 | GEO | Царь Баграт I | `GFX_portrait_GEO_bagrat` | `portrait_GEO_bagrat.dds` |
 | IRE | Верховный Король Фланн Синна | `GFX_portrait_IRE_flann` | `portrait_IRE_flann.dds` |
 | SCO | Король Эохейд | `GFX_portrait_SCO_eochaid` | `portrait_SCO_eochaid.dds` |
-| EST | Совет Старейшин Эстов | `GFX_portrait_EST_elder` | `portrait_EST_elder.dds` |
+| ETB | Совет Старейшин Эстов | `GFX_portrait_ETB_elder` | `portrait_ETB_elder.dds` |
 | PRM | Шаман Кудым-Ош | `GFX_portrait_PRM_kudym` | `portrait_PRM_kudym.dds` |
 | OGH | Ябгу Огузов | `GFX_portrait_OGH_yabgu` | `portrait_OGH_yabgu.dds` |
 | LIA | Елюй Абаоцзи | `GFX_portrait_LIA_abaoji` | `portrait_LIA_abaoji.dds` |

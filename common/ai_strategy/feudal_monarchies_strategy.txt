@@ -1,8 +1,8 @@
-feudal_monarchy_behavior = {
+﻿feudal_monarchy_behavior = {
 	enable = {
 		OR = {
 			tag = HRE
-			tag = FRA
+			tag = WFR
 			tag = BYZ
 			tag = PLC
 		}

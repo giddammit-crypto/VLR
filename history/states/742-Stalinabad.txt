@@ -1,4 +1,4 @@
-state = {
+﻿state = {
 	id = 742
 	name = "STATE_742"
 
@@ -17,8 +17,6 @@ state = {
 
 		}
 		add_core_of = NOV
-		add_core_of = TAJ
-		add_core_of = BUK
 
 	}
 

@@ -1,4 +1,4 @@
-state = {
+﻿state = {
 	id = 604
 	name = "STATE_604"
 
@@ -22,19 +22,6 @@ state = {
 		buildings = {
 			infrastructure = 1
 			industrial_complex = 2
-		}
-
-		1938.10.25 = {
-			IF = {
-				limit = {
-					NOT = {
-						has_dlc = "Waking the Tiger" 
-					}
-				}
-				CHI = {
-					transfer_state = PREV
-				}
-			}
 		}
 
 	}

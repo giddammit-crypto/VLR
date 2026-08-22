@@ -1,4 +1,4 @@
-state={
+﻿state={
 	id=402
 	name="STATE_402"
 	resources={
@@ -10,7 +10,6 @@ state={
 		victory_points = {
 			7341 1
 		}
-		add_core_of = KAZ
 		buildings = {
 			infrastructure = 2
 

@@ -1,4 +1,4 @@
-state = {
+﻿state = {
 	id = 106
 	name = "STATE_106"
 	resources = {
@@ -21,7 +21,7 @@ state = {
 		}
 		
 		
-		add_claim_by = BUL
+		add_claim_by = BGR
 	}
 
 	provinces = {

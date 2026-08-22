@@ -1,4 +1,4 @@
-bookmarks = {
+﻿bookmarks = {
 	bookmark = {
 		name = "GATHERING_OF_RUS_880_NAME"
 		desc = "GATHERING_OF_RUS_880_DESC"
@@ -40,7 +40,7 @@ bookmarks = {
 			minor = yes
 		}
 
-		"WES" = {
+		"WSX" = {
 			history = "ENG_GATHERING_DESC"
 			ideology = neutrality
 			minor = yes

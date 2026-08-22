@@ -1,4 +1,4 @@
-
+﻿
 state={
 	id=411
 	name="STATE_411" # Isfahan
@@ -12,8 +12,8 @@ state={
 	
 
 	history={
-		owner = TAH
-		add_core_of = TAH
+		owner = SMN
+		add_core_of = SMN
 		buildings = {
 			infrastructure = 2
 		}

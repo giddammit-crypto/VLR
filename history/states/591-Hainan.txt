@@ -1,4 +1,4 @@
-state={
+﻿state={
 	id=591
 	name="STATE_591"
 	manpower = 3480000 #was 4350000
@@ -6,18 +6,7 @@ state={
 
 	history={
 		owner = TNG
-		add_core_of = TNG
-		
-		1936.1.1 = {
-			IF = {
-				limit = {
-					 has_dlc = "No Compromise, No Surrender" 
-				}
-				transfer_state_to = GDC
-				
-				remove_core_of = GXC
-			}
-		}	
+		add_core_of = TNG	
 
 		
 		
@@ -37,15 +26,6 @@ state={
 				naval_base = 2
 			}
 
-		}
-
-		1938.10.25 = {
-			
-			remove_core_of = GXC
-			owner = TNG
-		add_core_of = TNG
-			
-			controller = JAP
 		}
 	}
 

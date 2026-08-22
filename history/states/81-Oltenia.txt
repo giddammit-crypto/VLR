@@ -1,4 +1,4 @@
-state={
+﻿state={
 	id=81
 	name="STATE_81"
 	manpower=1519300
@@ -10,8 +10,8 @@ state={
 		victory_points = {
 			6652 1
 		}
-		owner = BUL
-		add_core_of = BUL
+		owner = BGR
+		add_core_of = BGR
 		buildings = {
 			infrastructure = 3
 			industrial_complex = 2

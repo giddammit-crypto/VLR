@@ -1,4 +1,4 @@
 graphical_culture = asian_gfx
-graphical_culture_2d = asian_gfx_2d
+graphical_culture_2d = asian_2d
 
 color = rgb { 60 70 160 }

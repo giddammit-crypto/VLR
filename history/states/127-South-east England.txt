@@ -1,4 +1,4 @@
-state = {
+﻿state = {
 	id = 127
 	name = "STATE_127" # Sussex
 	manpower = 3193383
@@ -41,13 +41,6 @@ state = {
 			13070 = {
 				# HM Dockyard, Chatham
 				naval_facility = 1
-			}
-		}
-		
-		1939.1.1 = {
-			buildings = {
-				dockyard = 3
-				industrial_complex = 2
 			}
 		}
 

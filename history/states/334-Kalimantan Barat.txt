@@ -1,4 +1,4 @@
-state = {
+﻿state = {
 	id = 334
 	name = "STATE_334"
 	
@@ -12,27 +12,7 @@ state = {
 	
 	state_category = rural
 
-	history = {
-
-		owner = INS
-		add_core_of = POK
-
-		victory_points = {
-			4279 1
-		}
-
-		buildings = {
-			infrastructure = 1
-			industrial_complex = 1
-			4279 = {
-				naval_base = 1
-			}
-			13298 = {
-				naval_base = 1
-			}
-		}
-
-	}
+	history = { }
 
 	provinces = {
 		1304 1316 4279 4409 7227 10282 10310 12129 12955 13298

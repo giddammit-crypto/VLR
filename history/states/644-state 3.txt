@@ -1,4 +1,4 @@
-state = {
+﻿state = {
 	id = 644
 	name = "STATE_644" # Kolyma
 
@@ -11,7 +11,6 @@ state = {
 			infrastructure = 1
 		}
 		add_core_of = SIB
-		add_core_of = YAK
 
 	}
 

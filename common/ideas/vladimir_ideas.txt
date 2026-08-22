@@ -76,7 +76,7 @@ ideas = {
 			removal_cost = -1
 			modifier = {
 				production_speed_industrial_complex_factor = 0.10
-				license_purchase_cost = -0.15
+				license_purchase_cost_factor = -0.15
 			}
 		}
 

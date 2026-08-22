@@ -1,4 +1,4 @@
-
+﻿
 state={
 	id=547
 	name="STATE_547"
@@ -6,8 +6,8 @@ state={
 	state_category=rural
 
 	history={
-		owner = WES
-		add_core_of = WES
+		owner = WSX
+		add_core_of = WSX
 		buildings = {
 			infrastructure = 2
 			industrial_complex = 1

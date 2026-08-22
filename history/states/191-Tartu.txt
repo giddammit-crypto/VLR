@@ -1,11 +1,11 @@
-
+﻿
 state={
 	id=191
 	name="STATE_191"
 
 	history={
-		owner = EST
-		add_core_of = EST
+		owner = ETB
+		add_core_of = ETB
 		victory_points = {
 			9221 1 
 		}

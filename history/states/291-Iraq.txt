@@ -1,4 +1,4 @@
-state = {
+﻿state = {
 	id = 291
 	name = "STATE_291"
 	manpower = 1044165
@@ -14,7 +14,6 @@ state = {
 		owner = ABB
 		add_core_of = ABB
 		
-		add_claim_by = KUR
 
 		victory_points = {
 			2097 10 # Baghdad

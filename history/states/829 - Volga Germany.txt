@@ -1,4 +1,4 @@
-
+﻿
 state = {
 	id = 829
 	name = "STATE_829" #Volga Germany
@@ -17,7 +17,6 @@ state = {
 			infrastructure = 3
 		}
 		add_core_of = SIB
-		add_core_of = VGE
 		victory_points = {
 			11523 2
 		}

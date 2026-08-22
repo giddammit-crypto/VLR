@@ -1,4 +1,4 @@
-
+﻿
 state={
 	id=310
 	name="STATE_310"
@@ -7,8 +7,8 @@ state={
 	state_category = pastoral
 
 	history={
-		owner = FRA
-		add_core_of = FRA
+		owner = WFR
+		add_core_of = WFR
 		
 		buildings = {
 			infrastructure = 1

@@ -1,4 +1,4 @@
-
+﻿
 state = {
 	id = 569
 	name = "STATE_569" # Khakassia
@@ -17,7 +17,6 @@ state = {
 			industrial_complex = 1
 		}
 		add_core_of = SIB
-		add_core_of = KHA
 		victory_points = {
 			7757 1
 		}

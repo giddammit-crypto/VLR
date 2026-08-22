@@ -1,4 +1,4 @@
-
+﻿
 state={
 	id=242
 	name="STATE_242"
@@ -7,7 +7,7 @@ state={
 	state_category = large_town
 
 	history={
-		owner = GEO
+		owner = GRG
 		victory_points = {
 			306 15
 		}
@@ -16,12 +16,7 @@ state={
 			industrial_complex = 1
 			air_base = 5
 		}
-		add_core_of = GEO
-		1939.1.1 = {
-			buildings = {
-				industrial_complex = 2
-			}
-		}
+		add_core_of = GRG
 	}
 
 	provinces={

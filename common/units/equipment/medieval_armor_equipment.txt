@@ -70,7 +70,7 @@ equipments = {
 		soft_attack = 25
 		hard_attack = 10
 		build_cost_ic = 8.0
-		resources = { steel = 2 steel = 2 }
+		resources = { steel = 4 }
 	}
 
 	vld_gulyay_gorod_equipment_1 = {

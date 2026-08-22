@@ -1,4 +1,4 @@
-
+﻿
 state = {
 	id = 99
 	name = "STATE_99"
@@ -6,8 +6,8 @@ state = {
 	state_category = rural
 
 	history={
-		owner = DEN
-		add_core_of = DEN
+		owner = DNK
+		add_core_of = DNK
 		
 		victory_points = {
 			6235 2 

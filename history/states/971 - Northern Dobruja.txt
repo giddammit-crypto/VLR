@@ -1,4 +1,4 @@
-state = {
+﻿state = {
 	id = 971
 	name = "STATE_971" # Northern Dobruja
 	manpower = 490000
@@ -9,10 +9,10 @@ state = {
 
 	history = {
 
-		owner = BUL
-		add_core_of = BUL
+		owner = BGR
+		add_core_of = BGR
 		
-		add_claim_by = BUL
+		add_claim_by = BGR
 
 		victory_points = { 
 			657 3 

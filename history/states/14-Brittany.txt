@@ -1,4 +1,4 @@
-
+﻿
 state={
 	id=14
 	name="STATE_14"
@@ -7,8 +7,8 @@ state={
 	state_category = city
 
 	history={
-		owner = FRA
-		add_core_of = FRA
+		owner = WFR
+		add_core_of = WFR
 		victory_points = {
 			3552 20
 		}
@@ -39,13 +39,6 @@ state={
 			}
 			9510 = {
 				naval_base = 1
-			}
-		}
-		
-		
-		1939.1.1 = {
-			buildings = {
-				dockyard = 5
 			}
 		}
 	}

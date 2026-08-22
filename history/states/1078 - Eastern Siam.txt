@@ -1,22 +1,10 @@
-state={
+﻿state={
 	id=1078
 	name="STATE_1078"
 	resources={
 	}
 	state_category=town
-	history={
-		owner = SIA
-		add_core_of = SIA
-		buildings = {
-			infrastructure = 1
-		}
-		victory_points = {
-			12224 1
-		}
-		victory_points = {
-			7225 1
-		}
-	}
+	history = { }
 
 	provinces={
 		12224 10293 7225 4433 1244 7292

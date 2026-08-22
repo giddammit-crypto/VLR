@@ -1,4 +1,4 @@
-
+﻿
 state={
 	id=225
 	name="STATE_225" # Sumy
@@ -18,7 +18,6 @@ state={
 			infrastructure = 3 #was: 5
 		}
 		add_core_of = KHZ
-		add_core_of = UKR
 	}
 
 	provinces={

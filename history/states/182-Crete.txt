@@ -1,12 +1,12 @@
-state = {
+﻿state = {
 	id=182
 	name="STATE_182"
 	manpower = 387900
 	
 	state_category = town
 	history = {
-		owner = VEN
-		add_core_of = VEN
+		owner = VNC
+		add_core_of = VNC
 		victory_points = {
 			9940 5
 		}

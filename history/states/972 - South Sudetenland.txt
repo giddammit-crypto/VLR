@@ -1,4 +1,4 @@
-state = {
+﻿state = {
 	id = 972
 	name = "STATE_972"
 	manpower = 353750
@@ -31,13 +31,6 @@ state = {
 			# Vranov Dam
 			11525 = { dam = 1 }
 
-		}
-
-		1938.9.30 = {
-			owner = HRE
-		add_core_of = HRE
-			controller = GER
-			
 		}
 
 	}

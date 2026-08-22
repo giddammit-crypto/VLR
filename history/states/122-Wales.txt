@@ -1,4 +1,4 @@
-state= {
+﻿state= {
 	id=122
 	name="STATE_122"
 	manpower = 2309230
@@ -13,8 +13,8 @@ state= {
 
 	history=
 	{
-		owner = WES
-		add_core_of = WES
+		owner = WSX
+		add_core_of = WSX
 		victory_points = {
 			407 3 #Swansea
 		}

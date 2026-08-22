@@ -1,4 +1,4 @@
-state={
+﻿state={
 	id=1040
 	name="STATE_1040"
 	provinces={
@@ -21,30 +21,6 @@ state={
 
 		buildings = {
 			infrastructure = 1
-		}
-
-		1936.1.1 = {
-			IF = {
-				limit = {
-					has_dlc = "No Compromise, No Surrender" 
-				}
-				NXM = { transfer_state = PREV }
-				
-				remove_core_of = XSM
-			}
-		}
-
-		1938.10.25 = {
-			IF = {
-				limit = {
-					NOT = {
-						has_dlc = "Waking the Tiger" 
-					}
-				}
-				CHI = {
-					transfer_state = PREV
-				}
-			}
 		}
 
 	}

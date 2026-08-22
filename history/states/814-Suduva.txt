@@ -1,24 +1,9 @@
-
+﻿
 state={
 	id=814
 	name="STATE_814"
 
-	history={
-		owner = LIT
-		add_core_of = LIT
-		victory_points = {
-			11312 1 #Marijampole
-		}
-		buildings = {
-			infrastructure = 2
-			arms_factory = 1
-			industrial_complex = 1
-			air_base = 4
-
-		}
-		
-
-	}
+	history = { }
 
 	provinces={
 		3272 6281 6407 11312 

@@ -1,4 +1,4 @@
-state = {
+﻿state = {
 	id = 200
 	name = "STATE_200" # Zaporozhe
 	manpower = 1294082
@@ -22,12 +22,6 @@ state = {
 			# Dnieprostroi Hydroelectric Station
 			11405 = { dam = 1 }
 			
-		}
-		
-		1939.1.1 = {
-			buildings = {
-				industrial_complex = 1
-			}
 		}
 	}
 

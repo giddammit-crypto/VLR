@@ -1,4 +1,4 @@
-
+﻿
 state={
 	id=212
 	name="STATE_212"
@@ -12,8 +12,8 @@ state={
 	}
 
 	history={
-		owner = BUL
-		add_core_of = BUL
+		owner = BGR
+		add_core_of = BGR
 		victory_points = { #Plovdiv
 			6923 10
 		}

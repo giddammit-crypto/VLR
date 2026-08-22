@@ -1,4 +1,4 @@
-
+﻿
 state = { 
 	id = 577 # Surgut
 	manpower = 29299
@@ -15,7 +15,6 @@ state = {
 			infrastructure = 1
 		}
 		add_core_of = SIB
-		add_core_of = OVO
 	}
 
 	provinces = {

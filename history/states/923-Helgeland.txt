@@ -1,4 +1,4 @@
-state = {
+﻿state = {
 	id = 923
 	name = "STATE_923"
 	manpower = 88812
@@ -10,19 +10,7 @@ state = {
 		tungsten = 5
 	}
 
-	history = {
-		owner = NOR
-		add_core_of = NOR
-		
-		
-		
-		victory_points = {
-			3048 1
-		}
-		buildings = {
-			infrastructure = 2
-		}
-	}
+	history = { }
 
 
 	provinces = {

@@ -1,4 +1,4 @@
-
+﻿
 state={
 	id=608
 	name="STATE_608"
@@ -10,18 +10,6 @@ state={
 
 		owner = TNG
 		add_core_of = TNG
-		
-		
-
-		1936.1.1 = {
-			IF = {
-				limit = {
-					has_dlc = "No Compromise, No Surrender"
-				}
-				transfer_state_to = HBC
-				
-			}
-		}
 
 		buildings = {
 			infrastructure = 3 #was: 5
@@ -52,12 +40,6 @@ state={
 
 		victory_points = {
 			12026 1 # Baoding
-		}
-
-		1938.10.25 = {
-			owner = TNG
-		add_core_of = TNG
-			controller = JAP
 		}
 	}
 

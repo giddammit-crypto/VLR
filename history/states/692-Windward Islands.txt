@@ -1,4 +1,4 @@
-state={
+﻿state={
 	id=692
 	name="STATE_692"
 	manpower=76485
@@ -6,8 +6,8 @@ state={
 
 	history={
 		
-		owner = WES
-		add_core_of = WES
+		owner = WSX
+		add_core_of = WSX
 		buildings = {
 			infrastructure = 2
 			11350 = {

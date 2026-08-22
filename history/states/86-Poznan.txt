@@ -1,4 +1,4 @@
-state = {
+﻿state = {
 	id = 86
 	name = "STATE_86"
 	manpower = 2106500
@@ -11,7 +11,6 @@ state = {
 		add_core_of = PLC
 		
 		
-		add_claim_by = PRE
 
 		victory_points = {
 			6558 10 # Poznan
@@ -33,10 +32,6 @@ state = {
 
 			}
 			air_base = 3
-		}
-		
-		1938.3.12 = {
-			add_claim_by = GER
 		}
 	}
 

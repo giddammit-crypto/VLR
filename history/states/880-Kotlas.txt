@@ -1,4 +1,4 @@
-
+﻿
 state = {
 	id = 880
 	name = "STATE_880" # Kotlas
@@ -15,11 +15,6 @@ state = {
 			infrastructure = 1
 		}
 		add_core_of = SIB
-		1939.1.1 = {
-			buildings = {
-				industrial_complex = 2
-			}
-		}
 	}
 
 	provinces = {

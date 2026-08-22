@@ -1,4 +1,4 @@
-state={
+﻿state={
 	id=788
 	name="STATE_788"
 
@@ -6,8 +6,8 @@ state={
 		tungsten=10.000 #added due to Portugal Setup
 	}
 	history={
-		owner = COR
-		add_core_of = COR
+		owner = KRD
+		add_core_of = KRD
 		victory_points = {
 			3874 1 
 		}

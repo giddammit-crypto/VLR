@@ -1,4 +1,4 @@
-
+﻿
 state = {
 	id = 849
 	name = "STATE_849"
@@ -35,14 +35,6 @@ state = {
 			}
 			9784 = { #Bari
 				naval_base = 3
-			}
-		}
-		
-		
-
-		1939.1.1 = {
-			buildings = {
-				dockyard = 5
 			}
 		}
 	}

@@ -1,4 +1,4 @@
-
+﻿
 state={
 	id=441
 	name="STATE_441"
@@ -12,8 +12,6 @@ state={
 		buildings = {
 			infrastructure = 1
 		}
-		add_claim_by = RAJ
-		add_claim_by = PAK
 		
 		 
 

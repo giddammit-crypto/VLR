@@ -1,4 +1,4 @@
-state = {
+﻿state = {
 	id = 69
 	name = "STATE_69"
 	manpower = 2476250 # was 2830000
@@ -57,13 +57,6 @@ state = {
 				bunker = 1
 			}
 
-		}
-
-		1938.9.30 = {
-			owner = HRE
-		add_core_of = HRE
-			controller = GER
-			
 		}
 
 	}

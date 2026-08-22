@@ -1,4 +1,4 @@
-
+﻿
 state = {
 	id = 505
 	name = "STATE_505"
@@ -11,20 +11,7 @@ state = {
 		chromium = 3
 	}
 
-	history = {
-
-		owner = BRA
-		add_core_of = BRA
-
-		buildings = {
-			infrastructure = 1
-		}
-
-		victory_points = {
-			12987 3 
-		}
-
-	}
+	history = { }
 
 	provinces = {
 		5115 5148 5208 8140 12959 12987 

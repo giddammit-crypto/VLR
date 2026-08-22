@@ -29,7 +29,7 @@ state={
 			}
 		}
 		
-		#add_claim_by = ITA #added by focus
+		# (vanilla ITA claim removed — Italy is not a medieval realm)
 		
 	}
 

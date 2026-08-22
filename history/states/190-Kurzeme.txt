@@ -1,4 +1,4 @@
-
+﻿
 state={
 	id=190
 	name="STATE_190"
@@ -12,8 +12,8 @@ state={
 		victory_points = {
 			3296 1 #Ventspils
 		}
-		owner = EST
-		add_core_of = EST
+		owner = ETB
+		add_core_of = ETB
 		buildings = {
 			infrastructure = 3 #was: 5
 			9262 = {

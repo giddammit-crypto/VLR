@@ -1,4 +1,4 @@
-state = {
+﻿state = {
 	id = 735
 	name = "STATE_735"
 
@@ -12,7 +12,6 @@ state = {
 		add_core_of = BUR
 		
 		
-		add_claim_by = SPM
 
 		victory_points = {
 			778 1 # Annecy

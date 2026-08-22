@@ -1,4 +1,4 @@
-state = {
+﻿state = {
 	id = 137
 	name = "STATE_137"
 	manpower = 1061607
@@ -50,16 +50,6 @@ state = {
 		}
 
 		add_core_of = TRK
-		add_core_of = CRI
-
-		1939.1.1 = {
-			buildings = {
-				dockyard = 2
-				3686 = {
-					naval_facility = 1 # Sevastopol Naval Facilties
-				}
-			}
-		}
 	}
 
 	provinces = {
