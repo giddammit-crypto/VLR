@@ -4,7 +4,7 @@ create_country_leader = {
 	desc = "Неведомый хранитель диких земель и тёмных болот."
 	picture = "GFX_portrait_VLD_bear_mihail"
 	expire = "2100.1.1"
-	ideology = neutrality
+	ideology = neutrality_ideology
 }
 
 set_politics = {

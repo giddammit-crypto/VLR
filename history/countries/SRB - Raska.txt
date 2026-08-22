@@ -18,5 +18,5 @@ create_country_leader = {
 	desc = "Великий жупан Рашки, ок. 850–891."
 	picture = "GFX_portrait_SRB_mutimir"
 	expire = "920.1.1"
-	ideology = neutrality
+	ideology = neutrality_ideology
 }

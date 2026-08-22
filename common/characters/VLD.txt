@@ -7,7 +7,7 @@ characters = {
 			}
 		}
 		country_leader = {
-			ideology = neutrality
+			ideology = neutrality_ideology
 			expire = "920.1.1.1"
 			id = -1
 			traits = { vld_grand_prince }
@@ -38,7 +38,7 @@ characters = {
 			}
 		}
 		country_leader = {
-			ideology = neutrality
+			ideology = neutrality_ideology
 			expire = "1965.1.1.1"
 			id = -1
 			traits = { vld_monomakh_heir popular_figurehead }

@@ -18,5 +18,5 @@ create_country_leader = {
 	desc = "Правитель Волжской Булгарии."
 	picture = "GFX_portrait_VBG_almysh"
 	expire = "920.1.1"
-	ideology = neutrality
+	ideology = neutrality_ideology
 }

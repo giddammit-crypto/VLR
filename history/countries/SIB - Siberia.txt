@@ -18,5 +18,5 @@ create_country_leader = {
 	desc = "Верховный вождь сибирских и югорских родов."
 	picture = "GFX_portrait_SIB_taibuga"
 	expire = "920.1.1"
-	ideology = neutrality
+	ideology = neutrality_ideology
 }

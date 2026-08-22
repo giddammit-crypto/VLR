@@ -18,5 +18,5 @@ create_country_leader = {
 	desc = "Герцог Аквитании около 880 года."
 	picture = "GFX_portrait_AQI_ranulf"
 	expire = "920.1.1"
-	ideology = neutrality
+	ideology = neutrality_ideology
 }

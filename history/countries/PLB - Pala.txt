@@ -18,5 +18,5 @@ create_country_leader = {
 	desc = "Исторический правитель 880 года."
 	picture = "GFX_portrait_PLB_narayanapala"
 	expire = "920.1.1"
-	ideology = neutrality
+	ideology = neutrality_ideology
 }

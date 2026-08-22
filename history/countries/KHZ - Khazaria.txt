@@ -18,5 +18,5 @@ create_country_leader = {
 	desc = "Хазарский бек около 880 года."
 	picture = "GFX_portrait_KHZ_manasseh"
 	expire = "920.1.1"
-	ideology = neutrality
+	ideology = neutrality_ideology
 }

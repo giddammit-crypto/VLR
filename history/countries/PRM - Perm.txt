@@ -18,5 +18,5 @@ create_country_leader = {
 	desc = "Легендарный вождь и хранитель Великой Перми."
 	picture = "GFX_portrait_PRM_kudym"
 	expire = "920.1.1"
-	ideology = neutrality
+	ideology = neutrality_ideology
 }
