@@ -18,5 +18,5 @@ create_country_leader = {
 	desc = "Князь Киева, соправитель Дира."
 	picture = "GFX_portrait_KIE_askold"
 	expire = "920.1.1"
-	ideology = neutrality
+	ideology = neutrality_ideology
 }

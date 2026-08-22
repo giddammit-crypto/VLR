@@ -16,7 +16,8 @@ FIX-3  set_popularities: democratic -> democracy.
 FIX-4  ruling_party / bookmark: democratic -> democracy.
 FIX-5  ideology = despotism -> neutrality (despotism не токен движка HOI4).
 FIX-6  events/vld_player_events.txt: set_capital = 253 -> set_capital = { state = 253 }.
-FIX-7  common/ideas/medieval_trade.txt: категория trade_laws -> trade.
+FIX-7  Устаревшая автоматическая замена категории trade_laws -> trade удалена:
+       журнал 1.19 подтверждает, что trade является невалидной категорией.
 FIX-8  ai_strategy steppe_nomads: unit_ratio id = cavalry -> удалено
        (id обязан быть ИМЕНЕМ division_template; battalion-type невалиден).
 FIX-9  Удаление BOM из всех .txt (протокол: скрипты = UTF-8 without BOM).
@@ -181,12 +182,8 @@ if re.search(r'set_capital\s*=\s*253\s*\n', txt):
                  '\t\tset_capital = {\n\t\t\tstate = 253\n\t\t}\n', txt))
     print('FIX-6: set_capital -> { state = 253 }')
 
-# ================= FIX-7: idea category =================
-p = 'common/ideas/medieval_trade.txt'
-txt = rd(p)
-if re.search(r'^\s*trade_laws\s*=\s*\{', txt, re.M):
-    wr(p, re.sub(r'(\n\t)trade_laws\s*=\s*\{', r'\1trade = {', txt))
-    print('FIX-7: trade_laws -> trade')
+# FIX-7 intentionally retired. HOI4 1.19 reports `trade` as an unknown idea
+# category; the valid law group key is `trade_laws` and must not be rewritten.
 
 # ================= FIX-8: ai unit_ratio =================
 p = 'common/ai_strategy/steppe_nomads_strategy.txt'

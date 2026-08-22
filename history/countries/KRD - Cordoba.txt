@@ -18,5 +18,5 @@ create_country_leader = {
 	desc = "Омейядский эмир Кордовы, 852–886."
 	picture = "GFX_portrait_KRD_muhammad"
 	expire = "920.1.1"
-	ideology = neutrality
+	ideology = neutrality_ideology
 }

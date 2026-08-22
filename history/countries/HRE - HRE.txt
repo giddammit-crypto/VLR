@@ -18,5 +18,5 @@ create_country_leader = {
 	desc = "Король Восточно-Франкского королевства, 876–882."
 	picture = "GFX_portrait_HRE_louis"
 	expire = "920.1.1"
-	ideology = neutrality
+	ideology = neutrality_ideology
 }

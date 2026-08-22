@@ -18,5 +18,5 @@ create_country_leader = {
 	desc = "Император династии Тан, 873–888."
 	picture = "GFX_portrait_TNG_xizong"
 	expire = "920.1.1"
-	ideology = neutrality
+	ideology = neutrality_ideology
 }

@@ -18,5 +18,5 @@ create_country_leader = {
 	desc = "Конунг данов около 880 года."
 	picture = "GFX_portrait_DNK_sigfred"
 	expire = "920.1.1"
-	ideology = neutrality
+	ideology = neutrality_ideology
 }

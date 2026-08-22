@@ -18,5 +18,5 @@ create_country_leader = {
 	desc = "Князь Иберии / Картли."
 	picture = "GFX_portrait_GRG_bagrat"
 	expire = "920.1.1"
-	ideology = neutrality
+	ideology = neutrality_ideology
 }

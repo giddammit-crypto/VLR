@@ -18,5 +18,5 @@ create_country_leader = {
 	desc = "Князь северян / Черниговской земли."
 	picture = "GFX_portrait_SEV_svyatoslav"
 	expire = "920.1.1"
-	ideology = neutrality
+	ideology = neutrality_ideology
 }
