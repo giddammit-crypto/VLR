@@ -14,7 +14,6 @@
 		owner = KRD
 		add_core_of = KRD
 		
-		add_claim_by = CAT
 
 		buildings = {
 			infrastructure = 3 #was: 6

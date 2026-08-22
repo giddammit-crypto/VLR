@@ -1,4 +1,4 @@
-
+﻿
 state={
 	id=203
 	name="STATE_203"
@@ -16,7 +16,6 @@ state={
 			industrial_complex = 1
 		}
 		add_core_of = KIE
-		add_core_of = UKR
 	}
 
 	provinces={

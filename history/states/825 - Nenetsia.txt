@@ -1,4 +1,4 @@
-
+﻿
 state = {
 	id = 825
 	name = "STATE_825" # Nenets
@@ -23,7 +23,6 @@ state = {
 
 		}
 		add_core_of = SIB
-		add_core_of = NEN
 	}
 
 	provinces = {

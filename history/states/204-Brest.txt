@@ -1,4 +1,4 @@
-
+﻿
 state = {
 	id = 204
 	name = "STATE_204" # Bobruysk
@@ -23,7 +23,6 @@ state = {
 		}
 
 		add_core_of = PCH
-		add_core_of = BLR
 	}
 
 	provinces = {

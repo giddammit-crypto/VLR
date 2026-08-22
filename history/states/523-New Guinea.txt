@@ -1,4 +1,4 @@
-state = {
+﻿state = {
 	id = 523
 	name = "STATE_523"
 
@@ -7,7 +7,6 @@ state = {
 
 	history = {
 
-		add_core_of = PNG
 		owner = ASU
 
 		buildings = {

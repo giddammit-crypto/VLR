@@ -1,4 +1,4 @@
-state = {
+﻿state = {
 	id = 635
 	name = "STATE_635"
 	resources = {
@@ -9,8 +9,8 @@ state = {
 
 	history = {
 
-		owner = FRA
-		add_core_of = FRA
+		owner = WFR
+		add_core_of = WFR
 		
 
 		victory_points = {

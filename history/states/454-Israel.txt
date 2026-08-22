@@ -9,7 +9,6 @@
 
 		owner = PLB
 		add_core_of = PLB
-		add_core_of = ISR
 
 		buildings = {
 			infrastructure = 3 #was: 5

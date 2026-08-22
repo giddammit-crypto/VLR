@@ -1,4 +1,4 @@
-﻿# 880 doctrines for the ten key realms
+# 880 doctrines for the ten key realms
 
 vld_doctrine_unite_rus = {
 	enable = { tag = VLD }
@@ -23,8 +23,7 @@ kie_doctrine_dnieper = {
 nov_doctrine_baltic = {
 	enable = { tag = NOV }
 	abort = { always = no }
-	ai_strategy = { type = befriend id = DEN value = 40 }
-	ai_strategy = { type = befriend id = SWE value = 40 }
+	ai_strategy = { type = befriend id = DNK value = 40 }
 	ai_strategy = { type = contain id = VLD value = 70 }
 	ai_strategy = { type = building_target id = dockyard value = 30 }
 }
@@ -41,7 +40,7 @@ byz_doctrine_hegemony = {
 	enable = { tag = BYZ }
 	abort = { always = no }
 	ai_strategy = { type = antagonize id = ABB value = 80 }
-	ai_strategy = { type = antagonize id = BUL value = 60 }
+	ai_strategy = { type = antagonize id = BGR value = 60 }
 	ai_strategy = { type = befriend id = VLD value = 30 }
 	ai_strategy = { type = building_target id = dockyard value = 40 }
 }
@@ -68,7 +67,7 @@ pch_doctrine_raid = {
 	ai_strategy = { type = antagonize id = KIE value = 100 }
 	ai_strategy = { type = antagonize id = VLD value = 80 }
 	ai_strategy = { type = antagonize id = BYZ value = 70 }
-	ai_strategy = { type = antagonize id = BUL value = 60 }
+	ai_strategy = { type = antagonize id = BGR value = 60 }
 	ai_strategy = { type = conquer id = KIE value = 50 }
 }
 

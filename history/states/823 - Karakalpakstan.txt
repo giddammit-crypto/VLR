@@ -1,4 +1,4 @@
-state = {
+﻿state = {
 
 	id = 823
 	name = "STATE_823" #Karakalpakstan
@@ -17,8 +17,6 @@ state = {
 		}
 		
 		add_core_of = SIB
-		add_core_of = UZB
-		add_core_of = KKP
 		
 	}
 

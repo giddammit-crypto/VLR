@@ -1,4 +1,4 @@
-
+﻿
 state={
 	id=324
 	name="STATE_324"
@@ -12,8 +12,8 @@ state={
 	}
 
 	history={
-		owner = TIB
-		add_core_of = TIB
+		owner = TBN
+		add_core_of = TBN
 		buildings = {
 			infrastructure = 1
 			arms_factory = 1

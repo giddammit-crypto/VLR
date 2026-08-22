@@ -6,21 +6,7 @@ state = {
 	
 	state_category = pastoral
 
-	history = {
-		owner = ECU #Used to be PRT but should become theirs through the Peruvian-Ecuadorian War
-		buildings = {
-			infrastructure = 2
-			industrial_complex = 1
-			air_base = 1
-		}
-
-		victory_points = {
-			13289 2
-		}
-
-		add_core_of = PRT
-		add_core_of = ECU
-	}
+	history = { }
 
 	provinces = {
 		8149 10942 13289 13290

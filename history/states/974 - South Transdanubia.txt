@@ -1,4 +1,4 @@
-state = {
+﻿state = {
 	id = 974
 	name = "STATE_974" # South Transdanubia
 	manpower = 732535
@@ -11,23 +11,7 @@ state = {
 		coal = 2 # initial distribution
 	}
 
-	history = {
-
-		owner = HUN
-		add_core_of = HUN
-		
-
-		victory_points = {
-			11610 5 
-		} 
-
-		buildings = {
-			infrastructure = 2
-			industrial_complex = 1
-			air_base = 2
-		}
-		
-	}
+	history = { }
 
 	provinces = {
 		682 3680 6685 9624 9643 11610

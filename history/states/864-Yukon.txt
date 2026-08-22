@@ -1,13 +1,10 @@
-state = {
+﻿state = {
 	id = 864
 	name = "STATE_864"
 	manpower = 4230
 	state_category = wasteland
 	
-	history = {
-		owner = CAN
-		add_core_of = CAN
-	}
+	history = { }
 	
 	provinces = {
 		3606 7869 7891 

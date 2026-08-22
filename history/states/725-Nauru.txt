@@ -1,4 +1,4 @@
-state={
+﻿state={
 	id=725
 	name="STATE_725"
 	manpower=5785
@@ -7,7 +7,6 @@ state={
 	history={
 
 		owner = ASU 
-		add_core_of = FIJ
 
 		buildings = {
 			infrastructure = 2

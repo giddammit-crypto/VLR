@@ -1,4 +1,4 @@
-
+﻿
 state = {
 	id = 516
 	name = "STATE_516" # Taymyria / Dudinka
@@ -15,7 +15,6 @@ state = {
 			infrastructure = 1
 		}
 		add_core_of = TRK
-		add_core_of = TAY
 	}
 
 	provinces = {

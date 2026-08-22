@@ -1,4 +1,4 @@
-state = {
+﻿state = {
 
 	id = 664
 
@@ -37,16 +37,6 @@ state = {
 					has_dlc = "Gotterdammerung"
 				}
 			}
-			add_claim_by = HUN
-		}
-		
-
-		1939.3.14 = {
-			owner = HRE
-		add_core_of = HRE
-			controller = HUN
-			remove_claim_by = HUN
-			
 		}
 	}
 	

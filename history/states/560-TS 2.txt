@@ -1,4 +1,4 @@
-
+﻿
 state = {
 	id = 560
 	name = "STATE_560" # Nikolayevsk
@@ -15,7 +15,6 @@ state = {
 			infrastructure = 2
 		}
 		add_core_of = SIB
-		add_core_of = FER
 	}
 
 	provinces = {

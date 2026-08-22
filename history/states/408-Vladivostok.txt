@@ -1,4 +1,4 @@
-
+﻿
 state = {
 	id = 408
 	name = "STATE_408"
@@ -25,8 +25,6 @@ state = {
 			}
 		}
 		add_core_of = SIB
-		add_core_of = FER
-		add_core_of = VLA
 	}
 
 	provinces = {

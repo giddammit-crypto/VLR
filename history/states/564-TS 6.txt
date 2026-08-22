@@ -1,4 +1,4 @@
-
+﻿
 state={
 	id=564
 	name="STATE_564" # Ulan Ude
@@ -24,8 +24,6 @@ state={
 
 		}
 		add_core_of = SIB
-		add_core_of = BYA
-		add_core_of = FER
 	}
 
 	provinces={

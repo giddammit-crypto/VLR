@@ -1,4 +1,4 @@
-
+﻿
 state = {
 	id = 834
 	name = "STATE_834"
@@ -20,13 +20,6 @@ state = {
 			
 		}
 		add_core_of = SIB
-		add_core_of = UKR
-		add_core_of = MOL
-		1939.1.1 = {
-			buildings = {
-				industrial_complex = 2
-			}
-		}
 	}
 
 	provinces = {

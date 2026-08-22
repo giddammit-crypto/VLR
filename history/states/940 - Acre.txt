@@ -1,4 +1,4 @@
-
+﻿
 state = {
 	id = 940
 	name = "STATE_940"
@@ -10,20 +10,7 @@ state = {
 		rubber = 4 
 	}
 
-	history = {
-
-		owner = BRA
-		add_core_of = BRA
-
-		buildings = {
-			infrastructure = 1
-		}
-
-		victory_points = {
-			13278 2 
-		}
-		
-	}
+	history = { }
 
 	provinces = {
 		13278 13279 13280

@@ -1,4 +1,4 @@
-state = {
+﻿state = {
 	id = 875
 	name = "STATE_875" #Chukchi Peninsula
 
@@ -14,8 +14,6 @@ state = {
 			}
 		}
 		add_core_of = SIB
-		add_core_of = CKK
-		add_core_of = FER
 
 	}
 

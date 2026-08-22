@@ -1,4 +1,4 @@
-state = {
+﻿state = {
 	id = 966
 	name = "STATE_966"
 
@@ -9,10 +9,7 @@ state = {
 	impassable = yes
 	force_link_ownership_to = 938 # Para
 	
-	history = {
-		owner = BRA
-		add_core_of = BRA
-	}
+	history = { }
 
 	provinces = {
 		8172 

@@ -1,4 +1,4 @@
-
+﻿
 state = {
 	id = 580
 	name = "STATE_580" # Tobolsk
@@ -16,7 +16,6 @@ state = {
 
 		}
 		add_core_of = SIB
-		add_core_of = OVO
 	}
 
 	provinces = {

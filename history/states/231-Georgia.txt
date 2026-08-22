@@ -1,4 +1,4 @@
-state = {
+﻿state = {
 	id = 231
 	name = "STATE_231"
 
@@ -22,14 +22,7 @@ state = {
 
 		}
 		add_core_of = KHZ
-		add_core_of = GEO
-		1939.1.1 = {
-			buildings = {
-				industrial_complex = 2
-
-			}
-
-		}
+		add_core_of = GRG
 
 	}
 

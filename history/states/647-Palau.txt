@@ -1,4 +1,4 @@
-state = {
+﻿state = {
 
 	id = 647
 	name = "STATE_647"
@@ -9,39 +9,7 @@ state = {
 		aluminium = 5
 	}
 
-	history = {
-
-		owner = JAP
-		add_core_of = JAP
-		
-		
-
-		buildings = {
-
-			infrastructure = 2
-			air_base = 1
-			
-			4357 = {
-				naval_base = 1
-			}
-
-		}
-		
-		victory_points = {
-			4357 1 # Ngaraard
-		}
-
-		victory_points = {
-			12103 2 # Koror
-		}
-
-		strategic_province_location = {
-			defensive_chokepoint = 12103
-		}
-		strategic_province_location = {
-			defensible_coastline = 4357
-		}
-	}
+	history = { }
 
 	provinces = {
 		4357 12103

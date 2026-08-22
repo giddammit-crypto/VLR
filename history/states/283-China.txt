@@ -1,4 +1,4 @@
-state = {
+﻿state = {
 	id = 283
 	name = "STATE_283"
 	resources = {
@@ -23,40 +23,6 @@ state = {
 
 		victory_points = {
 			2022 3 #Was in 12732, but is now here
-		}
-
-		1936.1.1 = {
-			IF = {
-				limit = {
-					has_dlc = "No Compromise, No Surrender" 
-				}
-				XIC = { transfer_state = PREV }
-				
-				
-				remove_core_of = XSM
-			}
-		}
-
-		1938.10.25 = {
-			IF = {
-				limit = {
-					NOT = {
-						has_dlc = "Waking the Tiger"
-					}
-				}
-				CHI = {
-					transfer_state = PREV
-				}
-			}
-			IF = {
-				limit = {
-					has_dlc = "No Compromise, No Surrender" 
-				}
-				remove_core_of = XIC
-			}		
-			owner = TNG
-		add_core_of = TNG
-			controller = CHI
 		}
 	}
 

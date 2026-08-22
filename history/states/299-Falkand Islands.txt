@@ -9,7 +9,6 @@
 
 		owner = WSX
 		add_core_of = WSX
-		add_claim_by = ARG
 
 		buildings = {
 			infrastructure = 1

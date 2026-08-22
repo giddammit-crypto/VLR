@@ -1,4 +1,4 @@
-state = {
+﻿state = {
 
 	id = 1038
 	name = "STATE_1038"
@@ -13,18 +13,6 @@ state = {
 
 		owner = TNG
 		add_core_of = TNG
-		
-		
-
-		1936.1.1 = {
-			IF = {
-				limit = {
-					has_dlc = "No Compromise, No Surrender"
-				}
-				transfer_state_to = SND
-				
-			}
-		}
 
 		victory_points = {
 			1069 5 # Jinan
@@ -38,17 +26,6 @@ state = {
 			infrastructure = 2
 			industrial_complex = 1
 			air_base = 3
-		}
-
-		1938.10.25 = {
-			IF = {
-				limit = {
-					has_dlc = "No Compromise, No Surrender" 
-				}
-			}	
-			owner = TNG
-		add_core_of = TNG
-			controller = JAP		
 		}
 	}
 

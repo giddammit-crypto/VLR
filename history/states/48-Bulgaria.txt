@@ -1,4 +1,4 @@
-
+﻿
 state={
 	id=48
 	name="STATE_48"
@@ -12,8 +12,8 @@ state={
 	state_category = city
 
 	history={
-		owner = BUL
-		add_core_of = BUL
+		owner = BGR
+		add_core_of = BGR
 		victory_points = { #Sofia
 			949 15 
 		}

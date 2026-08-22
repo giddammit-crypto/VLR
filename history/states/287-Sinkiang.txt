@@ -1,4 +1,4 @@
-state = {
+﻿state = {
 	id = 287
 	name = "STATE_287"
 
@@ -12,28 +12,6 @@ state = {
 
 		buildings = {
 			infrastructure = 0
-		}
-
-		1936.1.1 = {
-			IF = {
-				limit = {
-					has_dlc = "No Compromise, No Surrender" 
-				}
-				KHM = { transfer_state = PREV }
-				
-			}
-		}	
-
-		1938.10.25 = {
-			IF = {
-				limit = {
-					has_dlc = "No Compromise, No Surrender" 
-				}
-				remove_core_of = KHM
-			}	
-			owner = OGH
-		add_core_of = OGH
-			controller = SIK		
 		}	
 	}
 

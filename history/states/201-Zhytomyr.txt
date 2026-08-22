@@ -1,4 +1,4 @@
-
+﻿
 state={
 	id=201
 	name="STATE_201"
@@ -16,7 +16,6 @@ state={
 			air_base = 3
 		}
 		add_core_of = KIE
-		add_core_of = UKR
 	}
 
 	provinces={

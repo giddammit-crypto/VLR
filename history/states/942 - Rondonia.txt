@@ -1,4 +1,4 @@
-
+﻿
 state = {
 	id = 942
 	name = "STATE_942"
@@ -6,20 +6,7 @@ state = {
 	
 	state_category = pastoral
 
-	history = {
-
-		owner = BRA
-		add_core_of = BRA
-
-		buildings = {
-			infrastructure = 1
-		}
-
-		victory_points = {
-			12939 2 
-		}
-
-	}
+	history = { }
 
 	provinces = {
 		12939 13283 13284

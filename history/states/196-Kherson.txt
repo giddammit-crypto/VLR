@@ -1,4 +1,4 @@
-state = {
+﻿state = {
 	id = 196
 	name = "STATE_196"
 	manpower = 728363
@@ -13,8 +13,6 @@ state = {
 
 		owner = KIE
 		add_core_of = KIE
-		add_core_of = UKR
-		add_core_of = CRI
 
 		victory_points = {
 			721 1 # Kherson

@@ -1,4 +1,4 @@
-
+﻿
 state={
 	id=40
 	name="STATE_40" # Barnaul
@@ -13,12 +13,6 @@ state={
 			industrial_complex = 1
 		}
 		add_core_of = TRK
-		add_core_of = ALT #Could be a claim too
-		1939.1.1 = {
-			buildings = {
-				industrial_complex = 2
-			}
-		}
 		victory_points = {
 			1794 1
 		}

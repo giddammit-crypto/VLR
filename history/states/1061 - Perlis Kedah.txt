@@ -1,4 +1,4 @@
-state = {
+﻿state = {
 	id = 1061
 	name = "STATE_1061"
 	manpower = 323100
@@ -9,26 +9,7 @@ state = {
 		rubber = 25
 	}
 
-	history = {
-
-		owner = MAL
-		add_core_of = MAL
-
-		victory_points = {
-			1291 1 # Alor Setar
-		}
-
-		victory_points = {
-			12144 1 # Kangar 
-		}
-
-		buildings = {
-
-			infrastructure = 1
-
-		}
-		
-	}
+	history = { }
 
 	provinces = {
 		1291 7342 12144 

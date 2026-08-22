@@ -1,4 +1,4 @@
-
+﻿
 state = {
 	id = 934
 	name = "STATE_934"
@@ -19,13 +19,6 @@ state = {
             industrial_complex = 1
 		}
 		
-		add_claim_by = ITA
-		1939.4.12 = {
-		    owner = BYZ
-		add_core_of = BYZ
-		    controller = ITA
-		    remove_claim_by = ITA
-		}
 
 	}
 

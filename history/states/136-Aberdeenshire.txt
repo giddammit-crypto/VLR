@@ -1,4 +1,4 @@
-
+﻿
 state={
 	id=136
 	name="STATE_136"
@@ -12,8 +12,8 @@ state={
 
 	history={
 		
-		owner = SCO
-		add_core_of = SCO
+		owner = SCT
+		add_core_of = SCT
 		victory_points = {
 			200 5 #Aberdeen
 		}

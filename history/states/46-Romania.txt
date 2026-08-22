@@ -1,4 +1,4 @@
-state = {
+﻿state = {
 	id = 46
 	name = "STATE_46" # Muntenia
 	manpower = 3971400 # was 4461400
@@ -10,8 +10,8 @@ state = {
 
 	history = {
 
-		owner = BUL
-		add_core_of = BUL
+		owner = BGR
+		add_core_of = BGR
 		
 
 		victory_points = { 

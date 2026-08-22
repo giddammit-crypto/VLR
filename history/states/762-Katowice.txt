@@ -1,4 +1,4 @@
-state = {
+﻿state = {
 	id = 762
 	name = "STATE_762"
 	
@@ -12,24 +12,7 @@ state = {
 
 	state_category = city
 
-	history = {
-		
-		owner = POL
-		add_core_of = POL
-		
-		
-		add_claim_by = PRE
-
-		victory_points = {
-			6464 5 # Katovice
-		}
-
-		buildings = {
-			infrastructure = 3 #was: 6
-			industrial_complex = 1
-		}
-		
-	}
+	history = { }
 
 	provinces = {
 		506 6464

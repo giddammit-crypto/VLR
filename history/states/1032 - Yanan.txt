@@ -1,4 +1,4 @@
-state = {
+﻿state = {
 	id = 1032
 	name = "STATE_1032"
 	manpower = 4670800
@@ -9,18 +9,6 @@ state = {
 
 		owner = TNG
 		add_core_of = TNG
-		
-		
-
-		1936.1.1 = {
-			IF = {
-				limit = {
-					has_dlc = "No Compromise, No Surrender"
-				}
-				transfer_state_to = XIC
-				
-			}
-		}
 
 		victory_points = {
 			8049 3 # Yanan
@@ -44,16 +32,6 @@ state = {
 				bunker = 2
 			}
 
-		}
-
-		1938.10.25 = {
-			owner = TNG
-		add_core_of = TNG
-			controller = PRC	
-			add_victory_points = {
-				province = 8049
-				value = 2
-			}	
 		}
 
 	}

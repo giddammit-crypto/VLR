@@ -1,4 +1,4 @@
-
+﻿
 state={
 	id=653
 	name="STATE_653" # Sverdlovsk
@@ -19,11 +19,6 @@ state={
 
 		}
 		add_core_of = SIB
-		1939.1.1 = {
-			buildings = {
-				arms_factory = 3
-			}
-		}
 	}
 
 	provinces={

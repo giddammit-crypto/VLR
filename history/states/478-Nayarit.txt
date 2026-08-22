@@ -1,4 +1,4 @@
-
+﻿
 state={
 	id=478
 	name="STATE_478" # Jalisco
@@ -10,24 +10,7 @@ state={
 		tungsten=8 # was: 10
 	}
 
-	history={
-		owner = MEX
-		buildings = {
-			infrastructure = 2
-			industrial_complex = 1
-		}
-		add_core_of = MEX
-		victory_points = {
-			13089 10
-		}
-		victory_points = {
-			10172 5
-		}
-		victory_points = {
-			12746 1
-		}
-
-	}
+	history = { }
 
 	provinces={
 		2051 5052 10172 12746 12873 13089 

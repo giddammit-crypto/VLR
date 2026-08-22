@@ -1,4 +1,4 @@
-state = {
+﻿state = {
 	id = 851
 	name = "STATE_851" # Var (Split-off from former Provence now Bouches-du-Rhône)
 	manpower = 485000 # 400k (Var) + 85k (~1/2 Alpes-de-Haute-Provence and Hautes-Alpes pop) # was 2060400 before Var split off from Provence (no Bouches-du-Rhône)
@@ -7,8 +7,8 @@ state = {
 
 	history = {
 
-		owner = FRA
-		add_core_of = FRA
+		owner = WFR
+		add_core_of = WFR
 		
 		
 
@@ -28,15 +28,6 @@ state = {
 			# Malpasset Dam
 			#3928 = { dam = 1 }
 
-		}
-		
-		1939.1.1 = {
-			buildings = {
-				dockyard = 1
-				911 = {
-					naval_facility = 1 # Toulon arsenal
-				}
-			}
 		}
 	}
 

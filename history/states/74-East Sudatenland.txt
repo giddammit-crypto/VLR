@@ -28,13 +28,6 @@
 		victory_points = {
 			3414 2 # Opava
 		}
-
-		1938.9.30 = {
-			owner = HRE
-		add_core_of = HRE
-			controller = GER
-			
-		}
 	}
 
 	provinces = {

@@ -1,4 +1,4 @@
-state = {
+﻿state = {
 	id = 928
 	name = "STATE_928" #KYME
 
@@ -6,27 +6,7 @@ state = {
 	
 	state_category = rural
 	
-	history = {
-		owner = SWE
-		add_core_of = SWE
-		
-
-		victory_points = { #Kotka
-			3061 2
-		}
-
-		victory_points = { #Kouvola
-			9183 1
-		}
-
-		victory_points = { #Lappeenranta
-			6082 1
-		}
-		
-		buildings = {
-			infrastructure = 1
-		}
-	}
+	history = { }
 
 
 	provinces = {

@@ -1,21 +1,9 @@
-
+﻿
 state={
 	id=815
 	name="STATE_815"
 
-	history={
-		owner = LIT
-		add_core_of = LIT
-		victory_points = {
-			6229 1 #Panevezys
-		}
-		buildings = {
-			infrastructure = 2
-
-		}
-		
-
-	}
+	history = { }
 
 	provinces={
 		530 6229 6376 9246 9374 9438 11226 11498 

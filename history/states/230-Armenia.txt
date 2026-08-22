@@ -1,4 +1,4 @@
-state={
+﻿state={
 	id=230
 	name="STATE_230"
 
@@ -17,14 +17,7 @@ state={
 
 		}
 		add_core_of = KHZ
-		add_core_of = ARM
-		1939.1.1 = {
-			buildings = {
-				industrial_complex = 3
-
-			}
-
-		}
+		add_core_of = ARN
 
 	}
 

@@ -1,4 +1,4 @@
-state = {
+﻿state = {
 	id = 585
 	name = "STATE_585" #Navoiy
 
@@ -10,7 +10,6 @@ state = {
 
 		}
 		add_core_of = TRK
-		add_core_of = UZB
 		
 		victory_points = {
 			1554 1 

@@ -1,4 +1,4 @@
-state = {
+﻿state = {
 
 	id = 597
 	name = "STATE_597"
@@ -13,18 +13,6 @@ state = {
 
 		owner = TNG
 		add_core_of = TNG
-		
-		
-
-		1936.1.1 = {
-			IF = {
-				limit = {
-					has_dlc = "No Compromise, No Surrender"
-				}
-				transfer_state_to = SND
-				
-			}
-		}
 
 		victory_points = {
 			1104 2 # Yantai
@@ -49,15 +37,6 @@ state = {
 				bunker = 1
 			}
 
-		}
-
-		1938.10.25 = {
-			owner = TNG
-		add_core_of = TNG
-			controller = JAP	
-			buildings = {
-				air_base = 1
-			}	
 		}
 		
 	}

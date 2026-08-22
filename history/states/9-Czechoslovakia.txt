@@ -1,4 +1,4 @@
-state={
+﻿state={
 	id=9
 	name="STATE_9"
 	manpower = 4492600
@@ -30,14 +30,6 @@ state={
 			 		}
 			 	}
 			 }
-		}
-		
-
-
-		1939.3.14 = {
-			owner = HRE
-		add_core_of = HRE
-			controller = GER
 		}
 	}
 

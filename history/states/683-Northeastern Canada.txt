@@ -1,19 +1,11 @@
-state={
+﻿state={
 	id=683
 	name="STATE_683"
 	resources={
 		aluminium=7.000
 	}
 
-	history={
-		owner = CAN
-		buildings = {
-			infrastructure = 1
-
-		}
-		add_core_of = CAN
-
-	}
+	history = { }
 
 	provinces={
 		2947 8962 10721 13188 13190 13191 

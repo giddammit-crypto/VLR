@@ -1,4 +1,4 @@
-# Medieval-only country tags.
+﻿# Medieval-only country tags.
 # Keep vanilla tags out of this file: duplicate tag registrations are logged as errors
 # and may destabilize game setup on HOI4 1.19. Historical owners that use vanilla
 # tags are handled by history/countries/*.txt overrides instead.
@@ -66,3 +66,14 @@ KRD = "countries/Cordoba.txt"
 # NOTE: removed `SPA = "countries/Castile.txt"` — SPA is a vanilla tag and was
 # registering a duplicate alias ("alias is already existing tag SPA").
 # Castile is registered as CAS; SPA keeps its vanilla colour definition.
+
+# --- Remaining medieval realms migrated off vanilla tags (rev 6) ---
+ARN = "countries/Armenia.txt"
+BGR = "countries/Bulgaria.txt"
+HRV = "countries/Croatia.txt"
+DNK = "countries/Denmark.txt"
+WFR = "countries/France.txt"
+GRG = "countries/Georgia.txt"
+EIR = "countries/Ireland.txt"
+SCT = "countries/Scotland.txt"
+TBN = "countries/Tibet.txt"

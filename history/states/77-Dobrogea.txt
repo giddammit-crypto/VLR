@@ -1,4 +1,4 @@
-
+﻿
 state={
 	id=77
 	name="STATE_77"
@@ -10,14 +10,14 @@ state={
 		victory_points = {
 			11597 1
 		}
-		owner = BUL
-		add_core_of = BUL
+		owner = BGR
+		add_core_of = BGR
 		buildings = {
 			infrastructure = 3
 			industrial_complex = 2
 		}
 		
-		add_claim_by = BUL
+		add_claim_by = BGR
 	}
 
 	provinces={

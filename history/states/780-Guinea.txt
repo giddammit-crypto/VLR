@@ -1,4 +1,4 @@
-
+﻿
 state={
 	id=780
 	name="STATE_780" # Guinea
@@ -6,8 +6,8 @@ state={
 	
 	state_category = pastoral
 	history={
-		owner = FRA
-		add_core_of = FRA
+		owner = WFR
+		add_core_of = WFR
 		
 		victory_points = {
 			1909 1 

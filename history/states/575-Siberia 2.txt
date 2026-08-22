@@ -1,4 +1,4 @@
-state = {
+﻿state = {
 	id = 575
 	name = "STATE_575" # Kirensk
 	manpower = 146494
@@ -9,7 +9,6 @@ state = {
 
 		owner = SIB
 		add_core_of = SIB
-		add_core_of = EVE
 
 		buildings = {
 			infrastructure = 1

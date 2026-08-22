@@ -56,12 +56,12 @@
 		texturefile = "gfx/leaders/HRE/portrait_HRE_louis.dds"
 	}
 	spriteType = {
-		name = "GFX_portrait_FRA_louis3"
-		texturefile = "gfx/leaders/FRA/portrait_FRA_louis3.dds"
+		name = "GFX_portrait_WFR_louis3"
+		texturefile = "gfx/leaders/WFR/portrait_WFR_louis3.dds"
 	}
 	spriteType = {
-		name = "GFX_portrait_BUL_boris"
-		texturefile = "gfx/leaders/BUL/portrait_BUL_boris.dds"
+		name = "GFX_portrait_BGR_boris"
+		texturefile = "gfx/leaders/BGR/portrait_BGR_boris.dds"
 	}
 	spriteType = {
 		name = "GFX_portrait_SRB_mutimir"
@@ -100,8 +100,8 @@
 		texturefile = "gfx/leaders/GUR/portrait_GUR_bhoja.dds"
 	}
 	spriteType = {
-		name = "GFX_portrait_DEN_sigfred"
-		texturefile = "gfx/leaders/DEN/portrait_DEN_sigfred.dds"
+		name = "GFX_portrait_DNK_sigfred"
+		texturefile = "gfx/leaders/DNK/portrait_DNK_sigfred.dds"
 	}
 	spriteType = {
 		name = "GFX_portrait_AQI_ranulf"
@@ -116,20 +116,20 @@
 		texturefile = "gfx/leaders/LOM/portrait_LOM_charles.dds"
 	}
 	spriteType = {
-		name = "GFX_portrait_ARM_ashot"
-		texturefile = "gfx/leaders/ARM/portrait_ARM_ashot.dds"
+		name = "GFX_portrait_ARN_ashot"
+		texturefile = "gfx/leaders/ARN/portrait_ARN_ashot.dds"
 	}
 	spriteType = {
-		name = "GFX_portrait_GEO_bagrat"
-		texturefile = "gfx/leaders/GEO/portrait_GEO_bagrat.dds"
+		name = "GFX_portrait_GRG_bagrat"
+		texturefile = "gfx/leaders/GRG/portrait_GRG_bagrat.dds"
 	}
 	spriteType = {
-		name = "GFX_portrait_IRE_flann"
-		texturefile = "gfx/leaders/IRE/portrait_IRE_flann.dds"
+		name = "GFX_portrait_EIR_flann"
+		texturefile = "gfx/leaders/EIR/portrait_EIR_flann.dds"
 	}
 	spriteType = {
-		name = "GFX_portrait_SCO_eochaid"
-		texturefile = "gfx/leaders/SCO/portrait_SCO_eochaid.dds"
+		name = "GFX_portrait_SCT_eochaid"
+		texturefile = "gfx/leaders/SCT/portrait_SCT_eochaid.dds"
 	}
 	spriteType = {
 		name = "GFX_portrait_ETB_elder"
@@ -156,7 +156,7 @@
 		texturefile = "gfx/leaders/DRV/portrait_DRV_mal.dds"
 	}
 	spriteType = {
-		name = "GFX_portrait_TIB_tsenpo"
-		texturefile = "gfx/leaders/TIB/portrait_TIB_tsenpo.dds"
+		name = "GFX_portrait_TBN_tsenpo"
+		texturefile = "gfx/leaders/TBN/portrait_TBN_tsenpo.dds"
 	}
 }

@@ -1,4 +1,4 @@
-state = {
+﻿state = {
 	id = 1033
 	name = "STATE_1033"
 	manpower = 4145000
@@ -10,17 +10,6 @@ state = {
 	history = {
 		owner = TNG
 		add_core_of = TNG
-		
-		1936.1.1 = {
-			IF = {
-				limit = {
-					has_dlc = "No Compromise, No Surrender"
-				}
-				transfer_state_to = GDC
-				
-				remove_core_of = GXC
-			}
-		}
 		
 		
 
@@ -36,19 +25,6 @@ state = {
 
 		victory_points = { 
 			10004 1 # Fangchenggang
-		}
-
-		1938.10.25 = {
-			
-			remove_core_of = GXC
-			owner = TNG
-		add_core_of = TNG
-			
-			JAP = {
-				set_province_controller = 1018
-				set_province_controller = 4023
-				set_province_controller = 10004
-			} 			
 		}
 	}
 

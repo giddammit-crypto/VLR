@@ -1,9 +1,8 @@
-state={
+﻿state={
 	id=732
 	name="STATE_732"
 
 	history={
-		add_core_of = KYR
 		owner = SIB
 		victory_points = {
 			12583 1

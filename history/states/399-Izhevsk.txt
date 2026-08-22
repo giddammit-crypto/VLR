@@ -1,4 +1,4 @@
-
+﻿
 state = {
 	id = 399
 	name = "STATE_399"
@@ -14,7 +14,6 @@ state = {
 			infrastructure = 2
 		}
 		add_core_of = PRM
-		add_core_of = UDM
 		
 		victory_points = {
 			6278 1 

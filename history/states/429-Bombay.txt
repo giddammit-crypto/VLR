@@ -1,4 +1,4 @@
-
+﻿
 state={
 	id=429
 	name="STATE_429" #Bombay
@@ -21,7 +21,6 @@ state={
 				naval_base = 6
 			}
 		}
-		add_claim_by = KHL
 		victory_points = {
 			1349 25
 		}

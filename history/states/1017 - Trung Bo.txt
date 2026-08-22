@@ -1,4 +1,4 @@
-state = {
+﻿state = {
 	id = 1017
 	name = "STATE_1017"
 	manpower = 3000000
@@ -13,8 +13,8 @@ state = {
 
 	history = {
 
-		owner = FRA
-		add_core_of = FRA
+		owner = WFR
+		add_core_of = WFR
 		
 
 		buildings = {

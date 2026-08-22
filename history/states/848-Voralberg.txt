@@ -1,4 +1,4 @@
-
+﻿
 state={
 	id=848
 	name="STATE_848"
@@ -12,13 +12,6 @@ state={
 			industrial_complex = 1
 		}
 		
-		add_claim_by = SWI
-		1938.3.12 = {
-			owner = HRE
-		add_core_of = HRE
-			controller = GER
-			
-		}
 	}
 	provinces={
 		6678 6680 

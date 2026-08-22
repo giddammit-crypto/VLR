@@ -1,4 +1,4 @@
-
+﻿
 state={
 	id=477
 	name="STATE_477"
@@ -10,23 +10,7 @@ state={
 		oil=9
 	}
 
-	history={
-		owner = MEX
-		buildings = {
-			infrastructure = 2
-			dockyard = 1
-			12810 = {
-				naval_base = 3
-			}
-		}
-		add_core_of = MEX
-		victory_points = {
-			12810 5
-		}
-		victory_points = {
-			8089 10
-		}
-	}
+	history = { }
 
 	provinces={
 		8079 8089 10732 12810 

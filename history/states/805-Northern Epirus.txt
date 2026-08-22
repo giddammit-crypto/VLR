@@ -1,4 +1,4 @@
-state={
+﻿state={
 	id=805
 	name="STATE_805"
 	provinces={
@@ -22,15 +22,6 @@ state={
 			infrastructure = 1
 		}
 		
-		add_claim_by = GRE
-		add_claim_by = ITA
-
-		1939.4.12 = {
-			owner = BYZ
-		add_core_of = BYZ
-			controller = ITA
-			remove_claim_by = ITA
-		}
 	}
 
 	local_supplies=0.0 

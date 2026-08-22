@@ -1,4 +1,4 @@
-state={
+﻿state={
 	id=801
 	name="STATE_801"
 	manpower = 1218780
@@ -6,8 +6,8 @@ state={
 	state_category=rural
 
 	history={
-		owner = BUL
-		add_core_of = BUL
+		owner = BGR
+		add_core_of = BGR
 		victory_points = { #Ruse
 			9612 3
 		}

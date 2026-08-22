@@ -1,4 +1,4 @@
-state = {
+﻿state = {
 	id = 100
 	name = "STATE_100"
 	manpower = 115870
@@ -6,20 +6,7 @@ state = {
 	state_category = rural
 	
 	
-	history = {
-		owner = ICE
-		victory_points = { 12674 1 }
-		buildings = {
-			infrastructure = 1
-			dockyard = 1
-			12674 = {
-				naval_base = 1
-			}
-			industrial_complex = 1
-		}
-		# add_core_of = DEN
-		add_core_of = ICE
-	}
+	history = { }
 	provinces = {
 		4861 12674 12689 13266 13267 13268 13271
 	}

@@ -32,13 +32,6 @@ state={
 				naval_base = 5
 			}
 		}
-		
-		1939.1.1 = {
-			buildings = {
-				arms_factory = 3
-				industrial_complex = 4
-			}
-		}
 	}
 
 	provinces={

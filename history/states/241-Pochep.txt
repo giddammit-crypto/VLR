@@ -1,4 +1,4 @@
-
+﻿
 state={
 	id=241
 	name="STATE_241" # Gomel
@@ -7,7 +7,7 @@ state={
 	state_category = rural
 
 	history={
-		owner = GEO
+		owner = GRG
 		victory_points = {
 			9288 10 
 		}
@@ -15,8 +15,7 @@ state={
 			infrastructure = 3 #was: 5
 			air_base = 3
 		}
-		add_core_of = GEO
-		add_core_of = BLR
+		add_core_of = GRG
 	}
 
 	provinces={

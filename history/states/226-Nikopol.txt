@@ -1,4 +1,4 @@
-
+﻿
 state={
 	id=226
 	name="STATE_226" # Dnipropertovsk
@@ -24,7 +24,6 @@ state={
 			air_base = 2
 		}
 		add_core_of = TRK
-		add_core_of = UKR
 	}
 
 	provinces={

@@ -1,4 +1,4 @@
-state = {
+﻿state = {
 	id = 217
 	name = "STATE_217"
 	manpower = 1135070
@@ -23,12 +23,6 @@ state = {
 			# 22nd Congress of the CPSU Stalingrad Hydroelectric Power Station
 			#3555 = { dam = 1 }
 
-		}
-		
-		1939.1.1 = {
-			buildings = {
-				arms_factory = 2
-			}
 		}
 	}
 

@@ -1,20 +1,8 @@
-state={
+﻿state={
 	id=471
 	name="STATE_471"
 
-	history={
-		owner = CAN
-		buildings = {
-			infrastructure = 1
-			10548 = {
-				naval_base = 1
-
-			}
-
-		}
-		add_core_of = CAN
-
-	}
+	history = { }
 
 	provinces={
 		917 1411 1799 1872 4678 5403 10548 12508 12571 

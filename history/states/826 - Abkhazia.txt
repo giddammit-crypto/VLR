@@ -1,4 +1,4 @@
-state = {
+﻿state = {
 	id = 826
 	name = "STATE_826"
 
@@ -14,15 +14,7 @@ state = {
 
 		}
 		add_core_of = SIB
-		add_core_of = GEO
-		add_core_of = ABK
-		1939.1.1 = {
-			buildings = {
-				industrial_complex = 1
-
-			}
-
-		}
+		add_core_of = GRG
 
 	}
 

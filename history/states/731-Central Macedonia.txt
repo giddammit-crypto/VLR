@@ -1,4 +1,4 @@
-
+﻿
 state={
 	id=731
 	name="STATE_731"
@@ -20,7 +20,7 @@ state={
 
 		}
 		
-		add_claim_by = BUL
+		add_claim_by = BGR
 
 	}
 

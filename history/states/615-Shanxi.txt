@@ -1,4 +1,4 @@
-state = {
+﻿state = {
 	id = 615
 	name = "STATE_615"
 	manpower = 11601000
@@ -35,19 +35,6 @@ state = {
 			industrial_complex = 2
 			4174 = {
 				bunker = 1
-			}
-		}
-
-		1938.10.25 = {
-			#remove_core_of = SHX
-			owner = TNG
-		add_core_of = TNG
-			controller = JAP
-			PRC = {
-				set_province_controller = 1034
-				set_province_controller = 1531
-				set_province_controller = 4074
-				set_province_controller = 10367
 			}
 		}
 

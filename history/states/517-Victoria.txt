@@ -1,4 +1,4 @@
-
+﻿
 state={
 	id=517
 	name="STATE_517"
@@ -20,14 +20,6 @@ state={
 
 			}
 
-		}
-
-		1939.1.1 = {
-			buildings = {
-				arms_factory = 3 #Added 1 from 1936
-				industrial_complex = 6 #Added 1 from 1936
-				dockyard = 1 #Added 1 from 1936
-			}
 		}
 
 		victory_points = {

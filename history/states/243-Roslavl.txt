@@ -1,4 +1,4 @@
-
+﻿
 state={
 	id=243
 	name="STATE_243"
@@ -7,12 +7,12 @@ state={
 	state_category = rural
 
 	history={
-		owner = ARM
+		owner = ARN
 		buildings = {
 			infrastructure = 3 #was: 5
 			air_base = 2
 		}
-		add_core_of = ARM
+		add_core_of = ARN
 		victory_points = {
 			11336 1
 		}
