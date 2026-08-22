@@ -120,7 +120,7 @@ sub_units = {
 	heavy_scorpion_brigade = {
 		abbreviation = "SCRP"
 		sprite = artillery
-		map_icon_category = artillery
+		map_icon_category = other
 		priority = 1800
 		active = yes
 

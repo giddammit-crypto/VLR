@@ -1,3 +1,0 @@
-# Vanilla train archetype must not be replaced.
-equipments = {
-}

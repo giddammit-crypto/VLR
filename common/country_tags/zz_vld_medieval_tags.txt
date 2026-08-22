@@ -44,3 +44,4 @@ BYZ = "countries/Byzantium.txt"
 
 # Additional non-vanilla alias used by old state/history revisions.
 KRD = "countries/Cordoba.txt"
+SPA = "countries/Castile.txt"

@@ -1,5 +1,5 @@
 ideas = {
-	conscription = {
+	conscription_laws = {
 		law = yes
 
 		idea_knyaz_druzhina = {

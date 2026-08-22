@@ -1,3 +1,0 @@
-# Do not redefine vanilla BBA airframes. Incomplete overrides crash on load.
-equipments = {
-}

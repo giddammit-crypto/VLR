@@ -1,6 +1,8 @@
 ideologies = {
 	neutrality = {
 		types = {
+			centrism = {}
+			moderatism = {}
 			despotism = {}
 			oligarchism = {}
 			anarchism = {}
@@ -29,6 +31,7 @@ ideologies = {
 			conservatism = {}
 			liberalism = {}
 			socialism = {}
+			democratic_opposition = {}
 		}
 		dynamic_faction_names = {
 			"FACTION_NAME_DEMOCRATIC_1"
@@ -54,6 +57,7 @@ ideologies = {
 			gen_nazism = {}
 			falangism = {}
 			rexism = {}
+			emperor_fascism = {}
 		}
 		dynamic_faction_names = {
 			"FACTION_NAME_FASCIST_1"
