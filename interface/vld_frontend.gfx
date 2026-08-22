@@ -1,16 +1,9 @@
 spriteTypes = {
-	# Главный утвержденный фон меню (Триумф у Золотых Ворот)
-	spriteType = {
-		name = "GFX_frontend_bg"
-		texturefile = "gfx/interface/vld_frontend_bg.dds"
-	}
-
-	# Резервная привязка для кастомного контейнера интерфейса
-	spriteType = {
-		name = "GFX_vld_frontend_bg"
-		texturefile = "gfx/interface/vld_frontend_bg.dds"
-		effectFile = "gfx/FX/buttonstate_nodowneffect.lua"
-	}
+	# Примечание: спрайт главного меню GFX_frontend_bg задаётся отдельно в
+	# interface/frontendmainviewbg.gfx как corneredTileSpriteType (ванильный
+	# формат, растяжение на весь экран). Здесь он НЕ дублируется — дубликат
+	# имени спрайта перекрывает corneredTile-определение и возвращает чёрные
+	# полосы/смещение фона.
 
 	# Подложка под описание
 	spriteType = {

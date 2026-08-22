@@ -4,7 +4,7 @@ technologies = {
 	# vld_tech_weapons_880 / vld_tech_weapons_950 — каноника 880/950 живёт
 	# в vld_infantry_tech.txt (spears_880 / swords_950); здесь сохранены
 	# ID, на которые ссылается историческая база, как совместимые псевдонимы.
-	# Боевые бонусы — строго через equipment_bonus.
+	# Боевые бонусы — строго через прямые блоки саб-юнитов (infantry).
 	# =====================================================================
 
 	vld_tech_weapons_880 = {
@@ -25,11 +25,9 @@ technologies = {
 
 		ai_will_do = { factor = 10 }
 
-		equipment_bonus = {
-			vld_melee_weapons_1 = {
-				soft_attack = 0.05
-				defense = 0.05
-			}
+		infantry = {
+			soft_attack = 0.05
+			defense = 0.05
 		}
 	}
 
@@ -51,11 +49,9 @@ technologies = {
 
 		ai_will_do = { factor = 5 }
 
-		equipment_bonus = {
-			vld_melee_weapons_2 = {
-				soft_attack = 0.10
-				breakthrough = 0.05
-			}
+		infantry = {
+			soft_attack = 0.10
+			breakthrough = 0.05
 		}
 	}
 }

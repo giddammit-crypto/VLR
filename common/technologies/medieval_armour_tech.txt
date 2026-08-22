@@ -42,7 +42,7 @@ technologies = {
 
 		cavalry = {
 
-			attack = 0.10
+			soft_attack = 0.10
 
 			defense = 0.10
 
@@ -69,7 +69,7 @@ technologies = {
 
 		cavalry = {
 
-			attack = 0.15
+			soft_attack = 0.15
 
 			breakthrough = 0.15
 
@@ -96,7 +96,7 @@ technologies = {
 
 		cavalry = { defense = 0.25 }
 
-		armor = { armor_value = 0.20 }
+		category_all_armor = { armor_value = 0.20 }
 
 		path = {
 			leads_to_tech = reiters_feudal_cavalry
@@ -119,9 +119,9 @@ technologies = {
 
 		cavalry = {
 
-			attack = 0.25
+			soft_attack = 0.25
 
-			speed = 0.10
+			maximum_speed = 0.10
 
 		}
 

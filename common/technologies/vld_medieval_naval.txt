@@ -20,7 +20,8 @@ technologies = {
 			leads_to_tech = vld_tech_slavic_longship
 			research_cost_coeff = 1
 		}
-		navy_speed_factor = 0.10
+		destroyer = { naval_speed = 0.10 }
+		heavy_cruiser = { naval_speed = 0.10 }
 	}
 
 	vld_tech_slavic_longship = {
@@ -71,6 +72,6 @@ technologies = {
 		}
 		ai_will_do = { factor = 15 }
 		convoy_escort_efficiency = 0.25
-		navy_capital_defence_factor = 0.20
+		heavy_cruiser = { armor_value = 0.20 }
 	}
 }

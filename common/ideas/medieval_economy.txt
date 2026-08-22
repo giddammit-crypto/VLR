@@ -33,7 +33,7 @@ ideas = {
 			modifier = {
 				consumer_goods_expected_value = 0.20
 				industrial_capacity_factory = 0.15
-				military_factory_refit_speed_factor = 0.20
+				military_factory_repair_factor = 0.20
 			}
 			ai_will_do = { factor = 3 }
 		}

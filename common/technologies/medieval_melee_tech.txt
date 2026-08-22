@@ -20,7 +20,7 @@ technologies = {
 
 		infantry = {
 
-			attack = 0.05
+			soft_attack = 0.05
 
 			defense = 0.05
 
@@ -47,7 +47,7 @@ technologies = {
 
 		infantry = {
 
-			attack = 0.10
+			soft_attack = 0.10
 
 			breakthrough = 0.05
 
@@ -74,7 +74,7 @@ technologies = {
 
 		infantry = {
 
-			attack = 0.15
+			soft_attack = 0.15
 
 			ap_attack = 0.10
 
@@ -126,7 +126,7 @@ technologies = {
 
 		infantry = {
 
-			attack = 0.20
+			soft_attack = 0.20
 
 			soft_attack = 0.15
 
@@ -153,7 +153,7 @@ technologies = {
 
 		infantry = {
 
-			attack = 0.30
+			soft_attack = 0.30
 
 			max_organisation = 15
 

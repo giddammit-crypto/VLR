@@ -44,4 +44,6 @@ BYZ = "countries/Byzantium.txt"
 
 # Additional non-vanilla alias used by old state/history revisions.
 KRD = "countries/Cordoba.txt"
-SPA = "countries/Castile.txt"
+# NOTE: removed `SPA = "countries/Castile.txt"` — SPA is a vanilla tag and was
+# registering a duplicate alias ("alias is already existing tag SPA").
+# Castile is registered as CAS; SPA keeps its vanilla colour definition.
