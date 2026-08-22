@@ -1,0 +1,2 @@
+# Placeholder: vanilla scripted localisation references vanilla country tags
+# which no longer exist in this medieval-only total conversion.
