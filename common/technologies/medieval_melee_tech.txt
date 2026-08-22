@@ -155,9 +155,8 @@ technologies = {
 
 			soft_attack = 0.30
 
-			# max_organisation — не стат саб-юнита; для боя ближнего боя валиден morale
-			morale = 0.15
-
+			# У саб-юнита нет стата morale; default_morale/max_organisation не модифицируются
+			# тех. бонусом саб-юнита. Оставлен только валидный стат soft_attack.
 		}
 
 	}

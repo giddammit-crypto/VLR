@@ -322,3 +322,76 @@ countrydatabase.cpp:137: Duplicate Country Tag - WES / TAH / COR / VEN / PAL / P
    **0** (проверено скриптом), дубли state id — **0**.
 3. Локализация: после дедупликации — 1077 уникальных ключей на язык, BOM у всех
    `.yml`, битых UTF-8/`U+FFFD`/`\x00`/`\u00A0` в скриптах — не найдено.
+
+---
+
+## 8. РЕВИЗИЯ 3 (по прогону 16:29 — корректировка НЕВЕРНЫХ фиксов §7)
+
+**Статус:** свежий прогон 16:29 **прошёл этап «Calculating Checksum»** — флуд
+`Only one national focus tree should be default … generic_medieval_focus` (79x,
+§7.1.1) исчез: дерево больше не конкурирует за default-слот. Оставшиеся `Error:`
+в файлах репозитория — **три токена, которые §7 сам внёс, «чиня» несуществующие
+проблемы**. Все три сверены с эталоном Unit modding (hoi4.paradoxwikis.com) и
+исправлены.
+
+### 8.1 Ошибочные фиксы §7 — исправлены (таблица)
+
+| Файл | Было (§7 «фикс») | Стало (валидно 1.19) | Доказательство |
+|---|---|---|---|
+| `common/technologies/medieval_melee_tech.txt:159` | `infantry = { soft_attack = 0.30 morale = 0.15 }` | `infantry = { soft_attack = 0.30 }`; невалидный `morale` удалён | `persistent.cpp:67: Unexpected token: morale` (16:29). У саб-юнита НЕТ стата `morale`; в `Unit_modding` (Stats) он отсутствует — есть только `default_morale`/`max_organisation` (не модифицируются тех. бонусом саб-юнита). |
+| `common/technologies/vld_air_techs.txt:70` | `strategic = { strategic_bombing = 0.15 }` | `strategic_bomber = { air_bombing = 0.15 }` | `persistent.cpp:67: Unknown modifier: strategic` (16:29). Внутренний тип — **`strategic_bomber`** (не `strategic`); стат бомбового удара — **`air_bombing`** (не `strategic_bombing`). Подтверждено `Unit_modding` (Internal Types / Air-specific modifiers). |
+| `common/technologies/vld_medieval_armor.txt:86` | `army_breakthrough_factor = 0.15` | `breakthrough_factor = 0.15` | `persistent.cpp:67: Unknown modifier: army_breakthrough_factor` (16:29). `army_breakthrough_factor` НЕ существует; валидный армийский модификатор — **`breakthrough_factor`** (`hoi4.paradoxwikis.com/Modifiers` → Country scope → Land combat; тот же семейный ряд, что уже грузящиеся `army_core_defence_factor`/`cavalry_defence_factor`). |
+
+### 8.2 Фокусные иконки — «Missing icon shine»
+
+`nationalfocus.cpp:642: Missing icon shine for focus: VLD_*` (10 фокусов) — кастомные
+спрайты `GFX_focus_VLD_*` были определены только как базовые, без парного
+`<icon>_shine`. Добавлен `interface/vld_focuses_shine.gfx` с 10 вхождениями
+`spriteType` `GFX_focus_VLD_*_shine` (тот же валидный синтаксис `name + texturefile`,
+что и в базовом `vld_focuses.gfx`). Ошибка «Missing icon shine» исчезает; анимация
+shine подхватывается движком по имени спрайта.
+
+### 8.3 Музыкальная станция — висит предупреждение (не чинится из мода)
+
+`musicmanager.cpp:147: Missing music_station faceplate GUI component containerWindowType
+with name: vld_faceplate`. Причина: `music_station = "vld"` в `music/vld_music.txt`
+ссылается на GUI-компонент `vld_faceplate`. По регламенту кастомной радио-станции
+для полного устранения нужно скопировать ванильный `interface/music_station_base.gui`
+и переименовать `base_music_faceplate` → `vld_faceplate`. Так как у нас нет ванильного
+`.gui`, а **битый GUI в 1.19 способен уронить игру** (см. комментарий в
+`interface/vld_frontend_menu.gui`), в этой итерации компонент НЕ добавлялся.
+Предупреждение нефатально (станция продолжает играть; аналогичное в TNO/саундтрек-модах).
+
+### 8.4 Не входит в мод (подтверждено на этом прогоне)
+
+* `equipment_graphic_database` `GER_/SOV_super_heavy_armor_entity` — ванильная graphics (нет `common/equipment_graphics/` в моде).
+* `equipment_database.cpp:656` `script_enum_equipment_bonus_type` (список VLR-оборудования) — документационное предупреждение; переопределение ванильного `scripted_enums` рискованно в стеке.
+* `flagtextureatlas` `gfx/flags/CSA_neutrality.tga` — ванильный флаг, неверная глубина пикселей.
+* `BLT_scripted_effects.txt` `LIT_ai_behavior`/`EST_ai_behavior` — файлы другого мода.
+* `gameapplication.cpp:866` «The game has loc key collisions» — внутренних дублей key в моде **0** (1077 уникальных/язык), следовательно коллизия — со стеком/ванилью; не относится к VLR.
+
+### 8.5 Корректировка базы знаний (важно для следующих итераций)
+
+* `morale` — НЕ стат саб-юнита (в отличие от §5.3). Тех-бонус саб-юнита оперирует
+  боевыми статами: `soft_attack, hard_attack, defense, breakthrough, ap_attack,
+  armor_value, hardness, air_attack, air_defence, air_ground_attack, air_bombing,
+  naval_speed, hg_attack, …`. `default_morale`/`max_organisation` — не технологические.
+* Внутренний тип стратегического бомбардировщика — `strategic_bomber`; стат — `air_bombing`.
+* `army_breakthrough_factor` — НЕ существует. Валиден `breakthrough_factor`
+  (армийский, Country scope). Утверждение §5.2 «`breakthrough_factor` не существует» —
+  **опровергнуто**: ошибочный фикс на `army_breakthrough_factor` породил ошибку.
+  §6.6 помечает `breakthrough_factor` как «невалидный» — это ложное срабатывание,
+  основанное на том же ошибочном аудите (корпусная частота ≠ валидность, §5.1).
+
+### 8.6 Остаточные риски (диагностика на следующий прогон)
+
+1. **11 тегов-слияний** (`WES, TAH, COR, VEN, PAL, PAP, PRU, RAS, SIL, EST, GLC`) —
+   по-прежнему главный кандидат на world-setup CTD. Стейты с этими тегами
+   (в выборке: `owner` — `WES` 83 стейта, `COR` 38, `TAH` 24) наследуют
+   ванильные страны того же тега (WES = ванильный WES), а не средневековые.
+   Требует отдельной сессии (свободные неванильные теги + перенос
+   `owner`/`add_core_of` в стейтах + переименование файлов и флагов).
+2. Чек-лист для игрока (§3 среды): проверить `SPA =` в ванильном
+   `common/country_tags/00_countries.txt`; Verify integrity of game files;
+   отключить прочие тоталки и прогнать VLR solo — для изоляции оставшихся
+   сообщений (ванильные `Invalid focus for ai strategy` и т.п.).
