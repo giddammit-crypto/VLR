@@ -10,10 +10,6 @@ technologies = {
 		research_cost = 1.0
 		start_year = 880
 		
-		folder = {
-			name = armour_folder
-			position = { x = 1 y = 0 }
-		}
 		
 		ai_will_do = {
 			factor = 8
@@ -33,10 +29,6 @@ technologies = {
 		start_year = 950
 		ahead_penalty_factor = 2.0
 		
-		folder = {
-			name = armour_folder
-			position = { x = 3 y = 2 }
-		}
 		
 		ai_will_do = {
 			factor = 6
@@ -55,10 +47,6 @@ technologies = {
 		start_year = 1150
 		ahead_penalty_factor = 2.0
 		
-		folder = {
-			name = armour_folder
-			position = { x = 5 y = 4 }
-		}
 		
 		ai_will_do = {
 			factor = 4

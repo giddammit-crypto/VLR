@@ -1,0 +1,97 @@
+technologies = {
+	vld_tech_light_cav_880 = {
+		enable_equipments = {
+			vld_light_cavalry_equipment_1
+		}
+		enable_sub_units = {
+			vld_light_cavalry_unit
+		}
+		research_cost = 1.0
+		start_year = 880
+		folder = {
+			name = armour_folder
+			position = { x = 2 y = 0 }
+		}
+		path = {
+			leads_to_tech = vld_tech_heavy_druzhina_950
+			research_cost_coeff = 1
+		}
+		categories = {
+			armor
+		}
+		ai_will_do = { factor = 12 }
+	}
+
+	vld_tech_heavy_druzhina_950 = {
+		enable_equipments = {
+			vld_heavy_druzhina_equipment_1
+		}
+		enable_sub_units = {
+			vld_heavy_druzhina_unit
+		}
+		prerequisites = {
+			vld_tech_light_cav_880
+		}
+		research_cost = 1.3
+		start_year = 950
+		folder = {
+			name = armour_folder
+			position = { x = 2 y = 2 }
+		}
+		path = {
+			leads_to_tech = vld_tech_cataphract_1150
+			research_cost_coeff = 1
+		}
+		categories = {
+			armor
+		}
+		ai_will_do = { factor = 10 }
+	}
+
+	vld_tech_cataphract_1150 = {
+		enable_sub_units = {
+			vld_cataphract_unit
+		}
+		prerequisites = {
+			vld_tech_heavy_druzhina_950
+		}
+		research_cost = 1.6
+		start_year = 1150
+		folder = {
+			name = armour_folder
+			position = { x = 2 y = 4 }
+		}
+		path = {
+			leads_to_tech = vld_tech_gulyay_gorod_1250
+			research_cost_coeff = 1
+		}
+		categories = {
+			armor
+		}
+		ai_will_do = { factor = 8 }
+		cavalry_attack_factor = 0.10
+		cavalry_defence_factor = 0.10
+	}
+
+	vld_tech_gulyay_gorod_1250 = {
+		enable_equipments = {
+			vld_gulyay_gorod_equipment_1
+		}
+		enable_sub_units = {
+			vld_gulyay_gorod_unit
+		}
+		prerequisites = {
+			vld_tech_cataphract_1150
+		}
+		research_cost = 2.0
+		start_year = 1250
+		folder = {
+			name = armour_folder
+			position = { x = 2 y = 6 }
+		}
+		categories = {
+			armor
+		}
+		ai_will_do = { factor = 6 }
+	}
+}

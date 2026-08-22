@@ -1,0 +1,42 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_focus_VLD_monomakh_succession"
+		texturefile = "gfx/interface/goals/focus_VLD_monomakh_succession.dds"
+	}
+	spriteType = {
+		name = "GFX_focus_VLD_hereditary_autocracy"
+		texturefile = "gfx/interface/goals/focus_VLD_hereditary_autocracy.dds"
+	}
+	spriteType = {
+		name = "GFX_focus_VLD_golden_gates_defense"
+		texturefile = "gfx/interface/goals/focus_VLD_golden_gates_defense.dds"
+	}
+	spriteType = {
+		name = "GFX_focus_VLD_bear_riders_cult"
+		texturefile = "gfx/interface/goals/focus_VLD_bear_riders_cult.dds"
+	}
+	spriteType = {
+		name = "GFX_focus_VLD_standing_princely_host"
+		texturefile = "gfx/interface/goals/focus_VLD_standing_princely_host.dds"
+	}
+	spriteType = {
+		name = "GFX_focus_VLD_church_of_intercession"
+		texturefile = "gfx/interface/goals/focus_VLD_church_of_intercession.dds"
+	}
+	spriteType = {
+		name = "GFX_focus_VLD_founding_moscow_outpost"
+		texturefile = "gfx/interface/goals/focus_VLD_founding_moscow_outpost.dds"
+	}
+	spriteType = {
+		name = "GFX_focus_VLD_claim_kiev_throne"
+		texturefile = "gfx/interface/goals/focus_VLD_claim_kiev_throne.dds"
+	}
+	spriteType = {
+		name = "GFX_focus_VLD_tsargrad_pact"
+		texturefile = "gfx/interface/goals/focus_VLD_tsargrad_pact.dds"
+	}
+	spriteType = {
+		name = "GFX_focus_VLD_all_russian_tsardom"
+		texturefile = "gfx/interface/goals/focus_VLD_all_russian_tsardom.dds"
+	}
+}

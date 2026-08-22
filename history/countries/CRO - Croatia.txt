@@ -2,6 +2,9 @@ capital = 109
 
 set_technology = {
 	vld_tech_weapons_880 = 1
+	vld_tech_spears_880 = 1
+	vld_tech_light_cav_880 = 1
+	vld_tech_scout_pigeons_880 = 1
 	vld_tech_leather_armor = 1
 	vld_tech_monoxyle = 1
 	vld_tech_bloomery_iron = 1
@@ -24,7 +27,7 @@ set_popularities = {
 
 create_country_leader = {
 	name = "Князь Бранимир"
-	desc = "Исторический правитель 880 года."
+	desc = "Князь Хорватии, ок. 879–892."
 	picture = "GFX_portrait_VLD_andrey_bogolyubsky"
 	expire = "920.1.1"
 	ideology = despotism

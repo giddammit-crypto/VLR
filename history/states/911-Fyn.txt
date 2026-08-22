@@ -5,8 +5,8 @@ state = {
 	state_category = town
 
 	history = {
-		owner = DAN
-		add_core_of = DAN
+		owner = DEN
+		add_core_of = DEN
 		
 		victory_points = {
 			3325 5 

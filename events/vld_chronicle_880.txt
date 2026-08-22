@@ -1,0 +1,198 @@
+add_namespace = vld_chronicle
+
+# 1. Явление боевых медведей
+country_event = {
+	id = vld_chronicle.1
+	title = vld_chronicle.1.t
+	desc = vld_chronicle.1.d
+	picture = GFX_report_event_vladimir_coronation
+	is_triggered_only = yes
+	option = {
+		name = vld_chronicle.1.a
+		add_war_support = 0.05
+		army_experience = 10
+	}
+	option = {
+		name = vld_chronicle.1.b
+		add_stability = 0.03
+		add_political_power = 25
+	}
+}
+
+# 2. Закладка Золотых Ворот
+country_event = {
+	id = vld_chronicle.2
+	title = vld_chronicle.2.t
+	desc = vld_chronicle.2.d
+	picture = GFX_report_event_vladimir_coronation
+	is_triggered_only = yes
+	option = {
+		name = vld_chronicle.2.a
+		add_stability = 0.05
+		add_political_power = 30
+	}
+}
+
+# 3. Бунт суздальских волхвов
+country_event = {
+	id = vld_chronicle.3
+	title = vld_chronicle.3.t
+	desc = vld_chronicle.3.d
+	picture = GFX_report_event_steppe_raid
+	trigger = {
+		tag = VLD
+		date > 882.1.1
+		NOT = { has_country_flag = vld_volkhv_revolt_done }
+	}
+	mean_time_to_happen = { days = 180 }
+	option = {
+		name = vld_chronicle.3.a
+		set_country_flag = vld_volkhv_revolt_done
+		add_stability = -0.05
+		add_political_power = -20
+		add_popularity = { ideology = neutrality popularity = 0.05 }
+	}
+	option = {
+		name = vld_chronicle.3.b
+		set_country_flag = vld_volkhv_revolt_done
+		add_stability = 0.03
+		add_political_power = -40
+	}
+}
+
+# 4. Великое вече в Новгороде
+country_event = {
+	id = vld_chronicle.4
+	title = vld_chronicle.4.t
+	desc = vld_chronicle.4.d
+	picture = GFX_news_event_vladimir_rise
+	is_triggered_only = yes
+	option = {
+		name = vld_chronicle.4.a
+		NOV = { add_opinion_modifier = { target = VLD modifier = vld_veche_anger } }
+		add_political_power = 20
+	}
+	option = {
+		name = vld_chronicle.4.b
+		add_political_power = -25
+		add_stability = 0.03
+	}
+}
+
+# 5. Посольство из Царьграда
+country_event = {
+	id = vld_chronicle.5
+	title = vld_chronicle.5.t
+	desc = vld_chronicle.5.d
+	picture = GFX_report_event_vladimir_coronation
+	is_triggered_only = yes
+	option = {
+		name = vld_chronicle.5.a
+		add_political_power = 40
+		if = {
+			limit = { country_exists = BYZ }
+			add_opinion_modifier = { target = BYZ modifier = vld_tsargrad_friendship }
+		}
+	}
+	option = {
+		name = vld_chronicle.5.b
+		add_stability = 0.05
+		add_war_support = 0.03
+	}
+}
+
+# 6. Набег печенегов
+country_event = {
+	id = vld_chronicle.6
+	title = vld_chronicle.6.t
+	desc = vld_chronicle.6.d
+	picture = GFX_report_event_steppe_raid
+	trigger = {
+		tag = VLD
+		date > 881.6.1
+		country_exists = PCH
+		NOT = { has_country_flag = vld_pecheneg_raid_done }
+	}
+	mean_time_to_happen = { days = 150 }
+	option = {
+		name = vld_chronicle.6.a
+		set_country_flag = vld_pecheneg_raid_done
+		add_war_support = 0.08
+		254 = {
+			damage_building = { type = infrastructure damage = 1 }
+		}
+	}
+	option = {
+		name = vld_chronicle.6.b
+		set_country_flag = vld_pecheneg_raid_done
+		add_political_power = -30
+		add_stability = -0.03
+	}
+}
+
+# 7. Крепость на Москве-реке
+country_event = {
+	id = vld_chronicle.7
+	title = vld_chronicle.7.t
+	desc = vld_chronicle.7.d
+	picture = GFX_report_event_vladimir_coronation
+	is_triggered_only = yes
+	option = {
+		name = vld_chronicle.7.a
+		add_stability = 0.04
+		add_political_power = 25
+	}
+}
+
+# 8. Осада Булгара
+country_event = {
+	id = vld_chronicle.8
+	title = vld_chronicle.8.t
+	desc = vld_chronicle.8.d
+	picture = GFX_report_event_steppe_raid
+	is_triggered_only = yes
+	option = {
+		name = vld_chronicle.8.a
+		add_war_support = 0.08
+		army_experience = 15
+	}
+}
+
+# 9. Венчание на царство
+country_event = {
+	id = vld_chronicle.9
+	title = vld_chronicle.9.t
+	desc = vld_chronicle.9.d
+	picture = GFX_report_event_vladimir_coronation
+	is_triggered_only = yes
+	option = {
+		name = vld_chronicle.9.a
+		add_stability = 0.08
+		add_political_power = 50
+	}
+}
+
+# 10. Огни на Волховском волоке
+country_event = {
+	id = vld_chronicle.10
+	title = vld_chronicle.10.t
+	desc = vld_chronicle.10.d
+	picture = GFX_news_event_vladimir_rise
+	trigger = {
+		tag = VLD
+		date > 883.1.1
+		NOT = { has_country_flag = vld_volkhov_lights_done }
+	}
+	mean_time_to_happen = { days = 200 }
+	option = {
+		name = vld_chronicle.10.a
+		set_country_flag = vld_volkhov_lights_done
+		add_war_support = 0.05
+		navy_experience = 10
+	}
+	option = {
+		name = vld_chronicle.10.b
+		set_country_flag = vld_volkhov_lights_done
+		add_political_power = 20
+	}
+}

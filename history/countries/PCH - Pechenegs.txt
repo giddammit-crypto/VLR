@@ -2,6 +2,9 @@ capital = 228
 
 set_technology = {
 	vld_tech_weapons_880 = 1
+	vld_tech_spears_880 = 1
+	vld_tech_light_cav_880 = 1
+	vld_tech_scout_pigeons_880 = 1
 	vld_tech_leather_armor = 1
 	vld_tech_monoxyle = 1
 	vld_tech_bloomery_iron = 1
@@ -12,7 +15,7 @@ set_technology = {
 
 set_politics = {
 	ruling_party = fascism
-	last_election = "1936.1.1"
+	last_election = "880.1.1"
 	election_frequency = 48
 	elections_allowed = no
 }
@@ -25,9 +28,9 @@ set_popularities = {
 }
 
 create_country_leader = {
-	name = "Хан Куря"
-	desc = "Свирепый хан печенежских орд."
-	picture = "GFX_portrait_VLD_oprichnik_malyuta"
-	expire = "1960.1.1"
+	name = "Хан Куркут"
+	desc = "Старейшина печенежской тобы."
+	picture = "GFX_portrait_PCH_kurkut"
+	expire = "920.1.1"
 	ideology = fascism_ideology
 }

@@ -1,0 +1,2 @@
+# Placeholder so replace_path = "common/ai_templates" does not leave an empty folder.
+# Division composition is driven by history/units and player templates.

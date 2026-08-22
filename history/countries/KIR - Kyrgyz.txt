@@ -1,7 +1,10 @@
-capital = 568
+capital = 330
 
 set_technology = {
 	vld_tech_weapons_880 = 1
+	vld_tech_spears_880 = 1
+	vld_tech_light_cav_880 = 1
+	vld_tech_scout_pigeons_880 = 1
 	vld_tech_leather_armor = 1
 	vld_tech_monoxyle = 1
 	vld_tech_bloomery_iron = 1
@@ -18,16 +21,16 @@ set_politics = {
 }
 
 set_popularities = {
-	neutrality = 85
-	democratic = 10
-	fascism = 5
+	neutrality = 25
+	democratic = 5
+	fascism = 70
 	communism = 0
 }
 
 create_country_leader = {
 	name = "Каган Енисейских Кыргызов"
-	desc = "Исторический правитель 880 года."
-	picture = "GFX_portrait_VLD_general_armor"
+	desc = "Каган енисейских кыргызов."
+	picture = "GFX_portrait_KIR_khagan"
 	expire = "920.1.1"
 	ideology = fascism_ideology
 }

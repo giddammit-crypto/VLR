@@ -7,7 +7,6 @@ bookmarks = {
 		default_country = "VLD"
 		default = yes
 
-		# Единственная выделенная держава на главной панели
 		"VLD" = {
 			history = "VLD_GATHERING_880_INFO"
 			ideology = neutrality
@@ -17,15 +16,42 @@ bookmarks = {
 				vld_druzhina_corps
 			}
 			focuses = {
-				VLD_autocracy_of_vladimir
-				VLD_standing_druzhina
-				VLD_holy_relics_veneration
+				VLD_monomakh_succession
+				VLD_druzhina_reform
+				VLD_white_stone_quarries
 			}
 		}
 
-		# Кнопка выбора других княжеств и королевств мира
+		"KIE" = {
+			history = "KIE_GATHERING_DESC"
+			ideology = neutrality
+			minor = yes
+		}
+
+		"NOV" = {
+			history = "NOV_GATHERING_DESC"
+			ideology = democratic
+			minor = yes
+		}
+
+		"BYZ" = {
+			history = "BYZ_GATHERING_DESC"
+			ideology = neutrality
+			minor = yes
+		}
+
+		"WES" = {
+			history = "ENG_GATHERING_DESC"
+			ideology = neutrality
+			minor = yes
+		}
+
 		"---" = {
 			history = "OTHER_MEDIEVAL_REALMS_INFO"
+		}
+
+		effect = {
+			randomize_weather = 88012
 		}
 	}
 }

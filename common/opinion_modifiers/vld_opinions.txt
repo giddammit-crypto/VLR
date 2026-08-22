@@ -1,0 +1,17 @@
+opinion_modifiers = {
+	vld_tsargrad_friendship = {
+		value = 50
+	}
+	vld_veche_anger = {
+		value = -40
+	}
+	positive_50 = {
+		value = 50
+	}
+	negative_30 = {
+		value = -30
+	}
+	negative_50 = {
+		value = -50
+	}
+}

@@ -7,10 +7,6 @@ technologies = {
 		research_cost = 1.0
 		start_year = 880
 		
-		folder = {
-			name = air_techs_folder
-			position = { x = 0 y = 0 }
-		}
 		
 		ai_will_do = {
 			factor = 5
@@ -25,10 +21,6 @@ technologies = {
 		research_cost = 1.5
 		start_year = 950
 		
-		folder = {
-			name = air_techs_folder
-			position = { x = 2 y = 2 }
-		}
 		
 		ai_will_do = {
 			factor = 5
@@ -43,10 +35,6 @@ technologies = {
 		research_cost = 2.0
 		start_year = 1150
 		
-		folder = {
-			name = air_techs_folder
-			position = { x = 4 y = 4 }
-		}
 		
 		ai_will_do = {
 			factor = 4

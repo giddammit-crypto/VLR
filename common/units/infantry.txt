@@ -119,55 +119,10 @@ sub_units = {
 		need = { super_heavy_tank_chassis = 30 }
 	}
 
-	artillery = {
-		abbreviation = "ART"
-		sprite = artillery
-		map_icon_category = other
-		priority = 7
-		active = no
-		type = { infantry }
-		group = support
-		categories = { category_support category_army }
-		combat_width = 0
-		max_strength = 10
-		max_organisation = 30
-		manpower = 300
-		need = { support_equipment = 10 }
-	}
+	# Support battalions live in common/units/support.txt (type = { support }).
+	# Naval hulls stay here only as inactive stubs for terrain/AI checks.
 
-	engineer = {
-		abbreviation = "ENG"
-		sprite = engineer
-		map_icon_category = other
-		priority = 8
-		active = no
-		type = { infantry }
-		group = support
-		categories = { category_support category_army }
-		combat_width = 0
-		max_strength = 10
-		max_organisation = 30
-		manpower = 300
-		need = { support_equipment = 10 }
-	}
 
-	recon = {
-		abbreviation = "REC"
-		sprite = recon
-		map_icon_category = other
-		priority = 9
-		active = no
-		type = { infantry }
-		group = support
-		categories = { category_support category_army }
-		combat_width = 0
-		max_strength = 10
-		max_organisation = 30
-		manpower = 300
-		need = { support_equipment = 10 }
-	}
-
-	# Naval sub-units to satisfy terrain checks
 	destroyer = {
 		abbreviation = "DD"
 		sprite = destroyer

@@ -1,0 +1,89 @@
+# 880 doctrines for the ten key realms
+
+vld_doctrine_unite_rus = {
+	enable = { tag = VLD }
+	abort = { always = no }
+	ai_strategy = { type = antagonize id = KIE value = 80 }
+	ai_strategy = { type = antagonize id = NOV value = 60 }
+	ai_strategy = { type = antagonize id = VBG value = 50 }
+	ai_strategy = { type = antagonize id = KHZ value = 70 }
+	ai_strategy = { type = befriend id = BYZ value = 40 }
+	ai_strategy = { type = building_target id = arms_factory value = 40 }
+}
+
+kie_doctrine_dnieper = {
+	enable = { tag = KIE }
+	abort = { always = no }
+	ai_strategy = { type = antagonize id = KHZ value = 90 }
+	ai_strategy = { type = antagonize id = PCH value = 80 }
+	ai_strategy = { type = befriend id = BYZ value = 50 }
+	ai_strategy = { type = contain id = VLD value = 40 }
+}
+
+nov_doctrine_baltic = {
+	enable = { tag = NOV }
+	abort = { always = no }
+	ai_strategy = { type = befriend id = DEN value = 40 }
+	ai_strategy = { type = befriend id = SWE value = 40 }
+	ai_strategy = { type = contain id = VLD value = 70 }
+	ai_strategy = { type = building_target id = dockyard value = 30 }
+}
+
+plc_doctrine_piasts = {
+	enable = { tag = PLC }
+	abort = { always = no }
+	ai_strategy = { type = antagonize id = HRE value = 70 }
+	ai_strategy = { type = befriend id = VLD value = 20 }
+	ai_strategy = { type = building_target id = arms_factory value = 40 }
+}
+
+byz_doctrine_hegemony = {
+	enable = { tag = BYZ }
+	abort = { always = no }
+	ai_strategy = { type = antagonize id = ABB value = 80 }
+	ai_strategy = { type = antagonize id = BUL value = 60 }
+	ai_strategy = { type = befriend id = VLD value = 30 }
+	ai_strategy = { type = building_target id = dockyard value = 40 }
+}
+
+abb_doctrine_caliphate = {
+	enable = { tag = ABB }
+	abort = { always = no }
+	ai_strategy = { type = antagonize id = BYZ value = 80 }
+	ai_strategy = { type = contain id = COR value = 20 }
+	ai_strategy = { type = building_target id = industrial_complex value = 40 }
+}
+
+khz_doctrine_silk_road = {
+	enable = { tag = KHZ }
+	abort = { always = no }
+	ai_strategy = { type = antagonize id = PCH value = 60 }
+	ai_strategy = { type = antagonize id = KIE value = 50 }
+	ai_strategy = { type = contain id = VLD value = 40 }
+}
+
+pch_doctrine_raid = {
+	enable = { tag = PCH }
+	abort = { always = no }
+	ai_strategy = { type = antagonize id = KIE value = 100 }
+	ai_strategy = { type = antagonize id = VLD value = 80 }
+	ai_strategy = { type = antagonize id = BYZ value = 70 }
+	ai_strategy = { type = antagonize id = BUL value = 60 }
+	ai_strategy = { type = conquer id = KIE value = 50 }
+}
+
+wes_doctrine_burhs = {
+	enable = { tag = WES }
+	abort = { always = no }
+	ai_strategy = { type = antagonize id = DNL value = 120 }
+	ai_strategy = { type = conquer id = DNL value = 80 }
+	ai_strategy = { type = building_target id = bunker value = 30 }
+}
+
+asu_doctrine_reconquista = {
+	enable = { tag = ASU }
+	abort = { always = no }
+	ai_strategy = { type = antagonize id = COR value = 120 }
+	ai_strategy = { type = conquer id = COR value = 70 }
+	ai_strategy = { type = building_target id = bunker value = 40 }
+}

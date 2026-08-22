@@ -7,10 +7,7 @@ technologies = {
 		research_cost = 1.0
 		start_year = 880
 		
-		folder = {
-			name = infantry_folder
-			position = { x = 0 y = 0 }
-		}
+		# folder removed: canonical 880 node is vld_tech_spears_880
 		
 		categories = {
 			infantry_weapons
@@ -31,10 +28,7 @@ technologies = {
 		start_year = 950
 		ahead_penalty_factor = 2.0
 		
-		folder = {
-			name = infantry_folder
-			position = { x = 0 y = 2 }
-		}
+		# folder removed: canonical 950 node is vld_tech_swords_950
 		
 		soft_attack = 0.10
 		breakthrough = 0.05

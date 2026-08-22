@@ -2,6 +2,9 @@ capital = 117
 
 set_technology = {
 	vld_tech_weapons_880 = 1
+	vld_tech_spears_880 = 1
+	vld_tech_light_cav_880 = 1
+	vld_tech_scout_pigeons_880 = 1
 	vld_tech_leather_armor = 1
 	vld_tech_monoxyle = 1
 	vld_tech_bloomery_iron = 1
@@ -25,9 +28,9 @@ set_popularities = {
 }
 
 create_country_leader = {
-	name = "Князь Адельхиз Беневентский"
-	desc = "Исторический правитель 880 года."
-	picture = "GFX_portrait_VLD_voivode_kovrov"
+	name = "Король Карл III Толстый"
+	desc = "Король Италии с 879 года."
+	picture = "GFX_portrait_LOM_charles"
 	expire = "920.1.1"
 	ideology = despotism
 }

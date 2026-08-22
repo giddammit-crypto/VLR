@@ -1,4 +1,19 @@
 characters = {
+	VLD_oleg_veshchiy = {
+		name = VLD_oleg_veshchiy
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_VLD_oleg"
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			expire = "920.1.1.1"
+			id = -1
+			traits = { vld_grand_prince }
+		}
+	}
+
 	VLD_andrey_bogolyubsky = {
 		name = VLD_andrey_bogolyubsky
 		portraits = {
@@ -6,10 +21,11 @@ characters = {
 				large = "GFX_portrait_VLD_andrey_bogolyubsky"
 			}
 		}
-		country_leader = {
-			ideology = despotism
-			expire = "1965.1.1.1"
-			id = -1
+		advisor = {
+			slot = political_advisor
+			idea_token = VLD_andrey_bogolyubsky
+			ledger = civilian
+			cost = 150
 			traits = { vld_grand_prince }
 		}
 	}

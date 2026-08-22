@@ -2,6 +2,9 @@ capital = 54
 
 set_technology = {
 	vld_tech_weapons_880 = 1
+	vld_tech_spears_880 = 1
+	vld_tech_light_cav_880 = 1
+	vld_tech_scout_pigeons_880 = 1
 	vld_tech_leather_armor = 1
 	vld_tech_monoxyle = 1
 	vld_tech_bloomery_iron = 1
@@ -12,7 +15,7 @@ set_technology = {
 
 set_politics = {
 	ruling_party = neutrality
-	last_election = "1936.1.1"
+	last_election = "880.1.1"
 	election_frequency = 48
 	elections_allowed = no
 }
@@ -25,9 +28,9 @@ set_popularities = {
 }
 
 create_country_leader = {
-	name = "Император Фридрих Барбаросса"
-	desc = "Император Священной Римской Империи."
-	picture = "GFX_portrait_VLD_voivode_kovrov"
-	expire = "1960.1.1"
+	name = "Король Людовик III Младший"
+	desc = "Король Восточно-Франкского королевства, 876–882."
+	picture = "GFX_portrait_HRE_louis"
+	expire = "920.1.1"
 	ideology = despotism
 }

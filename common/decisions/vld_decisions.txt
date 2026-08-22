@@ -40,15 +40,15 @@ vld_state_consolidation = {
 		fire_only_once = yes
 		complete_effect = {
 			create_unit = {
-				division = "name = \"1-я Варяжская Дружина\" location = 6269 division_template = \"Пехотная дружина\" start_experience_factor = 0.6"
+				division = "name = \"1-я Варяжская Дружина\" location = 6269 division_template = \"Пешая Дружина\" start_experience_factor = 0.6"
 				owner = VLD
 			}
 			create_unit = {
-				division = "name = \"2-я Варяжская Дружина\" location = 6269 division_template = \"Пехотная дружина\" start_experience_factor = 0.6"
+				division = "name = \"2-я Варяжская Дружина\" location = 6269 division_template = \"Пешая Дружина\" start_experience_factor = 0.6"
 				owner = VLD
 			}
 			create_unit = {
-				division = "name = \"3-я Варяжская Дружина\" location = 6269 division_template = \"Пехотная дружина\" start_experience_factor = 0.6"
+				division = "name = \"3-я Варяжская Дружина\" location = 6269 division_template = \"Пешая Дружина\" start_experience_factor = 0.6"
 				owner = VLD
 			}
 		}

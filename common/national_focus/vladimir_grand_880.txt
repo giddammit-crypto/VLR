@@ -1,0 +1,523 @@
+focus_tree = {
+	id = vladimir_grand_880
+	country = {
+		factor = 0
+		modifier = {
+			add = 20
+			tag = VLD
+		}
+	}
+	default = no
+	reset_on_civilwar = no
+
+	focus = {
+		id = VLD_monomakh_succession
+		icon = GFX_goal_generic_national_unity
+		x = 16
+		y = 0
+		cost = 8
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_political_power = 120
+			add_stability = 0.05
+			country_event = { id = vld_chronicle.5 days = 3 }
+		}
+	}
+
+	# ===== ВЕТВЬ ВЛАСТИ И ВЕЧА =====
+	focus = {
+		id = VLD_centralize_zalesye
+		icon = GFX_focus_generic_treaty
+		prerequisite = { focus = VLD_monomakh_succession }
+		relative_position_id = VLD_monomakh_succession
+		x = -12
+		y = 1
+		cost = 8
+		search_filters = { FOCUS_FILTER_STABILITY }
+		completion_reward = {
+			add_stability = 0.10
+			add_ideas = vld_centralized_zalesye
+		}
+	}
+	focus = {
+		id = VLD_boyar_duma_subjugation
+		icon = GFX_goal_generic_political_pressure
+		prerequisite = { focus = VLD_centralize_zalesye }
+		relative_position_id = VLD_centralize_zalesye
+		x = 0
+		y = 1
+		cost = 8
+		completion_reward = {
+			add_ideas = vld_boyar_subdued
+			add_political_power = 40
+		}
+	}
+	focus = {
+		id = VLD_veche_suppression
+		icon = GFX_focus_generic_strike_at_democracy
+		prerequisite = { focus = VLD_boyar_duma_subjugation }
+		relative_position_id = VLD_boyar_duma_subjugation
+		x = 0
+		y = 1
+		cost = 8
+		completion_reward = {
+			add_ideas = vld_veche_silenced
+			add_popularity = { ideology = neutrality popularity = 0.10 }
+			country_event = { id = vld_chronicle.4 }
+		}
+	}
+	focus = {
+		id = VLD_hereditary_autocracy
+		icon = GFX_goal_generic_national_unity
+		prerequisite = { focus = VLD_veche_suppression }
+		relative_position_id = VLD_veche_suppression
+		x = 0
+		y = 1
+		cost = 10
+		completion_reward = {
+			add_political_power = 100
+			add_war_support = 0.05
+			add_ideas = vld_hereditary_crown
+		}
+	}
+	focus = {
+		id = VLD_metropolitan_in_vladimir
+		icon = GFX_goal_generic_national_unity
+		prerequisite = { focus = VLD_hereditary_autocracy }
+		relative_position_id = VLD_hereditary_autocracy
+		x = 0
+		y = 1
+		cost = 8
+		completion_reward = {
+			add_stability = 0.15
+			add_ideas = vld_vladimir_metropolitan
+		}
+	}
+	focus = {
+		id = VLD_code_of_vladimir_law
+		icon = GFX_goal_generic_forceful_treaty
+		prerequisite = { focus = VLD_metropolitan_in_vladimir }
+		relative_position_id = VLD_metropolitan_in_vladimir
+		x = 0
+		y = 1
+		cost = 8
+		completion_reward = {
+			add_ideas = vld_vladimir_pravda
+			253 = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = { type = industrial_complex level = 2 instant_build = yes }
+			}
+		}
+	}
+	focus = {
+		id = VLD_tribute_system_reform
+		icon = GFX_goal_generic_consumer_goods
+		prerequisite = { focus = VLD_code_of_vladimir_law }
+		relative_position_id = VLD_code_of_vladimir_law
+		x = 0
+		y = 1
+		cost = 8
+		completion_reward = {
+			add_ideas = vld_tribute_reform
+		}
+	}
+	focus = {
+		id = VLD_golden_gates_defense
+		icon = GFX_goal_generic_construct_military
+		prerequisite = { focus = VLD_tribute_system_reform }
+		relative_position_id = VLD_tribute_system_reform
+		x = 0
+		y = 1
+		cost = 10
+		completion_reward = {
+			add_ideas = vld_golden_gates
+			253 = {
+				add_building_construction = { type = bunker level = 3 instant_build = yes province = 6269 }
+			}
+			country_event = { id = vld_chronicle.2 }
+		}
+	}
+
+	# ===== ВЕТВЬ ВОЕННОЙ СИЛЫ =====
+	focus = {
+		id = VLD_druzhina_reform
+		icon = GFX_focus_generic_military_mission
+		prerequisite = { focus = VLD_monomakh_succession }
+		relative_position_id = VLD_monomakh_succession
+		x = -4
+		y = 1
+		cost = 8
+		completion_reward = {
+			army_experience = 20
+			add_ideas = vld_druzhina_corps
+		}
+	}
+	focus = {
+		id = VLD_bear_riders_cult
+		icon = GFX_goal_generic_special_forces
+		prerequisite = { focus = VLD_druzhina_reform }
+		relative_position_id = VLD_druzhina_reform
+		x = 0
+		y = 1
+		cost = 10
+		completion_reward = {
+			add_ideas = vld_bear_cult
+			load_oob = "VLD_bears"
+			country_event = { id = vld_chronicle.1 }
+		}
+	}
+	focus = {
+		id = VLD_forged_scale_armor
+		icon = GFX_goal_generic_build_tank
+		prerequisite = { focus = VLD_bear_riders_cult }
+		relative_position_id = VLD_bear_riders_cult
+		x = 0
+		y = 1
+		cost = 8
+		completion_reward = {
+			add_ideas = vld_scale_armor_idea
+			add_tech_bonus = { bonus = 0.5 uses = 1 category = armor }
+		}
+	}
+	focus = {
+		id = VLD_zalessye_archers
+		icon = GFX_goal_generic_allies_build_infantry
+		prerequisite = { focus = VLD_forged_scale_armor }
+		relative_position_id = VLD_forged_scale_armor
+		x = 0
+		y = 1
+		cost = 8
+		completion_reward = {
+			add_ideas = vld_zalessye_archers_idea
+		}
+	}
+	focus = {
+		id = VLD_heavy_cavalry_studs
+		icon = GFX_goal_generic_army_motorized
+		prerequisite = { focus = VLD_zalessye_archers }
+		relative_position_id = VLD_zalessye_archers
+		x = 0
+		y = 1
+		cost = 8
+		completion_reward = {
+			add_ideas = vld_stud_farms
+		}
+	}
+	focus = {
+		id = VLD_siege_craft_masters
+		icon = GFX_goal_generic_occupy_start_war
+		prerequisite = { focus = VLD_heavy_cavalry_studs }
+		relative_position_id = VLD_heavy_cavalry_studs
+		x = 0
+		y = 1
+		cost = 8
+		completion_reward = {
+			add_ideas = vld_siege_masters
+			add_tech_bonus = { bonus = 0.5 uses = 1 category = artillery }
+		}
+	}
+	focus = {
+		id = VLD_river_flotilla_strany
+		icon = GFX_goal_generic_navy_doctrines_tactics
+		prerequisite = { focus = VLD_siege_craft_masters }
+		relative_position_id = VLD_siege_craft_masters
+		x = 0
+		y = 1
+		cost = 8
+		completion_reward = {
+			add_ideas = vld_river_flotilla
+			add_equipment_to_stockpile = { type = convoy amount = 20 producer = VLD }
+		}
+	}
+	focus = {
+		id = VLD_standing_princely_host
+		icon = GFX_goal_generic_position_armies
+		prerequisite = { focus = VLD_river_flotilla_strany }
+		relative_position_id = VLD_river_flotilla_strany
+		x = 0
+		y = 1
+		cost = 10
+		completion_reward = {
+			add_manpower = 15000
+			add_ideas = vld_standing_host
+		}
+	}
+
+	# ===== ВЕТВЬ ЗОДЧЕСТВА И ЗЕМЛИ =====
+	focus = {
+		id = VLD_white_stone_quarries
+		icon = GFX_focus_generic_industry_1
+		prerequisite = { focus = VLD_monomakh_succession }
+		relative_position_id = VLD_monomakh_succession
+		x = 4
+		y = 1
+		cost = 8
+		completion_reward = {
+			add_ideas = vld_white_stone_boom
+			add_ideas = vld_industrial_cooperation
+		}
+	}
+	focus = {
+		id = VLD_church_of_intercession
+		icon = GFX_focus_generic_social_services
+		prerequisite = { focus = VLD_white_stone_quarries }
+		relative_position_id = VLD_white_stone_quarries
+		x = 0
+		y = 1
+		cost = 8
+		completion_reward = {
+			add_stability = 0.10
+			add_ideas = vld_pokrov_glory
+		}
+	}
+	focus = {
+		id = VLD_klyazma_trade_route
+		icon = GFX_goal_generic_positive_trade_relations
+		prerequisite = { focus = VLD_church_of_intercession }
+		relative_position_id = VLD_church_of_intercession
+		x = 0
+		y = 1
+		cost = 8
+		completion_reward = {
+			add_ideas = vld_klyazma_trade
+			253 = {
+				add_building_construction = { type = infrastructure level = 2 instant_build = yes }
+			}
+		}
+	}
+	focus = {
+		id = VLD_clearing_the_wild_woods
+		icon = GFX_focus_generic_agriculture
+		prerequisite = { focus = VLD_klyazma_trade_route }
+		relative_position_id = VLD_klyazma_trade_route
+		x = 0
+		y = 1
+		cost = 8
+		completion_reward = {
+			253 = { add_extra_state_shared_building_slots = 2 }
+			248 = { add_extra_state_shared_building_slots = 1 }
+			add_manpower = 8000
+		}
+	}
+	focus = {
+		id = VLD_founding_moscow_outpost
+		icon = GFX_goal_generic_construct_military
+		prerequisite = { focus = VLD_clearing_the_wild_woods }
+		relative_position_id = VLD_clearing_the_wild_woods
+		x = 0
+		y = 1
+		cost = 10
+		completion_reward = {
+			219 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = { type = bunker level = 2 instant_build = yes province = 6380 }
+			}
+			add_victory_points = { province = 6380 value = 5 }
+			country_event = { id = vld_chronicle.7 }
+		}
+	}
+	focus = {
+		id = VLD_salt_mines_of_galich
+		icon = GFX_goal_generic_construction
+		prerequisite = { focus = VLD_founding_moscow_outpost }
+		relative_position_id = VLD_founding_moscow_outpost
+		x = 0
+		y = 1
+		cost = 8
+		completion_reward = {
+			248 = {
+				add_resource = { type = steel amount = 8 }
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
+			}
+		}
+	}
+	focus = {
+		id = VLD_monastery_scriptoriums
+		icon = GFX_focus_generic_social_services
+		prerequisite = { focus = VLD_salt_mines_of_galich }
+		relative_position_id = VLD_salt_mines_of_galich
+		x = 0
+		y = 1
+		cost = 8
+		completion_reward = {
+			add_ideas = vld_scriptorium_idea
+		}
+	}
+	focus = {
+		id = VLD_iron_forges_of_murom
+		icon = GFX_goal_generic_construct_mil_factory
+		prerequisite = { focus = VLD_monastery_scriptoriums }
+		relative_position_id = VLD_monastery_scriptoriums
+		x = 0
+		y = 1
+		cost = 8
+		completion_reward = {
+			add_ideas = vld_murom_forges
+			252 = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = { type = arms_factory level = 2 instant_build = yes }
+			}
+		}
+	}
+	focus = {
+		id = VLD_all_slavic_granary
+		icon = GFX_goal_generic_consumer_goods
+		prerequisite = { focus = VLD_iron_forges_of_murom }
+		relative_position_id = VLD_iron_forges_of_murom
+		x = 0
+		y = 1
+		cost = 10
+		completion_reward = {
+			add_ideas = vld_slavic_granary
+		}
+	}
+
+	# ===== ВЕТВЬ ВНЕШНЕЙ ЭКСПАНСИИ =====
+	focus = {
+		id = VLD_subjugate_suzdal
+		icon = GFX_goal_generic_occupy_states_ongoing_war
+		prerequisite = { focus = VLD_monomakh_succession }
+		relative_position_id = VLD_monomakh_succession
+		x = 12
+		y = 1
+		cost = 8
+		completion_reward = {
+			253 = {
+				add_core_of = VLD
+				add_building_construction = { type = bunker level = 1 instant_build = yes province = 3370 }
+			}
+			add_stability = 0.05
+		}
+	}
+	focus = {
+		id = VLD_subjugate_murom
+		icon = GFX_focus_generic_provoke_war
+		prerequisite = { focus = VLD_subjugate_suzdal }
+		relative_position_id = VLD_subjugate_suzdal
+		x = 0
+		y = 1
+		cost = 8
+		completion_reward = {
+			252 = { add_core_of = VLD }
+			add_manpower = 5000
+			add_war_support = 0.05
+		}
+	}
+	focus = {
+		id = VLD_claim_kiev_throne
+		icon = GFX_goal_generic_demand_territory
+		prerequisite = { focus = VLD_subjugate_murom }
+		relative_position_id = VLD_subjugate_murom
+		x = 0
+		y = 1
+		cost = 10
+		available = { country_exists = KIE }
+		completion_reward = {
+			create_wargoal = { type = annex_everything target = KIE }
+			202 = { add_claim_by = VLD }
+			add_war_support = 0.10
+		}
+	}
+	focus = {
+		id = VLD_humble_novgorod_veche
+		icon = GFX_goal_generic_forceful_treaty
+		prerequisite = { focus = VLD_claim_kiev_throne }
+		relative_position_id = VLD_claim_kiev_throne
+		x = 0
+		y = 1
+		cost = 8
+		available = { country_exists = NOV }
+		completion_reward = {
+			create_wargoal = { type = puppet_wargoal_focus target = NOV }
+			add_ideas = vld_novgorod_hegemony
+		}
+	}
+	focus = {
+		id = VLD_conquest_of_bulgar
+		icon = GFX_goal_generic_major_war
+		prerequisite = { focus = VLD_humble_novgorod_veche }
+		relative_position_id = VLD_humble_novgorod_veche
+		x = 0
+		y = 1
+		cost = 10
+		available = { country_exists = VBG }
+		completion_reward = {
+			create_wargoal = { type = annex_everything target = VBG }
+			country_event = { id = vld_chronicle.8 }
+		}
+	}
+	focus = {
+		id = VLD_crush_khazar_vassals
+		icon = GFX_focus_generic_strike_at_democracy
+		prerequisite = { focus = VLD_conquest_of_bulgar }
+		relative_position_id = VLD_conquest_of_bulgar
+		x = 0
+		y = 1
+		cost = 8
+		completion_reward = {
+			if = {
+				limit = { country_exists = KHZ }
+				create_wargoal = { type = annex_everything target = KHZ }
+			}
+			if = {
+				limit = { country_exists = PCH }
+				create_wargoal = { type = annex_everything target = PCH }
+			}
+			add_war_support = 0.10
+		}
+	}
+	focus = {
+		id = VLD_danube_expedition
+		icon = GFX_goal_generic_navy_battleship
+		prerequisite = { focus = VLD_crush_khazar_vassals }
+		relative_position_id = VLD_crush_khazar_vassals
+		x = 0
+		y = 1
+		cost = 8
+		completion_reward = {
+			army_experience = 25
+			navy_experience = 10
+			if = {
+				limit = { country_exists = BUL }
+				create_wargoal = { type = take_claimed_state target = BUL }
+			}
+		}
+	}
+	focus = {
+		id = VLD_tsargrad_pact
+		icon = GFX_goal_generic_improve_relations
+		prerequisite = { focus = VLD_danube_expedition }
+		relative_position_id = VLD_danube_expedition
+		x = 0
+		y = 1
+		cost = 8
+		available = { country_exists = BYZ }
+		completion_reward = {
+			add_ideas = vld_tsargrad_pact_idea
+			add_tech_bonus = { bonus = 0.75 uses = 2 category = air_equipment }
+			BYZ = { add_opinion_modifier = { target = VLD modifier = vld_tsargrad_friendship } }
+			VLD = { add_opinion_modifier = { target = BYZ modifier = vld_tsargrad_friendship } }
+		}
+	}
+	focus = {
+		id = VLD_all_russian_tsardom
+		icon = GFX_goal_generic_national_unity
+		prerequisite = { focus = VLD_golden_gates_defense }
+		prerequisite = { focus = VLD_standing_princely_host }
+		prerequisite = { focus = VLD_all_slavic_granary }
+		prerequisite = { focus = VLD_tsargrad_pact }
+		relative_position_id = VLD_monomakh_succession
+		x = 0
+		y = 10
+		cost = 12
+		completion_reward = {
+			set_cosmetic_tag = VLD_WHITE_STONE_EMPIRE
+			add_ideas = vld_all_rus_tsardom
+			add_stability = 0.15
+			add_war_support = 0.15
+			add_political_power = 150
+			country_event = { id = vld_chronicle.9 }
+		}
+	}
+}

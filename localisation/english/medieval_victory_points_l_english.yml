@@ -1,6 +1,6 @@
 ﻿l_english:
  # --- REALMS OF RUS AND ZALESYE ---
- VICTORY_POINTS_3151:0 "Vladimir-on-Klyazma"
+ VICTORY_POINTS_3151:0 "Old Ladoga"
  VICTORY_POINTS_6269:0 "Vladimir-on-Klyazma"
  VICTORY_POINTS_6451:0 "Moskov"
  VICTORY_POINTS_3684:0 "Moskov"
@@ -40,6 +40,8 @@
  # --- CITIES OF EURASIA ---
  VICTORY_POINTS_985:0 "Tsargrad"
  VICTORY_POINTS_11842:0 "Tsargrad"
+ VICTORY_POINTS_9833:0 "Tsargrad"
+ VICTORY_POINTS_849:0 "Tsargrad"
  VICTORY_POINTS_11500:0 "Lundenburg"
  VICTORY_POINTS_540:0 "Lundenburg"
  VICTORY_POINTS_678:0 "Jorvik"

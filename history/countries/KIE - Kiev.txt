@@ -2,6 +2,9 @@ capital = 202
 
 set_technology = {
 	vld_tech_weapons_880 = 1
+	vld_tech_spears_880 = 1
+	vld_tech_light_cav_880 = 1
+	vld_tech_scout_pigeons_880 = 1
 	vld_tech_leather_armor = 1
 	vld_tech_monoxyle = 1
 	vld_tech_bloomery_iron = 1
@@ -10,7 +13,7 @@ set_technology = {
 
 set_politics = {
 	ruling_party = neutrality
-	last_election = "1936.1.1"
+	last_election = "880.1.1"
 	election_frequency = 48
 	elections_allowed = no
 }
@@ -24,8 +27,8 @@ set_popularities = {
 
 create_country_leader = {
 	name = "Князь Аскольд"
-	desc = "Правитель полянского Киева."
-	picture = "GFX_portrait_VLD_andrey_bogolyubsky"
-	expire = "1960.1.1"
+	desc = "Князь Киева, соправитель Дира."
+	picture = "GFX_portrait_KIE_askold"
+	expire = "920.1.1"
 	ideology = despotism
 }

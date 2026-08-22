@@ -1,23 +1,6 @@
 technologies = {
-	vld_tech_weapons_880 = {
-		research_cost = 1.0
-		start_year = 880
-		folder = {
-			name = infantry_folder
-			position = { x = 0 y = 0 }
-		}
-		categories = {
-			infantry_weapons
-		}
-		ai_will_do = { factor = 20 }
-		path = {
-			path = {
-				lead_to_tech = vld_tech_ulfberht
-			}
-		}
-		infantry_attack = 0.05
-		infantry_defence = 0.05
-	}
+	# Visible 880 node lives in vld_infantry_tech.txt (vld_tech_spears_880).
+	# This file keeps the later infantry bonuses and no longer redefines weapons_880.
 
 	vld_tech_composite_bow = {
 		research_cost = 1.0
@@ -40,7 +23,7 @@ technologies = {
 
 	vld_tech_ulfberht = {
 		prerequisites = {
-			vld_tech_weapons_880
+			vld_tech_spears_880
 		}
 		research_cost = 1.5
 		start_year = 920
