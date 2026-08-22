@@ -11,9 +11,7 @@ technologies = {
 		}
 		ai_will_do = { factor = 20 }
 		path = {
-			path = {
-				lead_to_tech = vld_tech_chainmail
-			}
+			lead_to_tech = vld_tech_chainmail
 		}
 		army_infantry_defence_factor = 0.05
 	}
@@ -49,9 +47,7 @@ technologies = {
 		}
 		ai_will_do = { factor = 15 }
 		path = {
-			path = {
-				lead_to_tech = vld_tech_lamellar
-			}
+			lead_to_tech = vld_tech_lamellar
 		}
 		cavalry_breakthrough_factor = 0.20
 		cavalry_attack_factor = 0.10
@@ -73,9 +69,7 @@ technologies = {
 		}
 		ai_will_do = { factor = 15 }
 		path = {
-			path = {
-				lead_to_tech = vld_tech_wagon_fort
-			}
+			lead_to_tech = vld_tech_wagon_fort
 		}
 		army_armor_factor = 0.15
 		cavalry_defence_factor = 0.10
@@ -97,9 +91,7 @@ technologies = {
 		}
 		ai_will_do = { factor = 15 }
 		path = {
-			path = {
-				lead_to_tech = vld_tech_plate_armor
-			}
+			lead_to_tech = vld_tech_plate_armor
 		}
 		army_core_defence_factor = 0.20
 		breakthrough_factor = 0.15

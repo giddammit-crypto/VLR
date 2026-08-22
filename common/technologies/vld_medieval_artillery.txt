@@ -1,4 +1,13 @@
 technologies = {
+	# =====================================================================
+	# ДОПОЛНИТЕЛЬНАЯ ВЕТКА ОСАДНОЙ АРТИЛЛЕРИИ (тараны, баллисты,
+	# греческий огонь, контрвес. требушеты, бомбарды).
+	# Боевые бонусы вынесены в sub_unit_modifiers для артиллерии.
+	# Папка artillery_folder не входит в канонический реестр, но
+	# используется для ровной (line) артиллерии; ветка пороков 880/1150
+	# живёт отдельно в vld_siege_tech.txt в air_techs_folder.
+	# =====================================================================
+
 	vld_tech_siege_ram = {
 		research_cost = 1.0
 		start_year = 880
@@ -11,16 +20,19 @@ technologies = {
 		}
 		ai_will_do = { factor = 20 }
 		path = {
-			path = {
-				lead_to_tech = vld_tech_ballista
+			lead_to_tech = vld_tech_ballista
+			research_cost_coeff = 1
+		}
+		sub_unit_modifiers = {
+			artillery = {
+				attack = 0.15
 			}
 		}
-		army_core_attack_factor = 0.15
 	}
 
 	vld_tech_ballista = {
 		prerequisites = {
-			vld_tech_siege_ram
+			vld_tech_siege_ram = yes
 		}
 		research_cost = 1.5
 		start_year = 900
@@ -34,11 +46,14 @@ technologies = {
 		}
 		ai_will_do = { factor = 15 }
 		path = {
-			path = {
-				lead_to_tech = vld_tech_counterweight_trebuchet
+			lead_to_tech = vld_tech_counterweight_trebuchet
+			research_cost_coeff = 1
+		}
+		sub_unit_modifiers = {
+			artillery = {
+				attack = 0.15
 			}
 		}
-		artillery_attack_factor = 0.15
 	}
 
 	vld_tech_greek_fire_siphons = {
@@ -53,13 +68,17 @@ technologies = {
 			artillery
 		}
 		ai_will_do = { factor = 15 }
-		enemy_army_bonus_air_superiority_factor = -0.15
-		artillery_attack_factor = 0.25
+		sub_unit_modifiers = {
+			artillery = {
+				soft_attack = 0.20
+				breakthrough = 0.10
+			}
+		}
 	}
 
 	vld_tech_counterweight_trebuchet = {
 		prerequisites = {
-			vld_tech_ballista
+			vld_tech_ballista = yes
 		}
 		research_cost = 2.0
 		start_year = 1150
@@ -73,16 +92,20 @@ technologies = {
 		}
 		ai_will_do = { factor = 15 }
 		path = {
-			path = {
-				lead_to_tech = vld_tech_siege_bombard
+			lead_to_tech = vld_tech_siege_bombard
+			research_cost_coeff = 1
+		}
+		sub_unit_modifiers = {
+			artillery = {
+				attack = 0.25
+				ap_attack = 0.10
 			}
 		}
-		artillery_attack_factor = 0.40
 	}
 
 	vld_tech_siege_bombard = {
 		prerequisites = {
-			vld_tech_counterweight_trebuchet
+			vld_tech_counterweight_trebuchet = yes
 		}
 		research_cost = 2.5
 		start_year = 1420
@@ -95,7 +118,11 @@ technologies = {
 			artillery
 		}
 		ai_will_do = { factor = 15 }
-		artillery_attack_factor = 0.50
-		army_core_attack_factor = 0.25
+		sub_unit_modifiers = {
+			artillery = {
+				attack = 0.30
+				breakthrough = 0.15
+			}
+		}
 	}
 }

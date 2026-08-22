@@ -1,4 +1,11 @@
 technologies = {
+	# =====================================================================
+	# ВЕТКА ВОЗДУШНОЙ / ОСАДНОЙ РАЗВЕДКИ (air_techs_folder)
+	# 880: Голуби-связные (fighter) -> 950: Греческий огонь (CAS) -> 1150: Требушет (strat)
+	# Связи — path = { lead_to_tech = ... }.
+	# Боевые/разведывательные бонусы вынесены в equipment_bonus.
+	# =====================================================================
+
 	vld_tech_scout_pigeons_880 = {
 		enable_equipments = {
 			vld_scout_pigeons_1
@@ -10,14 +17,18 @@ technologies = {
 			position = { x = 0 y = 0 }
 		}
 		path = {
-			leads_to_tech = vld_tech_greek_fire_950
+			lead_to_tech = vld_tech_greek_fire_950
 			research_cost_coeff = 1
 		}
 		categories = {
 			air_equipment
 		}
 		ai_will_do = { factor = 8 }
-		recon_factor = 0.10
+		equipment_bonus = {
+			vld_scout_pigeons_1 = {
+				air_defence = 0.05
+			}
+		}
 	}
 
 	vld_tech_greek_fire_950 = {
@@ -25,7 +36,7 @@ technologies = {
 			vld_greek_fire_equipment_1
 		}
 		prerequisites = {
-			vld_tech_scout_pigeons_880
+			vld_tech_scout_pigeons_880 = yes
 		}
 		research_cost = 1.5
 		start_year = 950
@@ -34,13 +45,18 @@ technologies = {
 			position = { x = 0 y = 2 }
 		}
 		path = {
-			leads_to_tech = vld_tech_trebuchet_1150
+			lead_to_tech = vld_tech_trebuchet_1150
 			research_cost_coeff = 1
 		}
 		categories = {
 			air_equipment
 		}
 		ai_will_do = { factor = 7 }
+		equipment_bonus = {
+			vld_greek_fire_equipment_1 = {
+				air_ground_attack = 0.10
+			}
+		}
 	}
 
 	vld_tech_trebuchet_1150 = {
@@ -48,7 +64,7 @@ technologies = {
 			vld_trebuchet_equipment_1
 		}
 		prerequisites = {
-			vld_tech_greek_fire_950
+			vld_tech_greek_fire_950 = yes
 		}
 		research_cost = 2.0
 		start_year = 1150
@@ -60,5 +76,10 @@ technologies = {
 			air_equipment
 		}
 		ai_will_do = { factor = 6 }
+		equipment_bonus = {
+			vld_trebuchet_equipment_1 = {
+				strategic_bombing = 0.15
+			}
+		}
 	}
 }

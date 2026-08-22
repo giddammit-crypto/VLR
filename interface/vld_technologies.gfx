@@ -1,4 +1,12 @@
 spriteTypes = {
+	# =====================================================================
+	# РЕЕСТР СПРАЙТОВ ТЕХНОЛОГИЙ — ВЛАДИМИРСКАЯ РУСЬ
+	# Имена строго соответствуют канонической матрице GFX_<TECH_ID>(_medium).
+	# Для недостающих оригинальных текстур используются ближайшие по теме
+	# существующие dds-файлы (длинный корабль, дружина, требушет и т.п.).
+	# =====================================================================
+
+	# --- Пехота / оружие ---
 	spriteType = {
 		name = "GFX_vld_tech_spears_880_medium"
 		texturefile = "gfx/interface/technologies/vld_tech_spears_880.dds"
@@ -11,9 +19,19 @@ spriteTypes = {
 		name = "GFX_vld_tech_crossbow_1050_medium"
 		texturefile = "gfx/interface/technologies/vld_tech_crossbow_1050.dds"
 	}
+
+	# --- Броня / конница ---
+	spriteType = {
+		name = "GFX_vld_tech_light_cav_medium"
+		texturefile = "gfx/interface/technologies/vld_tech_light_cav_880.dds"
+	}
 	spriteType = {
 		name = "GFX_vld_tech_light_cav_880_medium"
 		texturefile = "gfx/interface/technologies/vld_tech_light_cav_880.dds"
+	}
+	spriteType = {
+		name = "GFX_vld_tech_heavy_cavalry"
+		texturefile = "gfx/interface/technologies/vld_tech_heavy_druzhina_950.dds"
 	}
 	spriteType = {
 		name = "GFX_vld_tech_heavy_druzhina_950_medium"
@@ -24,9 +42,15 @@ spriteTypes = {
 		texturefile = "gfx/interface/technologies/vld_tech_cataphract_1150.dds"
 	}
 	spriteType = {
+		name = "GFX_vld_tech_gulyay_gorod"
+		texturefile = "gfx/interface/technologies/vld_tech_gulyay_gorod_1250.dds"
+	}
+	spriteType = {
 		name = "GFX_vld_tech_gulyay_gorod_1250_medium"
 		texturefile = "gfx/interface/technologies/vld_tech_gulyay_gorod_1250.dds"
 	}
+
+	# --- Авиация / осадная разведка ---
 	spriteType = {
 		name = "GFX_vld_tech_scout_pigeons_880_medium"
 		texturefile = "gfx/interface/technologies/vld_tech_scout_pigeons_880.dds"
@@ -40,7 +64,49 @@ spriteTypes = {
 		texturefile = "gfx/interface/technologies/vld_tech_trebuchet_1150.dds"
 	}
 
-	# Legacy aliases still referenced by older trees
+	# --- Артиллерия / пороки ---
+	spriteType = {
+		name = "GFX_vld_tech_artillery_medium"
+		texturefile = "gfx/interface/technologies/tech_siege_trebuchet.dds"
+	}
+	spriteType = {
+		name = "GFX_vld_tech_scorpions_880_medium"
+		texturefile = "gfx/interface/technologies/tech_siege_trebuchet.dds"
+	}
+	spriteType = {
+		name = "GFX_vld_tech_heavy_trebuchet_1150_medium"
+		texturefile = "gfx/interface/technologies/tech_siege_trebuchet.dds"
+	}
+
+	# --- Поддержка / инженеры ---
+	spriteType = {
+		name = "GFX_vld_tech_support_medium"
+		texturefile = "gfx/interface/technologies/vld_tech_crossbow_1050.dds"
+	}
+	spriteType = {
+		name = "GFX_vld_tech_siege_engineers_880_medium"
+		texturefile = "gfx/interface/technologies/vld_tech_crossbow_1050.dds"
+	}
+
+	# --- Флот ---
+	spriteType = {
+		name = "GFX_vld_tech_naval_medium"
+		texturefile = "gfx/interface/technologies/tech_vladimir_longship.dds"
+	}
+	spriteType = {
+		name = "GFX_vld_tech_dromon_medium"
+		texturefile = "gfx/interface/technologies/tech_vladimir_longship.dds"
+	}
+	spriteType = {
+		name = "GFX_vld_tech_slavic_longship_880_medium"
+		texturefile = "gfx/interface/technologies/tech_vladimir_longship.dds"
+	}
+	spriteType = {
+		name = "GFX_vld_tech_byz_dromon_1050_medium"
+		texturefile = "gfx/interface/technologies/tech_vladimir_longship.dds"
+	}
+
+	# --- Legacy-алиасы, на которые ещё могут ссылаться старые деревья ---
 	spriteType = {
 		name = "GFX_tech_heavy_druzhina_medium"
 		texturefile = "gfx/interface/technologies/vld_tech_heavy_druzhina_950.dds"

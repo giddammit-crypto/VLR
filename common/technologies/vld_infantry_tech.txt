@@ -1,4 +1,9 @@
 technologies = {
+	# =====================================================================
+	# ВЕТКА ПЕХОТНОГО ОРУЖИЯ (880 -> 950 -> 1050)
+	# Бонусы характеристик — строго через equipment_bonus.
+	# =====================================================================
+
 	vld_tech_spears_880 = {
 		enable_equipments = {
 			vld_melee_weapons_1
@@ -10,16 +15,18 @@ technologies = {
 			position = { x = 0 y = 0 }
 		}
 		path = {
-			leads_to_tech = vld_tech_swords_950
+			lead_to_tech = vld_tech_swords_950
 			research_cost_coeff = 1
 		}
 		categories = {
 			infantry_weapons
 		}
 		ai_will_do = { factor = 20 }
-		infantry = {
-			soft_attack = 0.05
-			defense = 0.05
+		equipment_bonus = {
+			vld_melee_weapons_1 = {
+				soft_attack = 0.05
+				defense = 0.05
+			}
 		}
 	}
 
@@ -28,7 +35,7 @@ technologies = {
 			vld_melee_weapons_2
 		}
 		prerequisites = {
-			vld_tech_spears_880
+			vld_tech_spears_880 = yes
 		}
 		research_cost = 1.2
 		start_year = 950
@@ -38,22 +45,24 @@ technologies = {
 			position = { x = 0 y = 2 }
 		}
 		path = {
-			leads_to_tech = vld_tech_crossbow_1050
+			lead_to_tech = vld_tech_crossbow_1050
 			research_cost_coeff = 1
 		}
 		categories = {
 			infantry_weapons
 		}
 		ai_will_do = { factor = 15 }
-		infantry = {
-			soft_attack = 0.10
-			breakthrough = 0.05
+		equipment_bonus = {
+			vld_melee_weapons_2 = {
+				soft_attack = 0.10
+				breakthrough = 0.05
+			}
 		}
 	}
 
 	vld_tech_crossbow_1050 = {
 		prerequisites = {
-			vld_tech_swords_950
+			vld_tech_swords_950 = yes
 		}
 		research_cost = 1.5
 		start_year = 1050
@@ -65,9 +74,11 @@ technologies = {
 			infantry_weapons
 		}
 		ai_will_do = { factor = 12 }
-		infantry = {
-			hard_attack = 0.10
-			ap_attack = 0.15
+		equipment_bonus = {
+			vld_melee_weapons_2 = {
+				hard_attack = 0.10
+				ap_attack = 0.15
+			}
 		}
 	}
 }

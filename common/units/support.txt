@@ -1,10 +1,18 @@
 sub_units = {
+	# =====================================================================
+	# РОТЫ ПОДДЕРЖКИ
+	# Все роты имеют type = { ... support } и group = support, combat_width = 0.
+	# Артиллерия поддержки = осадные скорпионы (heavy_scorpion_equipment),
+	# инженеры = осадные мастера (vld_support_equipment_1),
+	# разведка = конные разъезды (vld_support_equipment_1).
+	# =====================================================================
+
 	artillery = {
 		abbreviation = "ART"
 		sprite = artillery
 		map_icon_category = other
 		priority = 7
-		active = no
+		active = yes
 		type = {
 			infantry
 			support
@@ -19,7 +27,7 @@ sub_units = {
 		max_organisation = 30
 		manpower = 300
 		training_time = 80
-		need = { support_equipment = 10 }
+		need = { heavy_scorpion_equipment = 20 }
 	}
 
 	engineer = {
@@ -27,7 +35,7 @@ sub_units = {
 		sprite = engineer
 		map_icon_category = other
 		priority = 8
-		active = no
+		active = yes
 		type = {
 			infantry
 			support
@@ -42,7 +50,7 @@ sub_units = {
 		max_organisation = 30
 		manpower = 300
 		training_time = 80
-		need = { support_equipment = 10 }
+		need = { vld_support_equipment_1 = 20 }
 	}
 
 	recon = {
@@ -50,7 +58,7 @@ sub_units = {
 		sprite = recon
 		map_icon_category = other
 		priority = 9
-		active = no
+		active = yes
 		type = {
 			infantry
 			support
@@ -65,6 +73,6 @@ sub_units = {
 		max_organisation = 30
 		manpower = 300
 		training_time = 80
-		need = { support_equipment = 10 }
+		need = { vld_support_equipment_1 = 10 }
 	}
 }
