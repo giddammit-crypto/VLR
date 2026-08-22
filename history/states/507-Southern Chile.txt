@@ -1,4 +1,5 @@
 ﻿state = {
+	owner = WLD
 	id = 507
 	name = "STATE_507" # Magallanes
 	manpower = 34346 # was 68693 and divided by 2

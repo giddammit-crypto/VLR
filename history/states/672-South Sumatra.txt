@@ -1,4 +1,5 @@
-﻿state = { #South Sumatra
+﻿state = {
+	owner = WLD #South Sumatra
 	id = 672
 	name = "STATE_672"
 	manpower = 2834381

@@ -1,4 +1,5 @@
-﻿state = { 
+﻿state = {
+	owner = WLD 
 	id = 918
 	name = "STATE_918" # Västerbotten
 	manpower = 315105

@@ -1,4 +1,5 @@
 ﻿state = {
+	owner = WLD
 	id = 1018
 	name = "STATE_1018" # South Kyushu
 	manpower = 3023000

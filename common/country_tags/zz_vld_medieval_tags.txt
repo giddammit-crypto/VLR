@@ -1,4 +1,4 @@
-﻿# Medieval-only country tags.
+# Medieval-only country tags.
 # Keep vanilla tags out of this file: duplicate tag registrations are logged as errors
 # and may destabilize game setup on HOI4 1.19. Historical owners that use vanilla
 # tags are handled by history/countries/*.txt overrides instead.
@@ -77,3 +77,6 @@ GRG = "countries/Georgia.txt"
 EIR = "countries/Ireland.txt"
 SCT = "countries/Scotland.txt"
 TBN = "countries/Tibet.txt"
+
+# --- WILD LANDS (uncolonized wilderness) ---
+WLD = "countries/WildLands.txt"

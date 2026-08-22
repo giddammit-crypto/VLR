@@ -1,5 +1,6 @@
 ﻿
 state={
+	owner = WLD
 	id=481
 	name="STATE_481" # Durango
 	manpower = 1255094

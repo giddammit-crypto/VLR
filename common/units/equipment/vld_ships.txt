@@ -4,9 +4,7 @@ equipments = {
 		is_archetype = yes
 		is_buildable = no
 		picture = archetype_destroyer
-		type = {
-			screen_ship
-		}
+		type = screen_ship
 		group_by = archetype
 		interface_category = interface_category_screen_ships
 		max_strength = 30
@@ -41,9 +39,7 @@ equipments = {
 		is_archetype = yes
 		is_buildable = no
 		picture = archetype_heavy_cruiser
-		type = {
-			capital_ship
-		}
+		type = capital_ship
 		group_by = archetype
 		interface_category = interface_category_capital_ships
 		max_strength = 60

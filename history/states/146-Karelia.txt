@@ -1,4 +1,5 @@
 ﻿state={
+	owner = WLD
 	id=146
 	name="STATE_146" #KARJALA
 	manpower=604427

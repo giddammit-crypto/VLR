@@ -1,0 +1,23 @@
+ideas = {
+	country = {
+		wld_wilderness = {
+			removal_cost = -1
+			modifier = {
+				conscription = 0
+				industrial_capacity_factory = -1.0
+				production_speed_buildings_factor = -1.0
+				research_speed_factor = -1.0
+			}
+			picture = generic_debuff
+		}
+	}
+
+	# Пустые группы советников — страховка от нулевых
+	# разыменований в системе персонажей.
+	political_advisor = { }
+	army_chief = { }
+	navy_chief = { }
+	air_chief = { }
+	high_command = { }
+	theorist = { }
+}

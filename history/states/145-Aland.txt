@@ -1,5 +1,6 @@
 ﻿state=
 {
+	owner = WLD
 	id=145
 	name="STATE_145" #ÅLAND
 	manpower = 28139

@@ -1,4 +1,5 @@
 ﻿state={
+	owner = WLD
 	id=722
 	name="STATE_722" #PETSAMO
 	manpower = 2371
