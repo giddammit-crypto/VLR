@@ -1,4 +1,5 @@
 ﻿state = {
+	owner = WLD
 
 	id = 327
 	name = "STATE_327" # Manila

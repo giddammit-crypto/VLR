@@ -1,4 +1,5 @@
 ﻿state = {
+	owner = WLD
 	id = 1025
 	name = "STATE_1025"
 	manpower = 295467

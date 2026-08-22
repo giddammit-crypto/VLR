@@ -1,4 +1,5 @@
 ﻿state = {
+	owner = WLD
 	id = 534
 	name = "STATE_534" # was Hokuriku, is actually Kōshin'etsu
 	manpower = 2064402 # was 1933000

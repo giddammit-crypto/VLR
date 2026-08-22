@@ -1,4 +1,5 @@
 ﻿state = {
+	owner = WLD
 	id = 867
 
 	name = "STATE_867"
