@@ -10,6 +10,7 @@
  
  SRB_neutrality:0 "Сербское Княжество Рашка"
  SRB_neutrality_DEF:0 "Сербское Княжество Рашка"
+ SRB_neutrality_ADJ:0 "Сербский"
  SRB_democratic:0 "Жупанское Вече"
  SRB_democratic_DEF:0 "Жупанское Вече"
  SRB_fascism:0 "Рашский Милитаризм"

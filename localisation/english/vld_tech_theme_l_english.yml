@@ -1,0 +1,24 @@
+﻿l_english:
+
+ # ============================================================
+ # MEDIEVAL TECH-TREE THEME (VIII–XIV вв.)
+ # The vanilla technology tree is kept intact (less crash risk); only
+ # its research-category names are re-themed. The main folder tabs are
+ # already themed in medieval_military_l_english.yml.
+ # Individual tech names stay vanilla for now (to be developed later).
+ # ============================================================
+
+ # --- Tech categories (research branches / tooltips) ---
+ infantry_weapons:0 "Warcraft"
+ support_weapons:0 "Support"
+ armor:0 "Armour & Cavalry"
+ artillery:0 "Siegecraft"
+ air_equipment:0 "Scouting & Pigeons"
+ naval_equipment:0 "Shipbuilding"
+ industry:0 "Crafts & Industry"
+ electronics:0 "Literacy"
+
+ # --- Folders not covered by medieval_military_l_english.yml ---
+ support_folder:0 "Support"
+ armor_folder:0 "Armour"
+ electronics_folder:0 "Literacy"

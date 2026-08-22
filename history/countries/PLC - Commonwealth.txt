@@ -1,4 +1,4 @@
-capital = 88
+﻿capital = 88
 
 set_politics = {
 	ruling_party = neutrality
@@ -20,14 +20,4 @@ create_country_leader = {
 	picture = "GFX_portrait_PLC_siemowit"
 	expire = "920.1.1"
 	ideology = despotism
-}
-
-set_technology = {
-	vld_tech_weapons_880 = 1
-	vld_tech_spears_880 = 1
-	vld_tech_light_cav_880 = 1
-	vld_tech_scout_pigeons_880 = 1
-	vld_tech_leather_armor = 1
-	vld_tech_siege_ram = 1
-	vld_tech_bloomery_iron = 1
 }

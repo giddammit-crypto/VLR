@@ -1,17 +1,4 @@
-capital = 229
-
-set_technology = {
-	vld_tech_weapons_880 = 1
-	vld_tech_spears_880 = 1
-	vld_tech_light_cav_880 = 1
-	vld_tech_scout_pigeons_880 = 1
-	vld_tech_leather_armor = 1
-	vld_tech_monoxyle = 1
-	vld_tech_bloomery_iron = 1
-	vld_tech_siege_ram = 1
-	vld_tech_composite_bow = 1
-	vld_tech_heavy_cavalry = 1
-}
+﻿capital = 229
 
 set_politics = {
 	ruling_party = fascism
