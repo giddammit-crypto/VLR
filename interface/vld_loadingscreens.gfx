@@ -1,0 +1,48 @@
+spriteTypes = {
+	# =====================================================================
+	# ЗАГРУЗОЧНЫЕ ЭКРАНЫ (16:9, 1920x1080, DXT1/BC1, без мип-карт)
+	# Регистрируют спрайты GFX_load_1..8, на которые ссылается
+	# common/frontend/backgrounds/base_backgrounds.txt.
+	# =====================================================================
+
+	spriteType = {
+		name = "GFX_load_1"
+		texturefile = "gfx/loadingscreens/load_1.dds"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_load_2"
+		texturefile = "gfx/loadingscreens/load_2.dds"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_load_3"
+		texturefile = "gfx/loadingscreens/load_3.dds"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_load_4"
+		texturefile = "gfx/loadingscreens/load_4.dds"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_load_5"
+		texturefile = "gfx/loadingscreens/load_5.dds"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_load_6"
+		texturefile = "gfx/loadingscreens/load_6.dds"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_load_7"
+		texturefile = "gfx/loadingscreens/load_7.dds"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "GFX_load_8"
+		texturefile = "gfx/loadingscreens/load_8.dds"
+		noOfFrames = 1
+	}
+}

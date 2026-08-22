@@ -12,9 +12,8 @@ technologies = {
 		ai_will_do = { factor = 10 }
 		navy_speed_factor = 0.10
 		path = {
-			path = {
-				lead_to_tech = byzantine_dromon
-			}
+			lead_to_tech = byzantine_dromon
+			research_cost_coeff = 1
 		}
 	}
 
@@ -31,9 +30,8 @@ technologies = {
 		ai_will_do = { factor = 10 }
 		navy_screen_attack_factor = 0.15
 		path = {
-			path = {
-				lead_to_tech = slavic_koch_lodya
-			}
+			lead_to_tech = slavic_koch_lodya
+			research_cost_coeff = 1
 		}
 	}
 
@@ -50,9 +48,8 @@ technologies = {
 		ai_will_do = { factor = 10 }
 		convoy_escort_efficiency = 0.20
 		path = {
-			path = {
-				lead_to_tech = mediterranean_galley
-			}
+			lead_to_tech = mediterranean_galley
+			research_cost_coeff = 1
 		}
 	}
 
@@ -69,9 +66,8 @@ technologies = {
 		ai_will_do = { factor = 10 }
 		navy_capital_attack_factor = 0.20
 		path = {
-			path = {
-				lead_to_tech = great_cogg_nef
-			}
+			lead_to_tech = great_cogg_nef
+			research_cost_coeff = 1
 		}
 	}
 
@@ -88,9 +84,8 @@ technologies = {
 		ai_will_do = { factor = 10 }
 		navy_capital_defence_factor = 0.25
 		path = {
-			path = {
-				lead_to_tech = carrack_galleon
-			}
+			lead_to_tech = carrack_galleon
+			research_cost_coeff = 1
 		}
 	}
 

@@ -1,4 +1,10 @@
 technologies = {
+	# =====================================================================
+	# ИНЖЕНЕРНО-ФОРТИФИКАЦИОННАЯ ВЕТКА (дозорные вышки, голубиная почта,
+	# земляные валы/частоколы, белокаменные цитадели, бастионная система).
+	# Используются только валидные для движка модификаторы.
+	# =====================================================================
+
 	watchtowers_signal_fires = {
 		research_cost = 1.0
 		start_year = 800
@@ -12,9 +18,8 @@ technologies = {
 		ai_will_do = { factor = 10 }
 		enemy_army_bonus_air_superiority_factor = -0.10
 		path = {
-			path = {
-				lead_to_tech = carrier_pigeons_couriers
-			}
+			lead_to_tech = carrier_pigeons_couriers
+			research_cost_coeff = 1
 		}
 	}
 
@@ -29,12 +34,10 @@ technologies = {
 			support_tech
 		}
 		ai_will_do = { factor = 10 }
-		coordination_bonus = 0.20
-		recon_factor = 0.15
+		army_speed_factor = 0.05
 		path = {
-			path = {
-				lead_to_tech = earthen_ramparts_palisades
-			}
+			lead_to_tech = earthen_ramparts_palisades
+			research_cost_coeff = 1
 		}
 	}
 
@@ -51,9 +54,8 @@ technologies = {
 		ai_will_do = { factor = 10 }
 		production_speed_bunker_factor = 0.15
 		path = {
-			path = {
-				lead_to_tech = white_stone_citadels
-			}
+			lead_to_tech = white_stone_citadels
+			research_cost_coeff = 1
 		}
 	}
 
@@ -71,9 +73,8 @@ technologies = {
 		production_speed_bunker_factor = 0.25
 		land_reinforce_rate = 0.10
 		path = {
-			path = {
-				lead_to_tech = bastion_trace_italienne
-			}
+			lead_to_tech = bastion_trace_italienne
+			research_cost_coeff = 1
 		}
 	}
 

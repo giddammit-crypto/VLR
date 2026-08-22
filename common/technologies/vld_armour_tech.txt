@@ -1,4 +1,12 @@
 technologies = {
+	# =====================================================================
+	# ВЕТКА БРОНИ И ТЯЖЁЛОЙ КОННИЦЫ
+	# Связи — строго path = { lead_to_tech = ... }.
+	# Боевые бонусы вынесены в sub_unit_modifiers (прямые cavalry_attack_factor
+	# на верхнем уровне технологии не поддерживаются движком).
+	# Папка: armour_folder (канон, с буквой u).
+	# =====================================================================
+
 	vld_tech_light_cav_880 = {
 		enable_equipments = {
 			vld_light_cavalry_equipment_1
@@ -13,7 +21,7 @@ technologies = {
 			position = { x = 2 y = 0 }
 		}
 		path = {
-			leads_to_tech = vld_tech_heavy_druzhina_950
+			lead_to_tech = vld_tech_heavy_druzhina_950
 			research_cost_coeff = 1
 		}
 		categories = {
@@ -30,7 +38,7 @@ technologies = {
 			vld_heavy_druzhina_unit
 		}
 		prerequisites = {
-			vld_tech_light_cav_880
+			vld_tech_light_cav_880 = yes
 		}
 		research_cost = 1.3
 		start_year = 950
@@ -39,13 +47,19 @@ technologies = {
 			position = { x = 2 y = 2 }
 		}
 		path = {
-			leads_to_tech = vld_tech_cataphract_1150
+			lead_to_tech = vld_tech_cataphract_1150
 			research_cost_coeff = 1
 		}
 		categories = {
 			armor
 		}
 		ai_will_do = { factor = 10 }
+		sub_unit_modifiers = {
+			armor = {
+				armor_value = 0.05
+				breakthrough = 0.05
+			}
+		}
 	}
 
 	vld_tech_cataphract_1150 = {
@@ -53,7 +67,7 @@ technologies = {
 			vld_cataphract_unit
 		}
 		prerequisites = {
-			vld_tech_heavy_druzhina_950
+			vld_tech_heavy_druzhina_950 = yes
 		}
 		research_cost = 1.6
 		start_year = 1150
@@ -62,15 +76,19 @@ technologies = {
 			position = { x = 2 y = 4 }
 		}
 		path = {
-			leads_to_tech = vld_tech_gulyay_gorod_1250
+			lead_to_tech = vld_tech_gulyay_gorod_1250
 			research_cost_coeff = 1
 		}
 		categories = {
 			armor
 		}
 		ai_will_do = { factor = 8 }
-		cavalry_attack_factor = 0.10
-		cavalry_defence_factor = 0.10
+		sub_unit_modifiers = {
+			armor = {
+				attack = 0.10
+				defense = 0.10
+			}
+		}
 	}
 
 	vld_tech_gulyay_gorod_1250 = {
@@ -81,7 +99,7 @@ technologies = {
 			vld_gulyay_gorod_unit
 		}
 		prerequisites = {
-			vld_tech_cataphract_1150
+			vld_tech_cataphract_1150 = yes
 		}
 		research_cost = 2.0
 		start_year = 1250
@@ -93,5 +111,11 @@ technologies = {
 			armor
 		}
 		ai_will_do = { factor = 6 }
+		sub_unit_modifiers = {
+			armor = {
+				armor_value = 0.10
+				breakthrough = 0.05
+			}
+		}
 	}
 }

@@ -12,9 +12,8 @@ technologies = {
 		ai_will_do = { factor = 10 }
 		army_core_attack_factor = 0.05
 		path = {
-			path = {
-				lead_to_tech = ballistas_catapults
-			}
+			lead_to_tech = ballistas_catapults
+			research_cost_coeff = 1
 		}
 	}
 
@@ -31,9 +30,8 @@ technologies = {
 		ai_will_do = { factor = 10 }
 		artillery_attack_factor = 0.15
 		path = {
-			path = {
-				lead_to_tech = siege_trebuchet
-			}
+			lead_to_tech = siege_trebuchet
+			research_cost_coeff = 1
 		}
 	}
 
@@ -50,9 +48,8 @@ technologies = {
 		ai_will_do = { factor = 10 }
 		artillery_attack_factor = 0.25
 		path = {
-			path = {
-				lead_to_tech = early_bombards
-			}
+			lead_to_tech = early_bombards
+			research_cost_coeff = 1
 		}
 	}
 
@@ -69,9 +66,8 @@ technologies = {
 		ai_will_do = { factor = 10 }
 		artillery_attack_factor = 0.35
 		path = {
-			path = {
-				lead_to_tech = field_bronze_artillery
-			}
+			lead_to_tech = field_bronze_artillery
+			research_cost_coeff = 1
 		}
 	}
 

@@ -1,0 +1,104 @@
+equipments = {
+	# =====================================================================
+	# ВЛАДИМИРСКАЯ РУСЬ — ФЛОТ (VIII–XIV вв.)
+	# Архетипы и боевые корабли. type = naval обязателен для всего флота.
+	# Каждый buildable-юнит ссылается на архетип (is_archetype = yes),
+	# что устраняет "empty archetype" предупреждения валидатора.
+	# =====================================================================
+
+	# --- Архетипы морских корпусов (не строятся игроком) ---------------
+	vld_lodya_hull = {
+		year = 880
+		is_archetype = yes
+		is_buildable = no
+		picture = archetype_destroyer
+		type = naval
+		group_by = archetype
+		interface_category = naval
+
+		max_strength = 30
+		reliability = 0.85
+		maximum_speed = 18
+		naval_speed = 18
+		build_cost_ic = 120
+		resources = {
+			wood = 2
+		}
+	}
+
+	vld_dromon_hull = {
+		year = 950
+		is_archetype = yes
+		is_buildable = no
+		picture = archetype_heavy_cruiser
+		type = naval
+		group_by = archetype
+		interface_category = naval
+
+		max_strength = 60
+		reliability = 0.80
+		maximum_speed = 14
+		naval_speed = 14
+		build_cost_ic = 450
+		resources = {
+			wood = 4
+			oil = 1
+		}
+	}
+
+	# --- Боевые корабли (стройка / потребность батальонов) -------------
+	vld_lodya_equipment_1 = {
+		year = 880
+		is_archetype = no
+		is_buildable = yes
+		archetype = vld_lodya_hull
+		type = naval
+		group_by = archetype
+
+		interface_category = naval
+
+		naval_range = 800
+		maximum_speed = 18
+		surface_visibility = 12
+		naval_speed = 18
+		reliability = 0.85
+
+		surface_attack = 5
+		sub_attack = 0
+		naval_strike_attack = 0
+
+		manpower = 80
+		build_cost_ic = 120
+		resources = {
+			wood = 2
+		}
+	}
+
+	vld_dromon_equipment_1 = {
+		year = 950
+		is_archetype = no
+		is_buildable = yes
+		archetype = vld_dromon_hull
+		type = naval
+		group_by = archetype
+
+		interface_category = naval
+
+		naval_range = 1200
+		maximum_speed = 14
+		surface_visibility = 20
+		naval_speed = 14
+		reliability = 0.80
+
+		surface_attack = 18
+		sub_attack = 0
+		naval_strike_attack = 10
+
+		manpower = 250
+		build_cost_ic = 450
+		resources = {
+			wood = 4
+			oil = 1
+		}
+	}
+}

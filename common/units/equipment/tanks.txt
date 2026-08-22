@@ -79,7 +79,7 @@ equipments = {
 	}
 
 	vld_gulyay_gorod_equipment_1 = {
-		year = 1150
+		year = 1250
 		archetype = super_heavy_tank_chassis
 		priority = 30
 		maximum_speed = 4

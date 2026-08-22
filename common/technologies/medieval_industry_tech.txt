@@ -12,9 +12,8 @@ technologies = {
 		ai_will_do = { factor = 10 }
 		attrition = -0.10
 		path = {
-			path = {
-				lead_to_tech = water_wind_mills
-			}
+			lead_to_tech = water_wind_mills
+			research_cost_coeff = 1
 		}
 	}
 
@@ -31,9 +30,8 @@ technologies = {
 		ai_will_do = { factor = 10 }
 		production_speed_industrial_complex_factor = 0.10
 		path = {
-			path = {
-				lead_to_tech = parchment_scriptoriums
-			}
+			lead_to_tech = parchment_scriptoriums
+			research_cost_coeff = 1
 		}
 	}
 
@@ -50,9 +48,8 @@ technologies = {
 		ai_will_do = { factor = 10 }
 		research_speed_factor = 0.05
 		path = {
-			path = {
-				lead_to_tech = printing_press_fedorov
-			}
+			lead_to_tech = printing_press_fedorov
+			research_cost_coeff = 1
 		}
 	}
 
@@ -69,9 +66,8 @@ technologies = {
 		ai_will_do = { factor = 10 }
 		research_speed_factor = 0.15
 		path = {
-			path = {
-				lead_to_tech = manufactory_division_labor
-			}
+			lead_to_tech = manufactory_division_labor
+			research_cost_coeff = 1
 		}
 	}
 

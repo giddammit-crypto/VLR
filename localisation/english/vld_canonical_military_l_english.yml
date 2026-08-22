@@ -1,0 +1,26 @@
+﻿l_english:
+ # =====================================================================
+ # Canonical military chain (Equipment -> Sub-unit -> Tech -> GFX)
+ # Naval: Lodya (destroyer) -> Dromon (heavy cruiser)
+ # Siege: Scorpions -> Heavy Trebuchet
+ # =====================================================================
+
+ # --- Naval equipment ---
+ vld_lodya_hull:0 "Lodya Hull (Archetype)"
+ vld_lodya_hull_desc:0 "Clinker-built Slavic longship hull for river and coastal warfare."
+ vld_dromon_hull:0 "Dromon Hull (Archetype)"
+ vld_dromon_hull_desc:0 "Lateen-rigged Byzantine warship hull with fighting castles and siphons."
+ vld_lodya_equipment_1:0 "Lodya / Strug Longship"
+ vld_lodya_equipment_1_desc:0 "Fast oared-and-sailed warship of the Eastern Slavs, crewed by roughly 80 rowers and marines."
+ vld_dromon_equipment_1:0 "Fire-Bearing Dromon"
+ vld_dromon_equipment_1_desc:0 "Heavy decked galley with Greek-fire siphons, marines and a catapult battery."
+
+ # --- Naval technologies ---
+ vld_tech_slavic_longship_880:0 "Slavic Longships (Lodyi)"
+ vld_tech_slavic_longship_880_desc:0 "Seaworthy clinker longships traversing the Volkhov, Dnieper and Black Sea routes."
+ vld_tech_byz_dromon_1050:0 "Byzantine Dromons"
+ vld_tech_byz_dromon_1050_desc:0 "Adoption of Imperial dromon designs with siphons and lateen sails for the princely fleet."
+
+ # --- Siege / artillery technologies ---
+ vld_tech_scorpions_880:0 "Torsion Scorpions"
+ vld_tech_scorpions_880_desc:0 "Compact bolt-shooting catapults deployed as field and siege artillery."
