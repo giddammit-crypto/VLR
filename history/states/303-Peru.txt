@@ -1,4 +1,4 @@
-
+﻿
 state = {
 	id = 303
 	name = "STATE_303" # Lima
@@ -12,8 +12,8 @@ state = {
 
 	history = {
 
-		owner = PRU
-		add_core_of = PRU
+		owner = PRT
+		add_core_of = PRT
 
 		buildings = {
 			infrastructure = 2

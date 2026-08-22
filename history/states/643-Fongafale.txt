@@ -1,4 +1,4 @@
-
+﻿
 state={
 	id=643
 	name="STATE_643"
@@ -6,8 +6,8 @@ state={
 	state_category = tiny_island
 
 	history={
-		owner = WES
-		add_core_of = WES
+		owner = WSX
+		add_core_of = WSX
 		
 		buildings = {
 			infrastructure = 2

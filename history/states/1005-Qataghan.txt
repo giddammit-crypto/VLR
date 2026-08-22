@@ -12,8 +12,8 @@ state={
 		7519 10781 10826 12314 12653 
 	}
 	history={
-		owner = TAH
-		add_core_of = TAH
+		owner = SMN
+		add_core_of = SMN
 		
 		
 		victory_points = {

@@ -1,4 +1,4 @@
-state={
+﻿state={
 	id=126
 	name="STATE_126"
 	manpower=9824296
@@ -6,8 +6,8 @@ state={
 	state_category = megalopolis
 
 	history={
-		owner = WES
-		add_core_of = WES
+		owner = WSX
+		add_core_of = WSX
 		victory_points = {
 			6103 50 
 		}

@@ -1,4 +1,4 @@
-state={
+﻿state={
 	id=659
 	name="STATE_659"
 	provinces={
@@ -10,8 +10,8 @@ state={
 	local_supplies=0.000
 
 	history = {
-		owner = WES
-		add_core_of = WES
+		owner = WSX
+		add_core_of = WSX
 		
 		
 		buildings = {

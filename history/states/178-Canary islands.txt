@@ -1,4 +1,4 @@
-
+﻿
 state={
 	id=178
 	name="STATE_178"
@@ -7,8 +7,8 @@ state={
 	state_category = small_island
 
 	history={
-		owner = COR
-		add_core_of = COR
+		owner = KRD
+		add_core_of = KRD
 		victory_points = {
 			13071 1
 		}

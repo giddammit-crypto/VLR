@@ -1,4 +1,4 @@
-
+﻿
 state={
 	id=783
 	name="STATE_783" # Sidi Ifni
@@ -11,8 +11,8 @@ state={
 			12857 1
 		}
 
-		owner = COR
-		add_core_of = COR
+		owner = KRD
+		add_core_of = KRD
 		
 		buildings = {
 			infrastructure = 1

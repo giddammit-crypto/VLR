@@ -1,4 +1,4 @@
-state={
+﻿state={
 	id=697
 	name="STATE_697"
 	manpower = 211600
@@ -6,8 +6,8 @@ state={
 	state_category = small_island
 
 	history={
-		owner = COR
-		add_core_of = COR
+		owner = KRD
+		add_core_of = KRD
 		victory_points = {
 			3118 1
 		}

@@ -1,4 +1,4 @@
-state=
+﻿state=
 {
 	id=422
 	name="STATE_422"
@@ -12,8 +12,8 @@ state=
 
 	history={
 		
-		owner = WES
-		add_core_of = WES
+		owner = WSX
+		add_core_of = WSX
 		victory_points = {
 			10201 3 
 		}

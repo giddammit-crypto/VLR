@@ -1,4 +1,4 @@
-spriteTypes = {
+﻿spriteTypes = {
 	spriteType = {
 		name = "GFX_portrait_VLD_oleg"
 		texturefile = "gfx/leaders/VLD/portrait_VLD_oleg.dds"
@@ -24,8 +24,8 @@ spriteTypes = {
 		texturefile = "gfx/leaders/SEV/portrait_SEV_svyatoslav.dds"
 	}
 	spriteType = {
-		name = "GFX_portrait_WES_alfred"
-		texturefile = "gfx/leaders/WES/portrait_WES_alfred.dds"
+		name = "GFX_portrait_WSX_alfred"
+		texturefile = "gfx/leaders/WSX/portrait_WSX_alfred.dds"
 	}
 	spriteType = {
 		name = "GFX_portrait_DNL_guthrum"
@@ -40,8 +40,8 @@ spriteTypes = {
 		texturefile = "gfx/leaders/ABB/portrait_ABB_mutamid.dds"
 	}
 	spriteType = {
-		name = "GFX_portrait_PAP_john8"
-		texturefile = "gfx/leaders/PAP/portrait_PAP_john8.dds"
+		name = "GFX_portrait_PPS_john8"
+		texturefile = "gfx/leaders/PPS/portrait_PPS_john8.dds"
 	}
 	spriteType = {
 		name = "GFX_portrait_ASU_alfonso"
@@ -76,20 +76,20 @@ spriteTypes = {
 		texturefile = "gfx/leaders/PCH/portrait_PCH_kurkut.dds"
 	}
 	spriteType = {
-		name = "GFX_portrait_COR_muhammad"
-		texturefile = "gfx/leaders/COR/portrait_COR_muhammad.dds"
+		name = "GFX_portrait_KRD_muhammad"
+		texturefile = "gfx/leaders/KRD/portrait_KRD_muhammad.dds"
 	}
 	spriteType = {
 		name = "GFX_portrait_VBG_almysh"
 		texturefile = "gfx/leaders/VBG/portrait_VBG_almysh.dds"
 	}
 	spriteType = {
-		name = "GFX_portrait_VEN_orso"
-		texturefile = "gfx/leaders/VEN/portrait_VEN_orso.dds"
+		name = "GFX_portrait_VNC_orso"
+		texturefile = "gfx/leaders/VNC/portrait_VNC_orso.dds"
 	}
 	spriteType = {
-		name = "GFX_portrait_TAH_nasr"
-		texturefile = "gfx/leaders/TAH/portrait_TAH_nasr.dds"
+		name = "GFX_portrait_SMN_nasr"
+		texturefile = "gfx/leaders/SMN/portrait_SMN_nasr.dds"
 	}
 	spriteType = {
 		name = "GFX_portrait_TNG_xizong"
@@ -132,8 +132,8 @@ spriteTypes = {
 		texturefile = "gfx/leaders/SCO/portrait_SCO_eochaid.dds"
 	}
 	spriteType = {
-		name = "GFX_portrait_EST_elder"
-		texturefile = "gfx/leaders/EST/portrait_EST_elder.dds"
+		name = "GFX_portrait_ETB_elder"
+		texturefile = "gfx/leaders/ETB/portrait_ETB_elder.dds"
 	}
 	spriteType = {
 		name = "GFX_portrait_PRM_kudym"

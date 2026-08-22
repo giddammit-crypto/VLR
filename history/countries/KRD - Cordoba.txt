@@ -9,26 +9,28 @@ set_technology = {
 	vld_tech_monoxyle = 1
 	vld_tech_bloomery_iron = 1
 	vld_tech_siege_ram = 1
+	vld_tech_chainmail = 1
+	vld_tech_watermill = 1
 }
 
 set_politics = {
 	ruling_party = neutrality
-	last_election = "1936.1.1"
+	last_election = "880.1.1"
 	election_frequency = 48
 	elections_allowed = no
 }
 
 set_popularities = {
 	neutrality = 85
-	democratic = 5
-	fascism = 10
+	democratic = 10
+	fascism = 5
 	communism = 0
 }
 
 create_country_leader = {
-	name = "Эмир Абд ар-Рахман"
-	desc = "Правитель Кордовского Эмирата."
-	picture = "GFX_portrait_VLD_theorist_radomir"
-	expire = "1960.1.1"
+	name = "Эмир Мухаммад I"
+	desc = "Омейядский эмир Кордовы, 852–886."
+	picture = "GFX_portrait_KRD_muhammad"
+	expire = "920.1.1"
 	ideology = despotism
 }

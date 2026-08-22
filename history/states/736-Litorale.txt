@@ -8,8 +8,8 @@ state = {
 		victory_points = {
 			6626 3
 		}
-		owner = VEN
-		add_core_of = VEN
+		owner = VNC
+		add_core_of = VNC
 		
 		
 		

@@ -1,11 +1,11 @@
-state={
+﻿state={
 	id=896
 	name="STATE_896"
 	manpower = 188600
 	state_category = pastoral
 	history={
-		owner = COR
-		add_core_of = COR
+		owner = KRD
+		add_core_of = KRD
 		buildings = {
 			infrastructure = 2
 

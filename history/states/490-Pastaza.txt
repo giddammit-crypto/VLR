@@ -1,4 +1,4 @@
-
+﻿
 state = {
 	id = 490
 	name = "STATE_490"
@@ -7,7 +7,7 @@ state = {
 	state_category = pastoral
 
 	history = {
-		owner = ECU #Used to be PRU but should become theirs through the Peruvian-Ecuadorian War
+		owner = ECU #Used to be PRT but should become theirs through the Peruvian-Ecuadorian War
 		buildings = {
 			infrastructure = 2
 			industrial_complex = 1
@@ -18,7 +18,7 @@ state = {
 			13289 2
 		}
 
-		add_core_of = PRU
+		add_core_of = PRT
 		add_core_of = ECU
 	}
 

@@ -1,10 +1,10 @@
-state={
+﻿state={
 	id=794
 	name="STATE_794"
 
 	history={
-		owner = COR
-		add_core_of = COR
+		owner = KRD
+		add_core_of = KRD
 		victory_points = {
 			3954 1 
 		}

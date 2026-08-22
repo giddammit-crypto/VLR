@@ -1,4 +1,4 @@
-state={
+﻿state={
 	id=1006
 	name="STATE_1006"
 	manpower = 949599
@@ -7,8 +7,8 @@ state={
 		5082 12831 
 	}
 	history={
-		owner = TAH
-		add_core_of = TAH
+		owner = SMN
+		add_core_of = SMN
 		buildings = {
 			infrastructure = 1 
 		}

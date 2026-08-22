@@ -12,8 +12,8 @@ state={
 		7448 7584 10896 12248 12877 
 	}
 	history={
-		owner = TAH
-		add_core_of = TAH
+		owner = SMN
+		add_core_of = SMN
 		buildings = {
 			infrastructure = 1 
 		}

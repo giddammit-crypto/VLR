@@ -1,8 +1,8 @@
-veche_republic_behavior = {
+﻿veche_republic_behavior = {
 	enable = {
 		OR = {
 			tag = NOV
-			tag = VEN
+			tag = VNC
 		}
 	}
 	abort = {

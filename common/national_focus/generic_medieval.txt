@@ -45,6 +45,16 @@ focus_tree = {
 		modifier = { add = 1 tag = HRE }
 		modifier = { add = 1 tag = BYZ }
 		modifier = { add = 1 tag = KRD }
+		modifier = { add = 1 tag = WSX }
+		modifier = { add = 1 tag = SMN }
+		modifier = { add = 1 tag = VNC }
+		modifier = { add = 1 tag = PLB }
+		modifier = { add = 1 tag = PRT }
+		modifier = { add = 1 tag = ETB }
+		modifier = { add = 1 tag = PPS }
+		modifier = { add = 1 tag = SLL }
+		modifier = { add = 1 tag = RST }
+		modifier = { add = 1 tag = GLV }
 	}
 	default = no
 	reset_on_civilwar = no

@@ -1,4 +1,4 @@
-# 880 doctrines for the ten key realms
+﻿# 880 doctrines for the ten key realms
 
 vld_doctrine_unite_rus = {
 	enable = { tag = VLD }
@@ -50,7 +50,7 @@ abb_doctrine_caliphate = {
 	enable = { tag = ABB }
 	abort = { always = no }
 	ai_strategy = { type = antagonize id = BYZ value = 80 }
-	ai_strategy = { type = contain id = COR value = 20 }
+	ai_strategy = { type = contain id = KRD value = 20 }
 	ai_strategy = { type = building_target id = industrial_complex value = 40 }
 }
 
@@ -73,7 +73,7 @@ pch_doctrine_raid = {
 }
 
 wes_doctrine_burhs = {
-	enable = { tag = WES }
+	enable = { tag = WSX }
 	abort = { always = no }
 	ai_strategy = { type = antagonize id = DNL value = 120 }
 	ai_strategy = { type = conquer id = DNL value = 80 }
@@ -83,7 +83,7 @@ wes_doctrine_burhs = {
 asu_doctrine_reconquista = {
 	enable = { tag = ASU }
 	abort = { always = no }
-	ai_strategy = { type = antagonize id = COR value = 120 }
-	ai_strategy = { type = conquer id = COR value = 70 }
+	ai_strategy = { type = antagonize id = KRD value = 120 }
+	ai_strategy = { type = conquer id = KRD value = 70 }
 	ai_strategy = { type = building_target id = bunker value = 40 }
 }

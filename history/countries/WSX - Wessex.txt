@@ -1,4 +1,4 @@
-capital = 160
+﻿capital = 123
 
 set_technology = {
 	vld_tech_weapons_880 = 1
@@ -9,26 +9,28 @@ set_technology = {
 	vld_tech_monoxyle = 1
 	vld_tech_bloomery_iron = 1
 	vld_tech_siege_ram = 1
+	vld_tech_chainmail = 1
+	vld_tech_watermill = 1
 }
 
 set_politics = {
-	ruling_party = democratic
+	ruling_party = neutrality
 	last_election = "880.1.1"
 	election_frequency = 48
-	elections_allowed = yes
+	elections_allowed = no
 }
 
 set_popularities = {
-	democratic = 75
-	neutrality = 25
-	fascism = 0
+	neutrality = 85
+	democratic = 10
+	fascism = 5
 	communism = 0
 }
 
 create_country_leader = {
-	name = "Дож Орсо I Партечипацио"
-	desc = "Дож Венеции, 864–881."
-	picture = "GFX_portrait_VEN_orso"
+	name = "Король Альфред Великий"
+	desc = "Король Уэссекса, 871–899."
+	picture = "GFX_portrait_WSX_alfred"
 	expire = "920.1.1"
 	ideology = despotism
 }

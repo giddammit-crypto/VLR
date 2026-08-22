@@ -1,4 +1,4 @@
-state={
+﻿state={
 	id=699
 	name="STATE_699"
 	manpower = 21056
@@ -6,8 +6,8 @@ state={
 	state_category = wasteland
 
 	history={
-		owner = COR
-		add_core_of = COR
+		owner = KRD
+		add_core_of = KRD
 		
 		buildings = {
 			infrastructure = 1

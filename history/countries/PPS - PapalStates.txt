@@ -1,4 +1,4 @@
-capital = 123
+﻿capital = 2
 
 set_technology = {
 	vld_tech_weapons_880 = 1
@@ -28,9 +28,9 @@ set_popularities = {
 }
 
 create_country_leader = {
-	name = "Король Альфред Великий"
-	desc = "Король Уэссекса, 871–899."
-	picture = "GFX_portrait_WES_alfred"
+	name = "Папа Иоанн VIII"
+	desc = "Епископ Рима, 872–882."
+	picture = "GFX_portrait_PPS_john8"
 	expire = "920.1.1"
 	ideology = despotism
 }

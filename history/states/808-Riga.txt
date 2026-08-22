@@ -1,4 +1,4 @@
-
+﻿
 state={
 	id=808
 	name="STATE_808"
@@ -7,8 +7,8 @@ state={
 	}
 
 	history={
-		owner = EST
-		add_core_of = EST
+		owner = ETB
+		add_core_of = ETB
 		victory_points = {
 			9340 5 
 		}

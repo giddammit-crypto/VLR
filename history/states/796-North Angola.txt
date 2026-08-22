@@ -1,9 +1,9 @@
-state={
+﻿state={
 	id=796
 	name="STATE_796"
 	history={
-		owner = COR
-		add_core_of = COR
+		owner = KRD
+		add_core_of = KRD
 		buildings = {
 			infrastructure = 1
 			2115 = {

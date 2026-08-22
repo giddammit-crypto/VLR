@@ -10,8 +10,8 @@ state= {
 
 	history=
 	{
-		owner = VEN
-		add_core_of = VEN
+		owner = VNC
+		add_core_of = VNC
 		
 		victory_points = {
 			11984 5
