@@ -1,4 +1,4 @@
-spriteTypes = {
+﻿spriteTypes = {
 	# Original Leaders
 	spriteType = {
 		name = "GFX_portrait_VLD_andrey_bogolyubsky"
@@ -15,22 +15,6 @@ spriteTypes = {
 	spriteType = {
 		name = "GFX_idea_portrait_VLD_posadnik_suzdal"
 		texturefile = "gfx/leaders/VLD/idea_portrait_VLD_posadnik_suzdal.dds"
-	}
-	spriteType = {
-		name = "GFX_portrait_VLD_commissar_marfa"
-		texturefile = "gfx/leaders/VLD/portrait_VLD_commissar_marfa.dds"
-	}
-	spriteType = {
-		name = "GFX_idea_portrait_VLD_commissar_marfa"
-		texturefile = "gfx/leaders/VLD/idea_portrait_VLD_commissar_marfa.dds"
-	}
-	spriteType = {
-		name = "GFX_portrait_VLD_oprichnik_malyuta"
-		texturefile = "gfx/leaders/VLD/portrait_VLD_oprichnik_malyuta.dds"
-	}
-	spriteType = {
-		name = "GFX_idea_portrait_VLD_oprichnik_malyuta"
-		texturefile = "gfx/leaders/VLD/idea_portrait_VLD_oprichnik_malyuta.dds"
 	}
 	spriteType = {
 		name = "GFX_portrait_VLD_voivode_kovrov"
@@ -55,22 +39,6 @@ spriteTypes = {
 	spriteType = {
 		name = "GFX_idea_portrait_VLD_general_armor"
 		texturefile = "gfx/leaders/VLD/idea_portrait_VLD_general_armor.dds"
-	}
-	spriteType = {
-		name = "GFX_portrait_VLD_admiral_ermolay"
-		texturefile = "gfx/leaders/VLD/portrait_VLD_admiral_ermolay.dds"
-	}
-	spriteType = {
-		name = "GFX_idea_portrait_VLD_admiral_ermolay"
-		texturefile = "gfx/leaders/VLD/idea_portrait_VLD_admiral_ermolay.dds"
-	}
-	spriteType = {
-		name = "GFX_portrait_VLD_air_sokol"
-		texturefile = "gfx/leaders/VLD/portrait_VLD_air_sokol.dds"
-	}
-	spriteType = {
-		name = "GFX_idea_portrait_VLD_air_sokol"
-		texturefile = "gfx/leaders/VLD/idea_portrait_VLD_air_sokol.dds"
 	}
 
 	# New Ministers & Boyars
@@ -174,38 +142,6 @@ spriteTypes = {
 	}
 
 	# New Air & Naval
-	spriteType = {
-		name = "GFX_portrait_VLD_stepan_kostromskoy"
-		texturefile = "gfx/leaders/VLD/portrait_VLD_air_sokol.dds"
-	}
-	spriteType = {
-		name = "GFX_idea_portrait_VLD_stepan_kostromskoy"
-		texturefile = "gfx/leaders/VLD/idea_portrait_VLD_air_sokol.dds"
-	}
-	spriteType = {
-		name = "GFX_portrait_VLD_mikhail_tulsky"
-		texturefile = "gfx/leaders/VLD/portrait_VLD_scout_vanka.dds"
-	}
-	spriteType = {
-		name = "GFX_idea_portrait_VLD_mikhail_tulsky"
-		texturefile = "gfx/leaders/VLD/idea_portrait_VLD_scout_vanka.dds"
-	}
-	spriteType = {
-		name = "GFX_portrait_VLD_alexey_pereslavsky"
-		texturefile = "gfx/leaders/VLD/portrait_VLD_admiral_ermolay.dds"
-	}
-	spriteType = {
-		name = "GFX_idea_portrait_VLD_alexey_pereslavsky"
-		texturefile = "gfx/leaders/VLD/idea_portrait_VLD_admiral_ermolay.dds"
-	}
-	spriteType = {
-		name = "GFX_portrait_VLD_matvey_volkov"
-		texturefile = "gfx/leaders/VLD/portrait_VLD_sniper_ilya.dds"
-	}
-	spriteType = {
-		name = "GFX_idea_portrait_VLD_matvey_volkov"
-		texturefile = "gfx/leaders/VLD/idea_portrait_VLD_sniper_ilya.dds"
-	}
 
 	# Tank manufacturer (referenced as VLD_designer_kolesov)
 	spriteType = {

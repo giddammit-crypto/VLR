@@ -1,4 +1,4 @@
-capital = 253
+﻿capital = 253
 
 # OOB
 oob = "VLD_1936"
@@ -42,8 +42,6 @@ recruit_character = VLD_oleg_veshchiy
 recruit_character = VLD_andrey_bogolyubsky
 recruit_character = VLD_rostislav_vladimirsky
 recruit_character = VLD_posadnik_suzdal
-recruit_character = VLD_commissar_marfa
-recruit_character = VLD_oprichnik_malyuta
 recruit_character = VLD_artyom_shcherbatov
 recruit_character = VLD_sergey_suzdaltsev
 recruit_character = VLD_dmitry_volzhsky
@@ -58,9 +56,3 @@ recruit_character = VLD_mikhail_klyazminsky
 recruit_character = VLD_vasily_lebedev
 recruit_character = VLD_general_infantry
 recruit_character = VLD_general_armor
-recruit_character = VLD_stepan_kostromskoy
-recruit_character = VLD_mikhail_tulsky
-recruit_character = VLD_air_sokol
-recruit_character = VLD_alexey_pereslavsky
-recruit_character = VLD_matvey_volkov
-recruit_character = VLD_admiral_ermolay
