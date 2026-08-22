@@ -27,7 +27,7 @@ technologies = {
 
 		artillery = {
 
-			attack = 0.15
+			soft_attack = 0.15
 
 		}
 
@@ -52,7 +52,7 @@ technologies = {
 
 		artillery = {
 
-			attack = 0.15
+			soft_attack = 0.15
 
 		}
 
@@ -100,7 +100,7 @@ technologies = {
 
 		artillery = {
 
-			attack = 0.25
+			soft_attack = 0.25
 
 			ap_attack = 0.10
 
@@ -123,7 +123,7 @@ technologies = {
 
 		artillery = {
 
-			attack = 0.30
+			soft_attack = 0.30
 
 			breakthrough = 0.15
 

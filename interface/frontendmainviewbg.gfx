@@ -1,10 +1,15 @@
 spriteTypes = {
-	spriteType = {
+	# Главный фон главного меню. corneredTileSpriteType с borderSize = 0
+	# растягивает текстуру на весь контейнер frontendmainviewbg (фикс чёрных
+	# полос). Параметры повторяют ванильный interface/frontendmainviewbg.gfx,
+	# но указывают на текстуру мода. size совпадает с нативным разрешением
+	# 1920x1080 (16:9), чтобы не было вертикального искажения.
+	corneredTileSpriteType = {
 		name = "GFX_frontend_bg"
 		texturefile = "gfx/interface/vld_frontend_bg.dds"
-	}
-	spriteType = {
-		name = "GFX_frontend_bg_basic"
-		texturefile = "gfx/interface/vld_frontend_bg.dds"
+		borderSize = { x = 0 y = 0 }
+		size = { x = 1920 y = 1080 }
+		tilingCenter = no
+		effectFile = "gfx/FX/buttonstate_nodowneffect.lua"
 	}
 }

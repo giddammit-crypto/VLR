@@ -28,7 +28,7 @@ technologies = {
 			artillery
 		}
 		ai_will_do = { factor = 10 }
-		artillery_attack_factor = 0.15
+		artillery = { soft_attack = 0.15 }
 		path = {
 			leads_to_tech = siege_trebuchet
 			research_cost_coeff = 1
@@ -46,7 +46,7 @@ technologies = {
 			artillery
 		}
 		ai_will_do = { factor = 10 }
-		artillery_attack_factor = 0.25
+		artillery = { soft_attack = 0.25 }
 		path = {
 			leads_to_tech = early_bombards
 			research_cost_coeff = 1
@@ -64,7 +64,7 @@ technologies = {
 			artillery
 		}
 		ai_will_do = { factor = 10 }
-		artillery_attack_factor = 0.35
+		artillery = { soft_attack = 0.35 }
 		path = {
 			leads_to_tech = field_bronze_artillery
 			research_cost_coeff = 1
@@ -82,7 +82,7 @@ technologies = {
 			artillery
 		}
 		ai_will_do = { factor = 10 }
-		artillery_attack_factor = 0.40
-		artillery_defence_factor = 0.20
+		artillery = { soft_attack = 0.40 }
+		artillery = { defense = 0.20 }
 	}
 }

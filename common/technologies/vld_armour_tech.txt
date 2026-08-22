@@ -53,7 +53,7 @@ technologies = {
 		ai_will_do = { factor = 10 }
 
 
-		armor = {
+		category_all_armor = {
 
 			armor_value = 0.05
 
@@ -83,9 +83,9 @@ technologies = {
 		ai_will_do = { factor = 8 }
 
 
-		armor = {
+		category_all_armor = {
 
-			attack = 0.10
+			soft_attack = 0.10
 
 			defense = 0.10
 
@@ -112,7 +112,7 @@ technologies = {
 		ai_will_do = { factor = 6 }
 
 
-		armor = {
+		category_all_armor = {
 
 			armor_value = 0.10
 

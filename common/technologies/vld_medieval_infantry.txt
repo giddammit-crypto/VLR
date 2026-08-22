@@ -101,7 +101,7 @@ technologies = {
 
 		infantry = {
 
-			attack = 0.15
+			soft_attack = 0.15
 
 			ap_attack = 0.10
 

@@ -1,7 +1,7 @@
 technologies = {
 	# =====================================================================
 	# ВЕТКА ПЕХОТНОГО ОРУЖИЯ (880 -> 950 -> 1050)
-	# Бонусы характеристик — строго через equipment_bonus.
+	# Бонусы характеристик — строго через прямые блоки саб-юнитов (infantry).
 	# =====================================================================
 
 	vld_tech_spears_880 = {
@@ -22,11 +22,9 @@ technologies = {
 			infantry_weapons
 		}
 		ai_will_do = { factor = 20 }
-		equipment_bonus = {
-			vld_melee_weapons_1 = {
-				soft_attack = 0.05
-				defense = 0.05
-			}
+		infantry = {
+			soft_attack = 0.05
+			defense = 0.05
 		}
 	}
 
@@ -48,11 +46,9 @@ technologies = {
 			infantry_weapons
 		}
 		ai_will_do = { factor = 15 }
-		equipment_bonus = {
-			vld_melee_weapons_2 = {
-				soft_attack = 0.10
-				breakthrough = 0.05
-			}
+		infantry = {
+			soft_attack = 0.10
+			breakthrough = 0.05
 		}
 	}
 
@@ -67,11 +63,9 @@ technologies = {
 			infantry_weapons
 		}
 		ai_will_do = { factor = 12 }
-		equipment_bonus = {
-			vld_melee_weapons_2 = {
-				hard_attack = 0.10
-				ap_attack = 0.15
-			}
+		infantry = {
+			hard_attack = 0.10
+			ap_attack = 0.15
 		}
 	}
 }

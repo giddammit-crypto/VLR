@@ -58,6 +58,8 @@ ideologies = {
 			falangism = {}
 			rexism = {}
 			emperor_fascism = {}
+			japan_militarism_ideology = {}
+			populism = {}
 		}
 		dynamic_faction_names = {
 			"FACTION_NAME_FASCIST_1"
@@ -84,6 +86,7 @@ ideologies = {
 			stalinism = {}
 			anti_revisionism = {}
 			anarchist_communism = {}
+			buddhist_socialism = {}
 		}
 		dynamic_faction_names = {
 			"FACTION_NAME_COMMUNIST_1"

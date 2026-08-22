@@ -10,7 +10,8 @@ technologies = {
 			naval_equipment
 		}
 		ai_will_do = { factor = 10 }
-		navy_speed_factor = 0.10
+		destroyer = { naval_speed = 0.10 }
+		heavy_cruiser = { naval_speed = 0.10 }
 		path = {
 			leads_to_tech = byzantine_dromon
 			research_cost_coeff = 1
@@ -64,7 +65,7 @@ technologies = {
 			naval_equipment
 		}
 		ai_will_do = { factor = 10 }
-		navy_capital_attack_factor = 0.20
+		heavy_cruiser = { hg_attack = 0.20 }
 		path = {
 			leads_to_tech = great_cogg_nef
 			research_cost_coeff = 1
@@ -82,7 +83,7 @@ technologies = {
 			naval_equipment
 		}
 		ai_will_do = { factor = 10 }
-		navy_capital_defence_factor = 0.25
+		heavy_cruiser = { armor_value = 0.25 }
 		path = {
 			leads_to_tech = carrack_galleon
 			research_cost_coeff = 1
@@ -100,7 +101,7 @@ technologies = {
 			naval_equipment
 		}
 		ai_will_do = { factor = 10 }
-		navy_capital_attack_factor = 0.35
-		navy_capital_defence_factor = 0.35
+		heavy_cruiser = { hg_attack = 0.35 }
+		heavy_cruiser = { armor_value = 0.35 }
 	}
 }

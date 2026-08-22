@@ -3,7 +3,7 @@ technologies = {
 	# ВЕТКА ВОЗДУШНОЙ / ОСАДНОЙ РАЗВЕДКИ (air_techs_folder)
 	# 880: Голуби-связные (fighter) -> 950: Греческий огонь (CAS) -> 1150: Требушет (strat)
 	# Связи — path = { leads_to_tech = ... }.
-	# Боевые/разведывательные бонусы вынесены в equipment_bonus.
+	# Боевые/разведывательные бонусы вынесены в прямые блоки саб-юнитов (fighter/cas).
 	# =====================================================================
 
 	vld_tech_scout_pigeons_880 = {
@@ -24,10 +24,8 @@ technologies = {
 			air_equipment
 		}
 		ai_will_do = { factor = 8 }
-		equipment_bonus = {
-			vld_scout_pigeons_1 = {
-				air_defence = 0.05
-			}
+		fighter = {
+			air_defence = 0.05
 		}
 	}
 
@@ -49,10 +47,8 @@ technologies = {
 			air_equipment
 		}
 		ai_will_do = { factor = 7 }
-		equipment_bonus = {
-			vld_greek_fire_equipment_1 = {
-				air_ground_attack = 0.10
-			}
+		cas = {
+			air_ground_attack = 0.10
 		}
 	}
 
@@ -70,10 +66,8 @@ technologies = {
 			air_equipment
 		}
 		ai_will_do = { factor = 6 }
-		equipment_bonus = {
-			vld_trebuchet_equipment_1 = {
-				strategic_bombing = 0.15
-			}
+		cas = {
+			strategic_bombing = 0.15
 		}
 	}
 }

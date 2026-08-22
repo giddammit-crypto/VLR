@@ -1,11 +1,17 @@
 music = {
-	song = "vld_track_theme_d2"
-	chance = {
-		factor = 4
-		modifier = {
-			factor = 5
-			tag = VLD
-			has_war = no
+	station = {
+		name = "vld_main_theme"
+	}
+
+	song = {
+		name = "vld_track_theme_d2"
+		chance = {
+			factor = 4
+			modifier = {
+				factor = 5
+				tag = VLD
+				has_war = no
+			}
 		}
 	}
 }
