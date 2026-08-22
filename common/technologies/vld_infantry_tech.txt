@@ -15,7 +15,7 @@ technologies = {
 			position = { x = 0 y = 0 }
 		}
 		path = {
-			lead_to_tech = vld_tech_swords_950
+			leads_to_tech = vld_tech_swords_950
 			research_cost_coeff = 1
 		}
 		categories = {
@@ -34,18 +34,14 @@ technologies = {
 		enable_equipments = {
 			vld_melee_weapons_2
 		}
-		prerequisites = {
-			vld_tech_spears_880 = yes
-		}
 		research_cost = 1.2
 		start_year = 950
-		ahead_reduction_cost_factor = 0
 		folder = {
 			name = infantry_folder
 			position = { x = 0 y = 2 }
 		}
 		path = {
-			lead_to_tech = vld_tech_crossbow_1050
+			leads_to_tech = vld_tech_crossbow_1050
 			research_cost_coeff = 1
 		}
 		categories = {
@@ -61,9 +57,6 @@ technologies = {
 	}
 
 	vld_tech_crossbow_1050 = {
-		prerequisites = {
-			vld_tech_swords_950 = yes
-		}
 		research_cost = 1.5
 		start_year = 1050
 		folder = {

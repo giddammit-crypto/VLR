@@ -18,7 +18,7 @@ technologies = {
 		ai_will_do = { factor = 10 }
 		enemy_army_bonus_air_superiority_factor = -0.10
 		path = {
-			lead_to_tech = carrier_pigeons_couriers
+			leads_to_tech = carrier_pigeons_couriers
 			research_cost_coeff = 1
 		}
 	}
@@ -36,7 +36,7 @@ technologies = {
 		ai_will_do = { factor = 10 }
 		army_speed_factor = 0.05
 		path = {
-			lead_to_tech = earthen_ramparts_palisades
+			leads_to_tech = earthen_ramparts_palisades
 			research_cost_coeff = 1
 		}
 	}
@@ -54,7 +54,7 @@ technologies = {
 		ai_will_do = { factor = 10 }
 		production_speed_bunker_factor = 0.15
 		path = {
-			lead_to_tech = white_stone_citadels
+			leads_to_tech = white_stone_citadels
 			research_cost_coeff = 1
 		}
 	}
@@ -73,7 +73,7 @@ technologies = {
 		production_speed_bunker_factor = 0.25
 		land_reinforce_rate = 0.10
 		path = {
-			lead_to_tech = bastion_trace_italienne
+			leads_to_tech = bastion_trace_italienne
 			research_cost_coeff = 1
 		}
 	}

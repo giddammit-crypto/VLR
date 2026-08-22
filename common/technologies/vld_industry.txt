@@ -20,7 +20,7 @@ technologies = {
 		}
 
 		path = {
-			lead_to_tech = vld_tech_watermills_950
+			leads_to_tech = vld_tech_watermills_950
 			research_cost_coeff = 1
 		}
 
@@ -34,7 +34,6 @@ technologies = {
 
 	# 950 ГОД: Водяные мельницы и лесопилки
 	vld_tech_watermills_950 = {
-		prerequisites = { vld_tech_iron_smelting_880 = yes }
 		research_cost = 1.5
 		start_year = 950
 

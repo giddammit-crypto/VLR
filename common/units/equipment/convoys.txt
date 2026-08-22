@@ -1,25 +1,3 @@
+# Vanilla convoy archetype must not be replaced (NSB/MtG).
 equipments = {
-	convoy = {
-		year = 880
-		is_archetype = yes
-		is_buildable = no
-		picture = archetype_convoy
-		type = convoy
-		group_by = archetype
-		interface_category = interface_category_sea
-		
-		max_strength = 20
-		reliability = 0.80
-		build_cost_ic = 10
-		resources = {
-			wood = 1
-		}
-	}
-
-	convoy_1 = {
-		year = 880
-		archetype = convoy
-		priority = 10
-		build_cost_ic = 10
-	}
 }

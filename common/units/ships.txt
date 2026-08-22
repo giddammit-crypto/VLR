@@ -1,177 +1,27 @@
 sub_units = {
-	# =====================================================================
-	# ВЛАДИМИРСКАЯ РУСЬ — ФЛОТСКИЕ ЮНИТЫ
-	# Все корабли вынесены из infantry.txt: type = { naval ... },
-	# group = ocean_active. Активны только славянские ладьи (destroyer)
-	# и византийские дромоны (heavy_cruiser); прочие классы — заглушки.
-	# =====================================================================
-
-	destroyer = {
-		sprite = naval_light
-		map_icon_category = ship
-		priority = 1
-		active = yes
-
-		type = {
-			naval
-			screen_ship
-		}
-
-		group = ocean_active
-
-		categories = {
-			category_screen
-			category_all_naval
-		}
-
-		need = {
-			vld_lodya_equipment_1 = 1
-		}
-
-		manpower = 80
-		critical_parts = { }
-		hit_profile = 25
-	}
-
-	light_cruiser = {
-		sprite = naval_light
-		map_icon_category = ship
-		priority = 2
-		active = no
-
-		type = {
-			naval
-			screen_ship
-		}
-
-		group = ocean_active
-
-		categories = {
-			category_screen
-			category_all_naval
-		}
-
-		manpower = 150
-		critical_parts = { }
-		hit_profile = 30
-	}
-
-	heavy_cruiser = {
-		sprite = naval_heavy
+	vld_lodya = {
+		sprite = destroyer
 		map_icon_category = ship
 		priority = 3
 		active = yes
-
-		type = {
-			naval
-			capital_ship
-		}
-
-		group = ocean_active
-
-		categories = {
-			category_capital_ship
-			category_all_naval
-		}
-
-		need = {
-			vld_dromon_equipment_1 = 1
-		}
-
-		manpower = 250
-		critical_parts = { }
-		hit_profile = 40
+		type = { screen_ship }
+		need = { vld_lodya_equipment_1 = 1 }
+		max_organisation = 30
+		supply_consumption = 0.01
+		critical_parts = { damaged_heavy_guns broken_propeller on_fire rudder_jammed }
+		critical_part_damage_chance_mult = 1
 	}
 
-	battleship = {
-		sprite = naval_heavy
-		map_icon_category = ship
-		priority = 4
-		active = no
-
-		type = {
-			naval
-			capital_ship
-		}
-
-		group = ocean_active
-
-		categories = {
-			category_capital_ship
-			category_all_naval
-		}
-
-		manpower = 500
-		critical_parts = { }
-		hit_profile = 80
-	}
-
-	battle_cruiser = {
-		sprite = naval_heavy
-		map_icon_category = ship
-		priority = 5
-		active = no
-
-		type = {
-			naval
-			capital_ship
-		}
-
-		group = ocean_active
-
-		categories = {
-			category_capital_ship
-			category_all_naval
-		}
-
-		manpower = 400
-		critical_parts = { }
-		hit_profile = 70
-	}
-
-	carrier = {
-		sprite = carrier
+	vld_dromon = {
+		sprite = heavy_cruiser
 		map_icon_category = ship
 		priority = 6
-		active = no
-
-		type = {
-			naval
-			carrier
-		}
-
-		group = ocean_active
-
-		categories = {
-			category_carrier
-			category_all_naval
-		}
-
-		manpower = 600
-		critical_parts = { }
-		hit_profile = 100
-	}
-
-	submarine = {
-		sprite = submarine
-		map_icon_category = uboat
-		priority = 7
-		active = no
-
-		type = {
-			naval
-			submarine
-		}
-
-		group = ocean_active
-
-		categories = {
-			category_submarine
-			category_all_naval
-		}
-
-		manpower = 100
-		critical_parts = { }
-		hit_profile = 12
+		active = yes
+		type = { capital_ship }
+		need = { vld_dromon_equipment_1 = 1 }
+		max_organisation = 40
+		supply_consumption = 0.02
+		critical_parts = { damaged_heavy_guns broken_propeller on_fire rudder_jammed }
+		critical_part_damage_chance_mult = 1
 	}
 }
