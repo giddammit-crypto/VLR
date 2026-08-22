@@ -1,5 +1,4 @@
-﻿capital = 215
-
+capital = 382
 set_politics = {
 	ruling_party = neutrality
 	last_election = "880.1.1"
@@ -9,7 +8,7 @@ set_politics = {
 
 set_popularities = {
 	neutrality = 75
-	democratic = 15
+	democracy = 15
 	fascism = 10
 	communism = 0
 }
@@ -19,5 +18,5 @@ create_country_leader = {
 	desc = "Князь Полоцка."
 	picture = "GFX_portrait_PLK_rogvolod"
 	expire = "920.1.1"
-	ideology = despotism
+	ideology = neutrality
 }

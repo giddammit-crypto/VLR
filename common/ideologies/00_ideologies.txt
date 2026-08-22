@@ -1,6 +1,8 @@
 ideologies = {
 	neutrality = {
 		types = {
+			neutrality_ideology = {}
+			non_aligned = {}
 			centrism = {}
 			moderatism = {}
 			despotism = {}
@@ -26,7 +28,7 @@ ideologies = {
 		}
 	}
 
-	democratic = {
+	democracy = {
 		types = {
 			conservatism = {}
 			liberalism = {}

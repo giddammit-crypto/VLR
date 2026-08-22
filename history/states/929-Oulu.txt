@@ -1,5 +1,4 @@
-﻿state = {
-	owner = WLD
+state = {
 	id = 929
 	name = "STATE_929" #OULU
 	
@@ -10,7 +9,9 @@
 	resources = {
 	}
 
-	history = { }
+	history = {
+		owner = WLD
+	}
 
 
 	provinces = {

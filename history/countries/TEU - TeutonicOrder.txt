@@ -1,5 +1,4 @@
-﻿capital = 5
-
+capital = 3320
 set_politics = {
 	ruling_party = fascism
 	last_election = "1936.1.1"
@@ -10,14 +9,14 @@ set_politics = {
 set_popularities = {
 	fascism = 80
 	neutrality = 20
-	democratic = 0
+	democracy = 0
 	communism = 0
 }
 
 create_country_leader = {
 	name = "Герман фон Зальца"
 	desc = "Великий Магистр Тевтонского Ордена."
-	picture = "GFX_portrait_VLD_general_armor"
-	expire = "1960.1.1"
+	picture = "GFX_portrait_TEU_hermann"
+	expire = "920.1.1"
 	ideology = fascism_ideology
 }

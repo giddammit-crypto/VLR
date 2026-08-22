@@ -1,5 +1,4 @@
-﻿state={
-	owner = WLD
+state={
 	id=799
 	name="STATE_799"
 	provinces={
@@ -9,7 +8,9 @@
 	
 	state_category = enclave
 
-	history = { }
+	history = {
+		owner = WLD
+	}
 
 	local_supplies=0.0 
 }

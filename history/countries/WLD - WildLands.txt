@@ -1,6 +1,11 @@
-capital = 1
-
-oob = ""
+capital = 402
+create_country_leader = {
+	name = "Дух Тёмного Леса"
+	desc = "Неведомый хранитель диких земель и тёмных болот."
+	picture = "GFX_portrait_VLD_bear_mihail"
+	expire = "2100.1.1"
+	ideology = neutrality
+}
 
 set_politics = {
 	ruling_party = neutrality

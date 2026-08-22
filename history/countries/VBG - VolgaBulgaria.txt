@@ -1,5 +1,4 @@
-﻿capital = 249
-
+capital = 6338
 set_politics = {
 	ruling_party = neutrality
 	last_election = "880.1.1"
@@ -9,7 +8,7 @@ set_politics = {
 
 set_popularities = {
 	neutrality = 80
-	democratic = 10
+	democracy = 10
 	fascism = 10
 	communism = 0
 }
@@ -19,5 +18,5 @@ create_country_leader = {
 	desc = "Правитель Волжской Булгарии."
 	picture = "GFX_portrait_VBG_almysh"
 	expire = "920.1.1"
-	ideology = despotism
+	ideology = neutrality
 }

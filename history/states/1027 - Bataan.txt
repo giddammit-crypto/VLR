@@ -1,5 +1,4 @@
-﻿state = {
-	owner = WLD
+state = {
 
 	id = 1027
 	name = "STATE_1027" # Bataan
@@ -11,7 +10,9 @@
 	
 	state_category = town
 
-	history = { }
+	history = {
+		owner = WLD
+	}
 
 	provinces = {
 		1415 4423 7275 7351 10165 10280 12253

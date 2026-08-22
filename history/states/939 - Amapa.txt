@@ -1,13 +1,14 @@
-﻿
+
 state={
-	owner = WLD
 	id=939
 	name="STATE_939"
 	resources={
 		
 	}
 
-	history = { }
+	history = {
+		owner = WLD
+	}
 
 	provinces={
 		4980 13276 

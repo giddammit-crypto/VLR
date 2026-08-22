@@ -1,10 +1,11 @@
-﻿state = {
-	owner = WLD # Jan Mayen
+state = {
 	id = 914
 	name = "STATE_914"
 	manpower = 10
 	state_category = tiny_island
-	history = { }
+	history = {
+		owner = WLD
+	}
 
 
 	provinces = {

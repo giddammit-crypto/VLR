@@ -1,5 +1,4 @@
-﻿state = {
-	owner = WLD
+state = {
 	id = 926
 	name = "STATE_926" #TURKU AND PORI
 
@@ -7,7 +6,9 @@
 	
 	state_category = town
 	
-	history = { }
+	history = {
+		owner = WLD
+	}
 
 	provinces = {
 		32 169 3009 3083 3117 6066 9094 9194 13101 

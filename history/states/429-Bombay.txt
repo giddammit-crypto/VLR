@@ -1,4 +1,4 @@
-﻿
+
 state={
 	id=429
 	name="STATE_429" #Bombay
@@ -10,7 +10,7 @@ state={
 	}
 
 	history={
-		owner = GUR
+		owner = RST
 		add_core_of = GUR
 		
 		buildings = {

@@ -1,5 +1,4 @@
-﻿state={
-	owner = WLD
+state={
 	id=719
 	name="STATE_719" # Natal
 	manpower = 3962157
@@ -11,7 +10,9 @@
 	state_category = city
 
 
-	history = { }
+	history = {
+		owner = WLD
+	}
 
 	provinces={
 		1468 1494 1833 4556 4584 4696 7576 7900 8178 

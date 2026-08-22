@@ -1,5 +1,4 @@
-﻿state = {
-	owner = WLD
+state = {
 	id = 528
 	name = "STATE_528" # North Kyushu
 	manpower = 6046000 # was 9069000
@@ -11,7 +10,9 @@
 		coal = 15 # initial distribution
 	}
 
-	history = { }
+	history = {
+		owner = WLD
+	}
 
 	provinces = {
 		1025 1158 4027 4164 7110 9950 10011 10020 10092 11925 

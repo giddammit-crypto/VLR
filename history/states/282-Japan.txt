@@ -1,5 +1,4 @@
-﻿state = {
-	owner = WLD
+state = {
 	id = 282
 	name = "STATE_282" # Kanto
 	manpower = 15773000 # was 13773000
@@ -10,7 +9,9 @@
 		aluminium = 1 # was: 2
 	}
 
-	history = { }
+	history = {
+		owner = WLD
+	}
 
 	provinces = {
 		993 1097 1113 1182 4000 4100 4184 4188 7016 9998 11908 

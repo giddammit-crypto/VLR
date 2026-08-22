@@ -1,5 +1,4 @@
-﻿state = {
-	owner = WLD
+state = {
 
 	id = 1029
 	name = "STATE_1029"
@@ -11,7 +10,9 @@
 		tungsten = 10 #This number is made up and needs further research into. These resources should also be moved to correspond to the current Sangdong province in S Korea when split up
 	}
 
-	history = { }
+	history = {
+		owner = WLD
+	}
 
 	provinces = {
 		1148 4004 4103 7021 9936 11958 12011 11912 

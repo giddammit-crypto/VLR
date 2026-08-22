@@ -1,6 +1,5 @@
-﻿
+
 state={
-	owner = WLD
 	id=43
 	name="STATE_43" # Northern Hungary
 	manpower = 3750752
@@ -12,7 +11,9 @@ state={
 	
 	state_category = large_city
 
-	history = { }
+	history = {
+		owner = WLD
+	}
 
 	provinces={
 		684 716 3713 3731 6716 6751 9660 9690 11520 

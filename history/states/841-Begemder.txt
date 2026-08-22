@@ -1,5 +1,4 @@
-﻿state = {
-	owner = WLD
+state = {
 	id = 841 # Begemder
 	name = "STATE_841"
 	manpower = 1100000
@@ -8,7 +7,9 @@
 	
 	state_category = pastoral
 
-	history = { }
+	history = {
+		owner = WLD
+	}
 
 	provinces = {
  		1984 2040 13137 13241

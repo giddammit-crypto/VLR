@@ -1,5 +1,4 @@
-﻿state = {
-	owner = WLD
+state = {
 	id = 839 # Welega
 	name = "STATE_839"
 	manpower = 600000
@@ -8,7 +7,9 @@
 	
 	state_category = pastoral
 
-	history = { }
+	history = {
+		owner = WLD
+	}
 
 	provinces = {
  		2009 12856 13243

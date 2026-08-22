@@ -1,6 +1,5 @@
-﻿
+
 state={
-	owner = WLD
 	id=277
 	name="STATE_277"
 	manpower = 3424403
@@ -11,7 +10,9 @@ state={
 		steel=6 #was 2 before Mexican steel production was centralized to allow oil concessions
 	}
 	
-	history = { }
+	history = {
+		owner = WLD
+	}
 
 	provinces={
 		1965 2008 2011 7913 12755 

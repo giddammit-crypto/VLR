@@ -1,4 +1,4 @@
-﻿spriteTypes = {
+spriteTypes = {
 	spriteType = {
 		name = "GFX_portrait_VLD_oleg"
 		texturefile = "gfx/leaders/VLD/portrait_VLD_oleg.dds"
@@ -158,5 +158,69 @@
 	spriteType = {
 		name = "GFX_portrait_TBN_tsenpo"
 		texturefile = "gfx/leaders/TBN/portrait_TBN_tsenpo.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_CAS_alfonso"
+		texturefile = "gfx/leaders/CAS/portrait_CAS_alfonso.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_GLV_daniel"
+		texturefile = "gfx/leaders/GLV/portrait_GLV_daniel.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_HRV_branimir"
+		texturefile = "gfx/leaders/HRV/portrait_HRV_branimir.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_KHW_iraj"
+		texturefile = "gfx/leaders/KHW/portrait_KHW_iraj.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_KIM_kagan"
+		texturefile = "gfx/leaders/KIM/portrait_KIM_kagan.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_LIV_volkwin"
+		texturefile = "gfx/leaders/LIV/portrait_LIV_volkwin.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_NNZ_lunshun"
+		texturefile = "gfx/leaders/NNZ/portrait_NNZ_lunshun.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_PLB_narayanapala"
+		texturefile = "gfx/leaders/PLB/portrait_PLB_narayanapala.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_PRT_kriwe"
+		texturefile = "gfx/leaders/PRT/portrait_PRT_kriwe.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_RAD_radim"
+		texturefile = "gfx/leaders/RAD/portrait_RAD_radim.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_RST_krishna"
+		texturefile = "gfx/leaders/RST/portrait_RST_krishna.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_SIB_taibuga"
+		texturefile = "gfx/leaders/SIB/portrait_SIB_taibuga.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_SLL_hongan"
+		texturefile = "gfx/leaders/SLL/portrait_SLL_hongan.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_TEU_hermann"
+		texturefile = "gfx/leaders/TEU/portrait_TEU_hermann.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_TRK_konchak"
+		texturefile = "gfx/leaders/TRK/portrait_TRK_konchak.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_TUL_ahmad"
+		texturefile = "gfx/leaders/TUL/portrait_TUL_ahmad.dds"
 	}
 }

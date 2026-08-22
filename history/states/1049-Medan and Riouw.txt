@@ -1,5 +1,4 @@
-﻿state={
-	owner = WLD
+state={
 	id=1049
 	name="STATE_1049"
 	resources={
@@ -7,7 +6,9 @@
 		oil = 24 #was:12 #26-02-03: was:20
 	}
 
-	history = { }
+	history = {
+		owner = WLD
+	}
 
 	provinces={
 		1345 4364 1373 12212 1332 10225 12184 10209 1277 12168 7463 12302 7673 4652 7327 12113 13402

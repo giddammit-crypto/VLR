@@ -1,5 +1,4 @@
-﻿capital = 171
-
+capital = 9764
 set_politics = {
 	ruling_party = neutrality
 	last_election = "880.1.1"
@@ -10,7 +9,7 @@ set_politics = {
 set_popularities = {
 	neutrality = 85
 	fascism = 10
-	democratic = 5
+	democracy = 5
 	communism = 0
 }
 
@@ -19,5 +18,5 @@ create_country_leader = {
 	desc = "Король Астурии, 866–910."
 	picture = "GFX_portrait_ASU_alfonso"
 	expire = "920.1.1"
-	ideology = despotism
+	ideology = neutrality
 }

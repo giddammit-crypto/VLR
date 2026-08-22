@@ -1,7 +1,6 @@
-﻿capital = 134
-
+capital = 285
 set_politics = {
-	ruling_party = democratic
+	ruling_party = democracy
 	last_election = "880.1.1"
 	election_frequency = 48
 	elections_allowed = no
@@ -9,7 +8,7 @@ set_politics = {
 
 set_popularities = {
 	neutrality = 85
-	democratic = 10
+	democracy = 10
 	fascism = 5
 	communism = 0
 }

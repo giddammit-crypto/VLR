@@ -1,4 +1,4 @@
-﻿state={
+state={
 	id=427
 	name="STATE_427"
 	manpower = 13374676
@@ -11,7 +11,7 @@
 	}
 
 	history={
-		owner = GUR
+		owner = RST
 		add_core_of = GUR
 		
 		victory_points = {

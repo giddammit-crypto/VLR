@@ -1,5 +1,4 @@
-﻿state = {
-	owner = WLD
+state = {
 	id = 723
 	name = "STATE_723" # Canterbury 
 	manpower = 347198
@@ -11,7 +10,9 @@
 	state_category = rural
 
 
-	history = { }
+	history = {
+		owner = WLD
+	}
 	provinces = {
 		2197 2203 5195 8212 12966 12974   
 	}

@@ -1,5 +1,4 @@
-﻿state = {
-	owner = WLD
+state = {
 	id = 837 # Sidamo (including Gammu Gofa)
 	name = "STATE_837"
 	manpower = 950000
@@ -9,7 +8,9 @@
 	
 	state_category = rural
 
-	history = { }
+	history = {
+		owner = WLD
+	}
 
 	provinces = {
  		8019 8062 13246 13247

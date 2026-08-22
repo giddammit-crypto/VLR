@@ -1,4 +1,4 @@
-﻿
+
 state={
 	id=104
 	name="STATE_104"
@@ -13,7 +13,7 @@ state={
 	}
 
 	history={
-		owner = SRB
+		owner = HRV
 		add_core_of = SRB
 		
 		victory_points = {

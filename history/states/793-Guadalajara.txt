@@ -1,9 +1,9 @@
-﻿state={
+state={
 	id=793
 	name="STATE_793"
 
 	history={
-		owner = KRD
+		owner = CAS
 		add_core_of = KRD
 		victory_points = {
 			3945 1 

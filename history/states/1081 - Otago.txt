@@ -1,5 +1,4 @@
-﻿state = {
-	owner = WLD
+state = {
 	id = 1081
 	name = "STATE_1081" # Otago 
 	manpower = 114181
@@ -10,7 +9,9 @@
 	state_category = rural
 
 
-	history = { }
+	history = {
+		owner = WLD
+	}
 	provinces = {
 		2211 8232 8241 12988 12980 
 	}

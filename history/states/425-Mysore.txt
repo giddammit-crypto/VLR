@@ -1,4 +1,4 @@
-﻿
+
 state={
 	id=425
 	name="STATE_425" # Mysore
@@ -12,7 +12,7 @@ state={
 	}
 
 	history={
-		owner = GUR
+		owner = RST
 		add_core_of = GUR
 		
 		victory_points = {

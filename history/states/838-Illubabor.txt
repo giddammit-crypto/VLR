@@ -1,5 +1,4 @@
-﻿state = {
-	owner = WLD
+state = {
 	id = 838 # Illubabor-Kaffa
 	name = "STATE_838"
 	manpower = 600000
@@ -9,7 +8,9 @@
 	
 	state_category = pastoral
 
-	history = { }
+	history = {
+		owner = WLD
+	}
 
 	provinces = {
  		7912 13244 13245

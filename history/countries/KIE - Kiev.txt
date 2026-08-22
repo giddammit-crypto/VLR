@@ -1,5 +1,4 @@
-﻿capital = 202
-
+capital = 11670
 set_politics = {
 	ruling_party = neutrality
 	last_election = "880.1.1"
@@ -9,7 +8,7 @@ set_politics = {
 
 set_popularities = {
 	neutrality = 70
-	democratic = 20
+	democracy = 20
 	fascism = 10
 	communism = 0
 }
@@ -19,5 +18,5 @@ create_country_leader = {
 	desc = "Князь Киева, соправитель Дира."
 	picture = "GFX_portrait_KIE_askold"
 	expire = "920.1.1"
-	ideology = despotism
+	ideology = neutrality
 }

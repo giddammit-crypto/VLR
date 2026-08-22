@@ -1,5 +1,4 @@
-﻿state = {
-	owner = WLD
+state = {
 	id = 949
 	name = "STATE_949" # Aysen
 	manpower = 34347
@@ -13,7 +12,9 @@
 		oil = 1
 	}
 
-	history = { }
+	history = {
+		owner = WLD
+	}
 
 	provinces = {
 		2161 5118 5159 8198 10961 13295

@@ -1,12 +1,13 @@
-﻿
+
 state={
-	owner = WLD
 	id=541
 	name="STATE_541"
 	manpower = 254100
 	state_category = pastoral
 
-	history = { }
+	history = {
+		owner = WLD
+	}
 
 	provinces={
 		2207 4879 7770 

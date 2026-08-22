@@ -1,10 +1,11 @@
-﻿
+
 state={
-	owner = WLD
 	id=11
 	name="STATE_11"
 
-	history = { }
+	history = {
+		owner = WLD
+	}
 
 	provinces={
 		327 6296 6360 9357 9404 

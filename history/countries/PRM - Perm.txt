@@ -1,5 +1,4 @@
-﻿capital = 251
-
+capital = 11225
 set_politics = {
 	ruling_party = neutrality
 	last_election = "1936.1.1"
@@ -9,7 +8,7 @@ set_politics = {
 
 set_popularities = {
 	neutrality = 85
-	democratic = 10
+	democracy = 10
 	fascism = 5
 	communism = 0
 }
@@ -18,6 +17,6 @@ create_country_leader = {
 	name = "Шаман Кудым-Ош"
 	desc = "Легендарный вождь и хранитель Великой Перми."
 	picture = "GFX_portrait_PRM_kudym"
-	expire = "1960.1.1"
-	ideology = despotism
+	expire = "920.1.1"
+	ideology = neutrality
 }

@@ -1,6 +1,5 @@
-﻿
+
 state={
-	owner = WLD
 	id=284
 	name="STATE_284" # Wellington 
 	manpower = 449918 # was 899836
@@ -10,7 +9,9 @@ state={
 	}
 	state_category = city
 	
-	history = { }
+	history = {
+		owner = WLD
+	}
 
 	provinces = {
 		1801 1814 4804 7692 7783 7826 12604 12617 

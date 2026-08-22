@@ -1,4 +1,4 @@
-﻿state={
+state={
 	id=791
 	name="STATE_791"
 	resources={
@@ -6,7 +6,7 @@
 		coal = 2 #initial distribution
 	}
 	history={
-		owner = KRD
+		owner = CAS
 		add_core_of = KRD
 		victory_points = {
 			11825 3 

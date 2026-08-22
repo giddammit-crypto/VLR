@@ -1,5 +1,4 @@
-﻿state = {
-	owner = WLD
+state = {
 
 	id = 623
 	name = "STATE_623" # Luzon
@@ -11,7 +10,9 @@
 		rubber = 1 # was: 2
 	}
 
-	history = { }
+	history = {
+		owner = WLD
+	}
 
 	provinces = {
 		4101 4214 4350 4368 7325 7439 10167 10241 10252 10298 12213  
