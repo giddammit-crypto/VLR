@@ -1,78 +1,71 @@
+# Do not redefine vanilla artillery / engineer / recon (duplicate categories crash parsers).
 sub_units = {
-	# =====================================================================
-	# РОТЫ ПОДДЕРЖКИ
-	# Все роты имеют type = { ... support } и group = support, combat_width = 0.
-	# Артиллерия поддержки = осадные скорпионы (heavy_scorpion_equipment),
-	# инженеры = осадные мастера (vld_support_equipment_1),
-	# разведка = конные разъезды (vld_support_equipment_1).
-	# =====================================================================
-
-	artillery = {
-		abbreviation = "ART"
+	vld_scorpion_support = {
+		abbreviation = "SCRS"
 		sprite = artillery
 		map_icon_category = other
-		priority = 7
+		priority = 0
 		active = yes
-		type = {
-			infantry
-			support
-		}
+		type = { infantry support }
 		group = support
 		categories = {
-			category_support
 			category_army
+			category_support_battalions
 		}
 		combat_width = 0
 		max_strength = 10
 		max_organisation = 30
+		default_morale = 0.2
 		manpower = 300
 		training_time = 80
+		weight = 0.1
+		supply_consumption = 0.04
 		need = { heavy_scorpion_equipment = 20 }
 	}
 
-	engineer = {
-		abbreviation = "ENG"
-		sprite = engineer
+	vld_siege_engineer = {
+		abbreviation = "SENG"
+		sprite = infantry
 		map_icon_category = other
-		priority = 8
+		priority = 0
 		active = yes
-		type = {
-			infantry
-			support
-		}
+		type = { infantry support }
 		group = support
 		categories = {
-			category_support
 			category_army
+			category_support_battalions
 		}
 		combat_width = 0
 		max_strength = 10
 		max_organisation = 30
+		default_morale = 0.3
 		manpower = 300
 		training_time = 80
-		need = { vld_support_equipment_1 = 20 }
+		weight = 0.1
+		supply_consumption = 0.02
+		need = { support_equipment = 20 }
 	}
 
-	recon = {
-		abbreviation = "REC"
-		sprite = recon
+	vld_horse_recon = {
+		abbreviation = "HREC"
+		sprite = cavalry
 		map_icon_category = other
-		priority = 9
+		priority = 0
 		active = yes
-		type = {
-			infantry
-			support
-		}
+		type = { infantry support }
 		group = support
 		categories = {
-			category_support
 			category_army
+			category_support_battalions
 		}
 		combat_width = 0
 		max_strength = 10
 		max_organisation = 30
+		default_morale = 0.3
 		manpower = 300
 		training_time = 80
-		need = { vld_support_equipment_1 = 10 }
+		weight = 0.1
+		supply_consumption = 0.02
+		need = { support_equipment = 10 }
 	}
 }

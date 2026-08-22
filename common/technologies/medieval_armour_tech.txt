@@ -16,12 +16,13 @@ technologies = {
 			armor
 		}
 		ai_will_do = { factor = 10 }
-		sub_unit_modifiers = {
-			infantry = { defense = 0.05 }
-		}
+
+
+		infantry = { defense = 0.05 }
+
 		experience_loss_factor = -0.10
 		path = {
-			lead_to_tech = lamellar_scale_armor
+			leads_to_tech = lamellar_scale_armor
 			research_cost_coeff = 1
 		}
 	}
@@ -37,14 +38,18 @@ technologies = {
 			armor
 		}
 		ai_will_do = { factor = 10 }
-		sub_unit_modifiers = {
-			cavalry = {
-				attack = 0.10
-				defense = 0.10
-			}
+
+
+		cavalry = {
+
+			attack = 0.10
+
+			defense = 0.10
+
 		}
+
 		path = {
-			lead_to_tech = brigandine_plate_armor
+			leads_to_tech = brigandine_plate_armor
 			research_cost_coeff = 1
 		}
 	}
@@ -60,14 +65,18 @@ technologies = {
 			armor
 		}
 		ai_will_do = { factor = 10 }
-		sub_unit_modifiers = {
-			cavalry = {
-				attack = 0.15
-				breakthrough = 0.15
-			}
+
+
+		cavalry = {
+
+			attack = 0.15
+
+			breakthrough = 0.15
+
 		}
+
 		path = {
-			lead_to_tech = full_plate_knights
+			leads_to_tech = full_plate_knights
 			research_cost_coeff = 1
 		}
 	}
@@ -83,12 +92,14 @@ technologies = {
 			armor
 		}
 		ai_will_do = { factor = 10 }
-		sub_unit_modifiers = {
-			cavalry = { defense = 0.25 }
-			armor = { armor_value = 0.20 }
-		}
+
+
+		cavalry = { defense = 0.25 }
+
+		armor = { armor_value = 0.20 }
+
 		path = {
-			lead_to_tech = reiters_feudal_cavalry
+			leads_to_tech = reiters_feudal_cavalry
 			research_cost_coeff = 1
 		}
 	}
@@ -104,11 +115,15 @@ technologies = {
 			armor
 		}
 		ai_will_do = { factor = 10 }
-		sub_unit_modifiers = {
-			cavalry = {
-				attack = 0.25
-				speed = 0.10
-			}
+
+
+		cavalry = {
+
+			attack = 0.25
+
+			speed = 0.10
+
 		}
+
 	}
 }

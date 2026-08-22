@@ -16,14 +16,18 @@ technologies = {
 			infantry_weapons
 		}
 		ai_will_do = { factor = 10 }
-		sub_unit_modifiers = {
-			infantry = {
-				attack = 0.05
-				defense = 0.05
-			}
+
+
+		infantry = {
+
+			attack = 0.05
+
+			defense = 0.05
+
 		}
+
 		path = {
-			lead_to_tech = carolingian_swords
+			leads_to_tech = carolingian_swords
 			research_cost_coeff = 1
 		}
 	}
@@ -39,14 +43,18 @@ technologies = {
 			infantry_weapons
 		}
 		ai_will_do = { factor = 10 }
-		sub_unit_modifiers = {
-			infantry = {
-				attack = 0.10
-				breakthrough = 0.05
-			}
+
+
+		infantry = {
+
+			attack = 0.10
+
+			breakthrough = 0.05
+
 		}
+
 		path = {
-			lead_to_tech = damascus_steel_sabres
+			leads_to_tech = damascus_steel_sabres
 			research_cost_coeff = 1
 		}
 	}
@@ -62,14 +70,18 @@ technologies = {
 			infantry_weapons
 		}
 		ai_will_do = { factor = 10 }
-		sub_unit_modifiers = {
-			infantry = {
-				attack = 0.15
-				ap_attack = 0.10
-			}
+
+
+		infantry = {
+
+			attack = 0.15
+
+			ap_attack = 0.10
+
 		}
+
 		path = {
-			lead_to_tech = halberds_twohanded
+			leads_to_tech = halberds_twohanded
 			research_cost_coeff = 1
 		}
 	}
@@ -85,13 +97,16 @@ technologies = {
 			infantry_weapons
 		}
 		ai_will_do = { factor = 10 }
-		sub_unit_modifiers = {
-			infantry = {
-				defense = 0.25
-			}
+
+
+		infantry = {
+
+			defense = 0.25
+
 		}
+
 		path = {
-			lead_to_tech = early_matchlock_arquebus
+			leads_to_tech = early_matchlock_arquebus
 			research_cost_coeff = 1
 		}
 	}
@@ -107,14 +122,18 @@ technologies = {
 			infantry_weapons
 		}
 		ai_will_do = { factor = 10 }
-		sub_unit_modifiers = {
-			infantry = {
-				attack = 0.20
-				soft_attack = 0.15
-			}
+
+
+		infantry = {
+
+			attack = 0.20
+
+			soft_attack = 0.15
+
 		}
+
 		path = {
-			lead_to_tech = muskets_regimental_pikes
+			leads_to_tech = muskets_regimental_pikes
 			research_cost_coeff = 1
 		}
 	}
@@ -130,11 +149,15 @@ technologies = {
 			infantry_weapons
 		}
 		ai_will_do = { factor = 10 }
-		sub_unit_modifiers = {
-			infantry = {
-				attack = 0.30
-				max_organisation = 15
-			}
+
+
+		infantry = {
+
+			attack = 0.30
+
+			max_organisation = 15
+
 		}
+
 	}
 }

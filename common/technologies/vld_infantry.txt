@@ -37,10 +37,8 @@ technologies = {
 		enable_equipments = {
 			vld_melee_weapons_2
 		}
-		prerequisites = { vld_tech_weapons_880 = yes }
 		research_cost = 1.2
 		start_year = 950
-		ahead_penalty_factor = 2.0
 
 		folder = {
 			name = infantry_folder

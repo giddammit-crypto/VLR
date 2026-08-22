@@ -20,7 +20,7 @@ technologies = {
 		}
 
 		path = {
-			lead_to_tech = vld_tech_heavy_trebuchet_1150
+			leads_to_tech = vld_tech_heavy_trebuchet_1150
 			research_cost_coeff = 1
 		}
 
@@ -32,9 +32,6 @@ technologies = {
 	}
 
 	vld_tech_heavy_trebuchet_1150 = {
-		prerequisites = {
-			vld_tech_scorpions_880 = yes
-		}
 		research_cost = 1.8
 		start_year = 1150
 

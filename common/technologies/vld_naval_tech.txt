@@ -2,7 +2,7 @@ technologies = {
 	# =====================================================================
 	# ВЕТКА МОРСКИХ ТЕХНОЛОГИЙ — СЛАВЯНСКИЙ ФЛОТ
 	# 880: Ладьи/Струги (destroyer) -> 1050: Дромоны (heavy_cruiser)
-	# Связи прописаны строго через path = { lead_to_tech = ... }.
+	# Связи прописаны строго через path = { leads_to_tech = ... }.
 	# =====================================================================
 
 	vld_tech_slavic_longship_880 = {
@@ -18,7 +18,7 @@ technologies = {
 		}
 
 		path = {
-			lead_to_tech = vld_tech_byz_dromon_1050
+			leads_to_tech = vld_tech_byz_dromon_1050
 			research_cost_coeff = 1
 		}
 
@@ -32,9 +32,6 @@ technologies = {
 	vld_tech_byz_dromon_1050 = {
 		enable_equipments = {
 			vld_dromon_equipment_1
-		}
-		prerequisites = {
-			vld_tech_slavic_longship_880 = yes
 		}
 		research_cost = 1.5
 		start_year = 1050
