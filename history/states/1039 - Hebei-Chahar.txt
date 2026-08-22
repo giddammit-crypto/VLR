@@ -1,4 +1,4 @@
-﻿state = {
+state = {
 	id = 1039
 	name = "STATE_1039" # South Chahar
 	manpower = 367500

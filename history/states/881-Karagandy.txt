@@ -1,9 +1,9 @@
-﻿state = {
+state = {
 	id = 881
 	name = "STATE_881" # Karagandy
 
 	history = {
-		owner = SIB
+		owner = KIM
 		#victory_points = {
 		#	7597 1
 		#}

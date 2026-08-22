@@ -1,4 +1,4 @@
-﻿bookmarks = {
+bookmarks = {
 	bookmark = {
 		name = "GATHERING_OF_RUS_880_NAME"
 		desc = "GATHERING_OF_RUS_880_DESC"
@@ -30,7 +30,7 @@
 
 		"NOV" = {
 			history = "NOV_GATHERING_DESC"
-			ideology = democratic
+			ideology = democracy
 			minor = yes
 		}
 

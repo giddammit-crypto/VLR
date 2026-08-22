@@ -1,5 +1,4 @@
-﻿state={
-	owner = WLD
+state={
 	id=1058
 	name="STATE_1058" # Batavia/Jakarta
 	manpower = 3845381
@@ -10,7 +9,9 @@
 		
 	}
 
-	history = { }
+	history = {
+		owner = WLD
+	}
 
 	provinces={
 		7381 12249 4406

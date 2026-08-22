@@ -1,5 +1,4 @@
-﻿state = {
-	owner = WLD
+state = {
 	id = 974
 	name = "STATE_974" # South Transdanubia
 	manpower = 732535
@@ -12,7 +11,9 @@
 		coal = 2 # initial distribution
 	}
 
-	history = { }
+	history = {
+		owner = WLD
+	}
 
 	provinces = {
 		682 3680 6685 9624 9643 11610

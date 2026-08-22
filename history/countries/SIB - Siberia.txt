@@ -1,5 +1,4 @@
-﻿capital = 401
-
+capital = 6502
 set_politics = {
 	ruling_party = neutrality
 	last_election = "1936.1.1"
@@ -9,7 +8,7 @@ set_politics = {
 
 set_popularities = {
 	neutrality = 90
-	democratic = 5
+	democracy = 5
 	fascism = 5
 	communism = 0
 }
@@ -17,7 +16,7 @@ set_popularities = {
 create_country_leader = {
 	name = "Вождь Тайбуга"
 	desc = "Верховный вождь сибирских и югорских родов."
-	picture = "GFX_portrait_VLD_artillery_demid"
-	expire = "1960.1.1"
-	ideology = despotism
+	picture = "GFX_portrait_SIB_taibuga"
+	expire = "920.1.1"
+	ideology = neutrality
 }

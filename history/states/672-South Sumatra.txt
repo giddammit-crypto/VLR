@@ -1,5 +1,4 @@
-﻿state = {
-	owner = WLD #South Sumatra
+state = {
 	id = 672
 	name = "STATE_672"
 	manpower = 2834381
@@ -11,7 +10,9 @@
 		oil = 15 #was: 13 #2025-12-12: was: 11 #26-02-03: was: 19
 	}
 
-	history = { }
+	history = {
+		owner = WLD
+	}
 
 	provinces = {
 		7440 10294 4381 12268 12138 10150 10322 1401 12296 4276 12165 1342 4361 4320 12209 7308 1274 1313 1246

@@ -1,4 +1,4 @@
-﻿
+
 state={
 	id=983
 	name="STATE_983" #
@@ -11,7 +11,7 @@ state={
 	}
 
 	history={
-		owner = GUR
+		owner = RST
 		add_core_of = GUR
 		
 		buildings = {

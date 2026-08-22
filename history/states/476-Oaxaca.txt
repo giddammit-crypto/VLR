@@ -1,6 +1,5 @@
-﻿
+
 state={
-	owner = WLD
 	id=476
 	name="STATE_476"
 	manpower = 1663331
@@ -11,7 +10,9 @@ state={
 		oil=8
 	}
 	
-	history = { }
+	history = {
+		owner = WLD
+	}
 
 	provinces={
 		2021 8236 10773 10889 12712 

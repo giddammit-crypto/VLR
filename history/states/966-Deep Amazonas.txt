@@ -1,5 +1,4 @@
-﻿state = {
-	owner = WLD
+state = {
 	id = 966
 	name = "STATE_966"
 
@@ -10,7 +9,9 @@
 	impassable = yes
 	force_link_ownership_to = 938 # Para
 	
-	history = { }
+	history = {
+		owner = WLD
+	}
 
 	provinces = {
 		8172 

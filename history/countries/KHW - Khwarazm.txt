@@ -1,5 +1,4 @@
-﻿capital = 408
-
+capital = 1614
 set_politics = {
 	ruling_party = neutrality
 	last_election = "880.1.1"
@@ -9,7 +8,7 @@ set_politics = {
 
 set_popularities = {
 	neutrality = 85
-	democratic = 10
+	democracy = 10
 	fascism = 5
 	communism = 0
 }
@@ -17,7 +16,7 @@ set_popularities = {
 create_country_leader = {
 	name = "Хорезмшах Ирак"
 	desc = "Исторический правитель 880 года."
-	picture = "GFX_portrait_VLD_theorist_radomir"
+	picture = "GFX_portrait_KHW_iraj"
 	expire = "920.1.1"
-	ideology = despotism
+	ideology = neutrality
 }

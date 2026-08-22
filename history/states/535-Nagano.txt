@@ -1,5 +1,4 @@
-﻿state = {
-	owner = WLD
+state = {
 	id = 535
 	name = "STATE_535" # was Koshinetsu, is actually Hokuriku
 	manpower = 3871000
@@ -10,7 +9,9 @@
 		tungsten = 8 # was: 10
 	}
 
-	history = { }
+	history = {
+		owner = WLD
+	}
 
 	provinces = {
 		998 7102 7217 10032 

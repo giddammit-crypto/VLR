@@ -1,5 +1,4 @@
-﻿capital = 220
-
+capital = 3580
 set_politics = {
 	ruling_party = neutrality
 	last_election = "1936.1.1"
@@ -9,7 +8,7 @@ set_politics = {
 
 set_popularities = {
 	neutrality = 85
-	democratic = 5
+	democracy = 5
 	fascism = 10
 	communism = 0
 }
@@ -18,6 +17,6 @@ create_country_leader = {
 	name = "Вождь Ходота"
 	desc = "Верховный вождь вятичей."
 	picture = "GFX_portrait_VLD_raider_lyutobor"
-	expire = "1960.1.1"
-	ideology = despotism
+	expire = "920.1.1"
+	ideology = neutrality
 }

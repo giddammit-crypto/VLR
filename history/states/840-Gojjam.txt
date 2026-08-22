@@ -1,5 +1,4 @@
-﻿state = {
-	owner = WLD
+state = {
 	id = 840 # Gojjam (including Gammu Gofa)
 	name = "STATE_840"
 	manpower = 900000
@@ -8,7 +7,9 @@
 	
 	state_category = pastoral
 
-	history = { }
+	history = {
+		owner = WLD
+	}
 
 	provinces = {
  		4954 13242

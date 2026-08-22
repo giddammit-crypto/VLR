@@ -1,4 +1,4 @@
-﻿state = {
+state = {
 
 	id = 823
 	name = "STATE_823" #Karakalpakstan
@@ -9,7 +9,7 @@
 			1614 1
 		}
 		
-		owner = SIB
+		owner = KHW
 		
 		buildings = {
 			infrastructure = 2

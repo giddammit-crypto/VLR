@@ -1,11 +1,12 @@
-﻿state={
-	owner = WLD
+state={
 	id=964
 	name="STATE_964"
 	provinces={
 		2198 5216 8185 8254 
 	}
-	history = { }
+	history = {
+		owner = WLD
+	}
 	manpower=13541
 	impassable = yes
 	force_link_ownership_to = 495 # Amazonas

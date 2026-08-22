@@ -1,12 +1,13 @@
-﻿state={
-	owner = WLD
+state={
 	id=146
 	name="STATE_146" #KARJALA
 	manpower=604427
 
 	state_category = town
 
-	history = { }
+	history = {
+		owner = WLD
+	}
 
 	provinces={
 		2332 3050 3060 3133 3187 6052 6150 6153 9100 9105 9150 9176 9206 11046 11156 11162 

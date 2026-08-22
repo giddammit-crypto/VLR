@@ -1,4 +1,4 @@
-﻿spriteTypes = {
+spriteTypes = {
 	# Original Leaders
 	spriteType = {
 		name = "GFX_portrait_VLD_andrey_bogolyubsky"
@@ -147,5 +147,31 @@
 	spriteType = {
 		name = "GFX_idea_portrait_VLD_designer_degtyarev"
 		texturefile = "gfx/leaders/VLD/idea_portrait_VLD_designer_degtyarev.dds"
+	}
+
+	# ===== Лидеры-плейсхолдеры (полноразмерные dds существуют 1:1) =====
+	spriteType = {
+		name = "GFX_portrait_VLD_treasurer_boris"
+		texturefile = "gfx/leaders/VLD/portrait_VLD_treasurer_boris.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_VLD_theorist_radomir"
+		texturefile = "gfx/leaders/VLD/portrait_VLD_theorist_radomir.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_VLD_diplomat_feofan"
+		texturefile = "gfx/leaders/VLD/portrait_VLD_diplomat_feofan.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_VLD_artillery_demid"
+		texturefile = "gfx/leaders/VLD/portrait_VLD_artillery_demid.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_VLD_raider_lyutobor"
+		texturefile = "gfx/leaders/VLD/portrait_VLD_raider_lyutobor.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_VLD_bear_mihail"
+		texturefile = "gfx/leaders/VLD/portrait_VLD_bear_mihail.dds"
 	}
 }

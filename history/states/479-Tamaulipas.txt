@@ -1,5 +1,4 @@
-﻿state = {
-	owner = WLD
+state = {
 	id = 479
 	name = "STATE_479"
 	manpower = 1032988
@@ -11,7 +10,9 @@
 		#steel=2 moved to Guerrero
 	}
 	
-	history = { }
+	history = {
+		owner = WLD
+	}
 
 	provinces = {
 		1952 2083 4956 5015 5021 12721 13088 

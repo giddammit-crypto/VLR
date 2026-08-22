@@ -1,5 +1,4 @@
-﻿state = {
-	owner = WLD
+state = {
 	id = 1018
 	name = "STATE_1018" # South Kyushu
 	manpower = 3023000
@@ -10,7 +9,9 @@
 		chromium = 20
 	}
 
-	history = { }
+	history = {
+		owner = WLD
+	}
 
 	provinces = {
 		1020 1183 4102 4198 7178 11949 12006 12032 

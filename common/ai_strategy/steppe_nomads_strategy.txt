@@ -10,11 +10,6 @@ steppe_nomad_behavior = {
 		always = no
 	}
 
-	ai_strategy = {
-		type = unit_ratio
-		id = cavalry
-		value = 60
-	}
 
 	ai_strategy = {
 		type = declare_war

@@ -1,6 +1,5 @@
-﻿
+
 state={
-	owner = WLD
 	id=335
 	name="STATE_335" # Java
 	manpower = 9632183
@@ -12,7 +11,9 @@ state={
 		oil = 11 #was:0
 	}
 
-	history = { }
+	history = {
+		owner = WLD
+	}
 
 	provinces={
 		1398 10307 1386 13382 7421 1425 4621 4434 7223 10279

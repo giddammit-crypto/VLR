@@ -1,12 +1,13 @@
-﻿state={
-	owner = WLD
+state={
 	id=683
 	name="STATE_683"
 	resources={
 		aluminium=7.000
 	}
 
-	history = { }
+	history = {
+		owner = WLD
+	}
 
 	provinces={
 		2947 8962 10721 13188 13190 13191 

@@ -1,13 +1,14 @@
-﻿
+
 state = {
-	owner = WLD
 	id = 111
 	name = "STATE_111" # UUSIMA
 	manpower = 559000
 	
 	state_category = large_town
 	
-	history = { }
+	history = {
+		owner = WLD
+	}
 
 	provinces={
 		204 3161 6009 6108 6144 9129 11105 11211 

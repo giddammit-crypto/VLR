@@ -1,5 +1,4 @@
-﻿capital = 438
-
+capital = 4987
 set_politics = {
 	ruling_party = neutrality
 	last_election = "880.1.1"
@@ -9,7 +8,7 @@ set_politics = {
 
 set_popularities = {
 	neutrality = 85
-	democratic = 10
+	democracy = 10
 	fascism = 5
 	communism = 0
 }
@@ -19,5 +18,5 @@ create_country_leader = {
 	desc = "Правитель Гурджара-Пратихара, ок. 836–885."
 	picture = "GFX_portrait_GUR_bhoja"
 	expire = "920.1.1"
-	ideology = despotism
+	ideology = neutrality
 }

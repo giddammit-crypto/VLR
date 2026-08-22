@@ -1,5 +1,4 @@
-﻿state = {
-	owner = WLD
+state = {
 
 	id = 327
 	name = "STATE_327" # Manila
@@ -11,7 +10,9 @@
 	
 	state_category = large_town
 
-	history = { }
+	history = {
+		owner = WLD
+	}
 
 	provinces = {
 		1221 1288 1388 4233 4288 7323 10236 10265 10272 12236 

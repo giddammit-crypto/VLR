@@ -1,5 +1,4 @@
-﻿capital = 209
-
+capital = 11202
 set_politics = {
 	ruling_party = neutrality
 	last_election = "1936.1.1"
@@ -9,7 +8,7 @@ set_politics = {
 
 set_popularities = {
 	neutrality = 85
-	democratic = 10
+	democracy = 10
 	fascism = 5
 	communism = 0
 }
@@ -17,7 +16,7 @@ set_popularities = {
 create_country_leader = {
 	name = "Вождь Радим"
 	desc = "Родоначальник и вождь радимичей."
-	picture = "GFX_portrait_VLD_diplomat_feofan"
-	expire = "1960.1.1"
-	ideology = despotism
+	picture = "GFX_portrait_RAD_radim"
+	expire = "920.1.1"
+	ideology = neutrality
 }

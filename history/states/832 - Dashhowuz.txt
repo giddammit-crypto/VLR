@@ -1,10 +1,10 @@
-﻿state = {
+state = {
 	id = 832
 	name = "STATE_832"
 
 	history = {
 	
-		owner = SIB
+		owner = KHW
 		
 		victory_points = {
 			1493 1

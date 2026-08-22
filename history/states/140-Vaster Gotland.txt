@@ -1,6 +1,5 @@
-﻿
+
 state = {
-	owner = WLD
 	id = 140
 	name = "STATE_140" # Västra Götaland
 	manpower = 889962
@@ -10,7 +9,9 @@ state = {
 		coal = 1 #initial distribution 
 	}
 
-	history = { }
+	history = {
+		owner = WLD
+	}
 
 	provinces = {
 		295 383 3063 3286 3375 3386 6331 6406 11070 13096 

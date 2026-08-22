@@ -1,9 +1,9 @@
-﻿state={
+state={
 	id=583
 	name="STATE_583"
 
 	history={
-		owner = SIB
+		owner = KIM
 		buildings = {
 			infrastructure = 2
 

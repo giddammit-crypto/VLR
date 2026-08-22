@@ -1,14 +1,13 @@
-﻿capital = 160
-
+capital = 11584
 set_politics = {
-	ruling_party = democratic
+	ruling_party = democracy
 	last_election = "880.1.1"
 	election_frequency = 48
 	elections_allowed = yes
 }
 
 set_popularities = {
-	democratic = 75
+	democracy = 75
 	neutrality = 25
 	fascism = 0
 	communism = 0
@@ -19,5 +18,5 @@ create_country_leader = {
 	desc = "Дож Венеции, 864–881."
 	picture = "GFX_portrait_VNC_orso"
 	expire = "920.1.1"
-	ideology = despotism
+	ideology = neutrality
 }

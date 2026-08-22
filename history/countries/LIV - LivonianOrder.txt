@@ -1,5 +1,4 @@
-﻿capital = 12
-
+capital = 9262
 set_politics = {
 	ruling_party = fascism
 	last_election = "1936.1.1"
@@ -10,14 +9,14 @@ set_politics = {
 set_popularities = {
 	fascism = 75
 	neutrality = 25
-	democratic = 0
+	democracy = 0
 	communism = 0
 }
 
 create_country_leader = {
 	name = "Ландмейстер Фольквин"
 	desc = "Магистр Ордена Меченосцев."
-	picture = "GFX_portrait_VLD_general_infantry"
-	expire = "1960.1.1"
+	picture = "GFX_portrait_LIV_volkwin"
+	expire = "920.1.1"
 	ideology = fascism_ideology
 }

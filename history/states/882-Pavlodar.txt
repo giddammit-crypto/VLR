@@ -1,4 +1,4 @@
-﻿state = {
+state = {
 	id = 882
 	name = "STATE_882" # Pavlodar
 	
@@ -9,7 +9,7 @@
 	}
 
 	history = {
-		owner = SIB
+		owner = KIM
 		buildings = {
 			infrastructure = 2
 

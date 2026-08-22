@@ -1,5 +1,4 @@
-﻿capital = 253
-
+capital = 6269
 # OOB
 oob = "VLD_1936"
 
@@ -15,7 +14,7 @@ set_politics = {
 
 set_popularities = {
 	neutrality = 60
-	democratic = 20
+	democracy = 20
 	communism = 15
 	fascism = 5
 }

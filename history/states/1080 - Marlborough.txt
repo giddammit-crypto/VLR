@@ -1,5 +1,4 @@
-﻿state = {
-	owner = WLD
+state = {
 	id = 1080
 	name = "STATE_1080" # Marlborough 
 	manpower = 127198
@@ -10,7 +9,9 @@
 	state_category = rural
 
 
-	history = { }
+	history = {
+		owner = WLD
+	}
 	provinces = {
 		12632 10650 4819 8204 7839 
 	}

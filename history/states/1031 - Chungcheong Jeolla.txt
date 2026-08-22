@@ -1,5 +1,4 @@
-﻿state = {
-	owner = WLD
+state = {
 
 	id = 1031
 	name = "STATE_1031"
@@ -10,7 +9,9 @@
 	resources = {
 	}
 
-	history = { }
+	history = {
+		owner = SLL
+	}
 
 	provinces = {
 		1177 4126 7175 7204 10110 10115 11948 11977 11992 12085  

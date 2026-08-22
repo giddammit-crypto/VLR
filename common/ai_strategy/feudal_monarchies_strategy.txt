@@ -1,4 +1,4 @@
-﻿feudal_monarchy_behavior = {
+feudal_monarchy_behavior = {
 	enable = {
 		OR = {
 			tag = HRE

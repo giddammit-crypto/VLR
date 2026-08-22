@@ -1,11 +1,12 @@
-﻿state={
-	owner = WLD
+state={
 	id=1077
 	name="STATE_1077"
 	resources={
 	}
 	state_category=town
-	history = { }
+	history = {
+		owner = WLD
+	}
 
 	provinces={
 		10221 12173 10411 10398 12345 7572 7353

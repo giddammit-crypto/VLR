@@ -1,10 +1,11 @@
-﻿state = {
-	owner = WLD
+state = {
 	id = 745
 	name = "STATE_745"
 	manpower = 1034074 # was 1000000
 	state_category = large_town
-	history = { }
+	history = {
+		owner = WLD
+	}
 	
 
 	provinces = {

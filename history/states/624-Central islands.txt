@@ -1,5 +1,4 @@
-﻿state = {
-	owner = WLD
+state = {
 
 	id = 624
 	name = "STATE_624" # Central Islands
@@ -11,7 +10,9 @@
 
 	state_category = town
 	
-	history = { }
+	history = {
+		owner = WLD
+	}
 
 	provinces = {
 		1372 4228 4377 7307 10306 12279 

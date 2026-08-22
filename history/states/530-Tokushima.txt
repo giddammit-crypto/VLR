@@ -1,12 +1,13 @@
-﻿state = {
-	owner = WLD
+state = {
 	id = 530
 	name = "STATE_530" # Shikoku
 	manpower = 3310000
 
 	state_category = town # was large_city
 
-	history = { }
+	history = {
+		owner = WLD
+	}
 	provinces = {
 		4094 4179 7046 7197 9965 11997 12028
 	}

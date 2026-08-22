@@ -1,6 +1,5 @@
-﻿
+
 state = {
-	owner = WLD
 	id = 150
 	name = "STATE_150" # KUOPIO
 	manpower = 392400
@@ -10,7 +9,9 @@ state = {
 	resources={
 		steel=3 # was: 4
 	}
-	history = { }
+	history = {
+		owner = WLD
+	}
 
 	provinces={
 		136 141 193 3030 3068 3125 3185 6033 6078 6146 6156 6210 9061 9104 9106 9169 9181 11076 11141 11199 11210 13109 13110 13111 13112 13114 13115 13118  

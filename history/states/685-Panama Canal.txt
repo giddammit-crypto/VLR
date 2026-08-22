@@ -1,12 +1,13 @@
-﻿state={
-	owner = WLD
+state={
 	id=685
 	name="STATE_685"
 	manpower = 39467
 	
 	state_category = enclave
 
-	history = { }
+	history = {
+		owner = WLD
+	}
 	
 	provinces={ 7617 }
 

@@ -1,5 +1,4 @@
-﻿state = {
-	owner = WLD
+state = {
 	id = 480
 	name = "STATE_480"
 	manpower = 827826
@@ -12,7 +11,9 @@
 		#steel=4 sent to Mexico City
 	}
 
-	history = { }
+	history = {
+		owner = WLD
+	}
 
 	provinces = {
 		2060 2104 7973 10738 10746 10769 10800 12811 12835 

@@ -1,4 +1,4 @@
-﻿focus_tree = {
+focus_tree = {
 	id = vladimir_grand_880
 	country = {
 		factor = 0

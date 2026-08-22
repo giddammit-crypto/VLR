@@ -1,5 +1,4 @@
-﻿state = {
-	owner = WLD
+state = {
 	id = 957
 	name = "STATE_957"
 	manpower = 500000
@@ -11,7 +10,9 @@
 		steel = 2
 	}
 
-	history = { }
+	history = {
+		owner = WLD
+	}
 
 	provinces = {
 		10944 12922 12943

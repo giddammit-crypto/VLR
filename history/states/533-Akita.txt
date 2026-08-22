@@ -1,5 +1,4 @@
-﻿state = {
-	owner = WLD
+state = {
 	id = 533
 	name = "STATE_533" # North Tohoku
 	manpower = 4266278 # Unified tohoku is about 6575000 
@@ -10,7 +9,9 @@
 		coal = 2 #initial distribution
 	}
 
-	history = { }
+	history = {
+		owner = WLD
+	}
 
 	provinces = {
 		1063 1165 3848 6870 6873 6994 9807 9859 9865 11847 12056 

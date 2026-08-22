@@ -1,5 +1,4 @@
-﻿state = {
-	owner = WLD
+state = {
 	id = 999
 	name = "STATE_999"
 	
@@ -11,7 +10,9 @@
 		coal = 4 #Kalewa mines near the Chindwin River
 	}
 	
-	history = { }
+	history = {
+		owner = WLD
+	}
 
 	provinces = {
 		1170 1566 1607 2061 4210 4654 7603 7647 10920 12317 12363 

@@ -1,5 +1,4 @@
-﻿state = {
-	owner = WLD
+state = {
 	id = 954
 	name = "STATE_954"
 	manpower = 132000
@@ -11,7 +10,9 @@
 		coal = 2 # initial distribution = with infra 2.4 / 2 total
 	}
 
-	history = { }
+	history = {
+		owner = WLD
+	}
 
 	provinces = {
 		2169 5173 12946 12952 13305

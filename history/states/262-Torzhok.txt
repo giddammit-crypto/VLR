@@ -1,6 +1,5 @@
-﻿
+
 state = {
-	owner = WLD
 	id = 262
 	name = "STATE_262" # Pechora
 	manpower = 21795
@@ -11,7 +10,9 @@ state = {
 		oil = 7 # was: 8
 	}
 
-	history = { }
+	history = {
+		owner = WLD
+	}
 
 	provinces = {
 		 154 6016 6177 6538 9099 9121 9230 10723 11182 

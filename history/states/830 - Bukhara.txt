@@ -1,4 +1,4 @@
-﻿state = {
+state = {
 
 	id = 830
 	name = "STATE_830" #Bukhara
@@ -6,7 +6,7 @@
 
 	history = {
 	
-		owner = SIB
+		owner = KHW
 		
 		victory_points = {
 			1573 2 

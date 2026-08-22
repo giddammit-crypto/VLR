@@ -1,5 +1,4 @@
-﻿capital = 229
-
+capital = 1794
 set_politics = {
 	ruling_party = fascism
 	last_election = "1936.1.1"
@@ -10,14 +9,14 @@ set_politics = {
 set_popularities = {
 	fascism = 70
 	neutrality = 30
-	democratic = 0
+	democracy = 0
 	communism = 0
 }
 
 create_country_leader = {
 	name = "Хан Кончак"
 	desc = "Верховный хан половецких степей."
-	picture = "GFX_portrait_VLD_general_armor"
-	expire = "1960.1.1"
+	picture = "GFX_portrait_TRK_konchak"
+	expire = "920.1.1"
 	ideology = fascism_ideology
 }
